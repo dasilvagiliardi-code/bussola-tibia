@@ -1,0 +1,372 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Bússola · Mapa Interativo do Tibia · Bira_naarea</title>
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/leaflet/1.9.4/leaflet.min.css">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Orbitron:wght@700;900&family=Inter:wght@400;500;700&display=swap">
+<style>
+:root{--bg:#070d1c;--sf:#0e1a33;--sf2:#13244a;--tx:#eaf1ff;--mu:#93a7c8;--ac:#3b82f6;--ac2:#38bdf8;--bd:#1c2c52;--gold:#fbbf24;--sat:env(safe-area-inset-top,0px);--sab:env(safe-area-inset-bottom,0px)}
+*{box-sizing:border-box}
+html,body{height:100%;margin:0;background:var(--bg);color:var(--tx);font:14px/1.45 Inter,system-ui,-apple-system,"Segoe UI",sans-serif;overflow:hidden}
+button{font:inherit;color:inherit;cursor:pointer}
+#map{position:fixed;inset:0;background:#336699}
+.px .leaflet-tile{image-rendering:pixelated;image-rendering:crisp-edges}
+.leaflet-container{font-family:inherit;background:#336699}
+.leaflet-control-zoom{border:0!important;border-radius:12px;overflow:hidden;box-shadow:0 4px 14px rgba(0,0,0,.45)}
+.leaflet-control-zoom a{background:var(--sf)!important;color:var(--tx)!important;border-color:var(--bd)!important;width:40px!important;height:38px!important;line-height:38px!important}
+.leaflet-control-attribution{background:rgba(7,13,28,.82)!important;color:var(--mu)!important;font-size:10px}
+.leaflet-control-attribution a{color:var(--ac2)!important}
+.glass{background:rgba(14,26,51,.94);border:1px solid var(--bd);box-shadow:0 8px 24px rgba(0,0,0,.5)}
+
+#srch{position:fixed;top:calc(var(--sat) + 14px);left:14px;z-index:1000;width:min(420px,calc(100vw - 80px));border-radius:28px;display:flex;align-items:center;gap:6px;padding:6px 8px}
+#srch input{flex:1;min-width:0;background:none;border:0;outline:0;color:var(--tx);font:inherit;font-size:15px;padding:8px 4px}
+#srch button{background:none;border:0;width:36px;height:36px;border-radius:50%;font-size:17px;color:var(--mu)}
+#srch button:hover{color:var(--tx);background:var(--sf2)}
+#sug{position:absolute;left:0;right:0;top:calc(100% + 6px);border-radius:16px;overflow:hidden;max-height:60vh;overflow-y:auto}
+.sg{padding:10px 14px;cursor:pointer;display:flex;gap:10px;align-items:center}
+.sg:hover{background:var(--sf2)}.sg small{color:var(--mu);margin-left:auto}
+.sg img{width:28px;height:28px;object-fit:contain}
+#menu{position:fixed;top:calc(var(--sat) + 70px);left:14px;z-index:1001;border-radius:16px;padding:8px;min-width:220px}
+#menu a,#menu button{display:block;width:100%;text-align:left;background:none;border:0;padding:10px 12px;border-radius:10px;color:var(--tx);text-decoration:none}
+#menu a:hover,#menu button:hover{background:var(--sf2)}
+
+#ctl{position:fixed;top:calc(var(--sat) + 14px);right:14px;z-index:999;display:flex;flex-direction:column;gap:10px;align-items:flex-end}
+#ctl .leaflet-control{margin:0;float:none}
+.box{border-radius:12px;overflow:hidden;display:flex;flex-direction:column}
+.box button{background:none;border:0;width:40px;height:36px;font-size:15px}
+.box button:hover{background:var(--sf2)}
+.fl{text-align:center;font:700 12px Orbitron,sans-serif;padding:2px 0;border-top:1px solid var(--bd);border-bottom:1px solid var(--bd)}
+#lay{position:fixed;top:calc(var(--sat) + 250px);right:64px;z-index:1001;border-radius:14px;padding:10px 14px}
+#lay label{display:flex;gap:8px;align-items:center;padding:4px 0;cursor:pointer}
+
+#chips{position:fixed;left:50%;transform:translateX(-50%);bottom:calc(var(--sab) + 178px);z-index:999;display:flex;gap:8px;flex-wrap:wrap;justify-content:center;max-width:94vw}
+.chip{background:var(--sf2);border:1px solid var(--bd);border-radius:99px;padding:6px 12px;font-weight:600;display:flex;gap:8px;align-items:center}
+.chip button{background:none;border:0;padding:0;color:var(--mu)}
+.chip.clr{background:var(--sf)}
+#dock{position:fixed;left:50%;transform:translateX(-50%);bottom:calc(var(--sab) + 14px);z-index:999;width:min(1020px,calc(100vw - 20px));border-radius:16px;padding:10px}
+#dock.hid{display:none}
+.bar{display:flex;gap:8px;align-items:center;margin-bottom:10px;flex-wrap:wrap}
+.bar input,.bar select{background:var(--bg);color:var(--tx);border:1px solid var(--bd);border-radius:10px;padding:9px 12px;font:inherit;min-width:0}
+.bar input{width:96px}.bar .sp{flex:1}
+.bt{background:var(--sf2);border:1px solid var(--bd);border-radius:10px;padding:9px 14px}.bt:hover{border-color:var(--ac)}
+#cards{display:flex;gap:10px;overflow-x:auto;padding-bottom:4px;scrollbar-width:thin}
+.cd{flex:0 0 250px;background:var(--bg);border:1px solid var(--bd);border-radius:12px;padding:10px;cursor:pointer;position:relative;display:flex;flex-direction:column;gap:8px}
+.cd:hover{border-color:var(--ac)}
+.cd .top{display:flex;gap:10px;align-items:center}
+.cd img.th,.cd .th0{width:44px;height:44px;background:var(--sf);border-radius:10px;padding:2px;object-fit:contain;flex:0 0 44px}
+.cd .th0{display:grid;place-items:center;font-size:20px}
+.cd b{display:block;line-height:1.2;padding-right:26px}.cd small{color:var(--mu)}
+.lt{position:absolute;top:8px;right:8px;background:var(--sf2);border:1px solid var(--bd);border-radius:6px;width:24px;height:24px;display:grid;place-items:center;font-weight:700;font-size:12px}
+.bd{display:flex;gap:6px;flex-wrap:wrap}.bd span{background:var(--sf);border:1px solid var(--bd);border-radius:8px;padding:2px 8px;font-size:12px}
+.bd .v{color:var(--gold);border-color:#6b5316}
+#show{position:fixed;left:50%;transform:translateX(-50%);bottom:calc(var(--sab) + 14px);z-index:999;border-radius:12px;padding:10px 16px;font-weight:600}
+#coord{position:fixed;left:14px;bottom:calc(var(--sab) + 14px);z-index:998;background:rgba(7,13,28,.88);border:1px solid var(--bd);border-radius:8px;padding:4px 9px;font:12px ui-monospace,Consolas,monospace;color:var(--ac2)}
+#warn{position:fixed;left:50%;top:calc(var(--sat) + 70px);transform:translateX(-50%);z-index:1002;background:#3a2a05;border:1px solid var(--gold);color:#ffe9a8;border-radius:10px;padding:10px 14px;max-width:92vw;text-align:center}
+
+#sheet{position:fixed;top:0;right:0;bottom:0;width:380px;max-width:100vw;z-index:1003;background:var(--sf);border-left:1px solid var(--bd);transform:translateX(105%);transition:transform .25s;overflow-y:auto;padding-top:var(--sat)}
+#sheet.open{transform:none}
+.sh-img{height:150px;background:linear-gradient(135deg,#0b1a40,#13306b);display:grid;place-items:center;font-size:54px;position:relative}
+.sh-img>img{width:110px;height:110px;object-fit:contain}
+.x{position:absolute;top:10px;right:10px}
+.sh-b{padding:16px}.sh-b h2{margin:0 0 8px;font:900 20px Orbitron,sans-serif}
+.tags{display:flex;gap:6px;flex-wrap:wrap;margin-bottom:12px}.tag{background:var(--bg);border:1px solid var(--bd);border-radius:99px;padding:3px 10px;font-size:12px;color:var(--mu)}.tag.a{color:#fff;background:var(--ac);border-color:var(--ac)}
+.kv{display:grid;grid-template-columns:1fr 1fr;gap:8px;margin-bottom:12px}.kv div{background:var(--bg);border:1px solid var(--bd);border-radius:10px;padding:8px 10px}.kv small{display:block;color:var(--mu)}.kv b{font-size:17px}
+.sh-b h4{margin:14px 0 6px;color:var(--ac2);font-size:12px;letter-spacing:.08em;text-transform:uppercase}
+.sh-b ol,.sh-b ul{margin:0;padding-left:20px}.row{display:flex;gap:8px;flex-wrap:wrap;margin-top:14px}
+.btn{display:inline-block;background:var(--sf2);color:var(--tx);border:1px solid var(--bd);border-radius:8px;padding:8px 12px;text-decoration:none;cursor:pointer}.btn.p{background:var(--ac);border-color:var(--ac);color:#fff;font-weight:700}
+.nc{color:var(--gold)}
+
+.m-city,.m-poi,.m-hunt{display:none}
+.v-city .m-city{display:block}.v-poi .m-poi{display:block}.v-hunt .m-hunt{display:block}
+.hide-city .m-city,.hide-poi .m-poi,.hide-hunt .m-hunt{display:none!important}
+.m-city span{position:absolute;transform:translate(-50%,-50%);white-space:nowrap;font:700 13px Inter,sans-serif;color:#fff;text-shadow:0 0 3px #000,0 0 6px #000}
+.m-poi i{position:absolute;width:8px;height:8px;margin:-4px 0 0 -4px;border-radius:50%;background:var(--ac2);border:1px solid #fff}
+.m-poi span{display:none;position:absolute;left:7px;top:-9px;white-space:nowrap;font-size:11px;color:#fff;text-shadow:0 0 3px #000}
+.v-lbl .m-poi span{display:block}
+.pin{display:grid;place-items:center;width:26px;height:26px;border-radius:50% 50% 50% 0;transform:rotate(-45deg);background:var(--ac);border:2px solid #fff;box-shadow:0 2px 8px rgba(0,0,0,.6)}
+.pin b{transform:rotate(45deg);font-size:12px;color:#fff}
+.pin.hl{background:var(--gold)}.pin.hl b{color:#000}
+.cr{position:relative;width:40px;height:40px;transform:translate(-20px,-20px)}
+.cr img{position:relative;width:40px;height:40px;object-fit:contain;filter:drop-shadow(0 2px 2px rgba(0,0,0,.7))}
+.cr em{position:absolute;right:-4px;bottom:-2px;background:var(--bg);border:1px solid var(--gold);color:var(--gold);border-radius:99px;font:700 10px Inter;padding:0 5px;font-style:normal}
+.cr .dot{position:absolute;inset:13px;border-radius:50%;background:var(--gold);border:2px solid #fff}
+
+@media(max-width:760px){#lay{top:calc(var(--sat) + 240px)}.cd{flex-basis:215px}#chips{bottom:calc(var(--sab) + 196px)}#sheet{top:auto;height:64vh;width:100%;border-left:0;border-top:1px solid var(--bd);border-radius:16px 16px 0 0;transform:translateY(105%)}#sheet.open{transform:none}}
+.pop{position:fixed;left:50%;transform:translateX(-50%);bottom:calc(var(--sab) + 178px);z-index:1001;width:min(360px,94vw);border-radius:14px;padding:12px}
+#pcq{width:100%;background:var(--bg);color:var(--tx);border:1px solid var(--bd);border-radius:10px;padding:9px 12px;font:inherit;margin-bottom:8px}
+#pcl{max-height:240px;overflow-y:auto}
+.fr{display:flex;gap:10px;align-items:center;padding:6px 0;justify-content:space-between}
+.fr select{max-width:190px}
+#fb{color:var(--gold)}
+</style>
+</head>
+<body>
+<div id="map"></div>
+
+<div id="srch" class="glass">
+ <button id="burger" aria-label="Menu">☰</button>
+ <input id="q" type="search" placeholder="Criatura, item ou lugar" autocomplete="off" aria-label="Buscar criatura, item ou lugar">
+ <button id="go" aria-label="Buscar">🔍</button>
+ <div id="sug" class="glass" hidden></div>
+</div>
+<nav id="menu" class="glass" hidden>
+ <a href="../">← Voltar ao site</a>
+ <button id="mClear">Limpar mapa</button>
+ <a target="_blank" rel="noopener" href="https://tibiamaps.io">Mapa: TibiaMaps.io ↗</a>
+</nav>
+
+<div id="ctl">
+ <div id="zoomhost"></div>
+ <div class="box glass"><button id="up" aria-label="Andar acima">▲</button><div class="fl" id="fl">0</div><button id="down" aria-label="Andar abaixo">▼</button></div>
+ <div class="box glass"><button id="fs" aria-label="Tela cheia">⛶</button></div>
+ <div class="box glass"><button id="lyb" aria-label="Camadas">⧉</button></div>
+</div>
+<div id="lay" class="glass" hidden>
+ <label><input type="checkbox" data-l="city" checked> Cidades</label>
+ <label><input type="checkbox" data-l="poi" checked> Pontos de interesse</label>
+ <label><input type="checkbox" data-l="hunt" checked> Hunts</label>
+</div>
+
+<div id="pc" class="glass pop" hidden><input id="pcq" type="search" placeholder="Buscar criatura…" autocomplete="off" aria-label="Buscar criatura"><div id="pcl"></div></div>
+<div id="fp" class="glass pop" hidden>
+ <label class="fr">Vocação <select id="voc" aria-label="Vocação"><option value="">Todas as vocações</option><option value="knight">Knight</option><option value="paladin">Paladin</option><option value="sorcerer">Sorcerer</option><option value="druid">Druid</option><option value="monk">Monk</option></select></label>
+ <label class="fr"><input type="checkbox" id="fv"> Só hunts com vídeo</label>
+ <label class="fr"><input type="checkbox" id="fc"> Só hunts com coordenada no mapa</label>
+</div>
+<div id="chips"></div>
+<section id="dock" class="glass">
+ <div class="bar">
+  <input id="lv" type="number" min="1" max="2500" placeholder="Level" aria-label="Seu level">
+  <button class="bt" id="filt">☰ Filtros <b id="fb"></b></button>
+  <button class="bt" id="addc">＋ Criatura</button>
+  <span class="sp"></span>
+  <select id="sort" aria-label="Ordenar"><option value="xp">Mais XP</option><option value="loot">Mais lucro</option><option value="lv">Menor level</option></select>
+  <button class="bt" id="hide" aria-label="Recolher">⌄</button>
+ </div>
+ <div id="cards"></div>
+</section>
+<button id="show" class="glass" hidden>☰ Ver filtros de hunts</button>
+<div id="coord">—</div>
+<div id="warn" hidden></div>
+<section id="sheet" aria-live="polite"></section>
+
+<script src="https://cdnjs.cloudflare.com/ajax/libs/leaflet/1.9.4/leaflet.min.js"></script>
+<script>
+(function(){
+"use strict";
+var TILES="tiles",TIERS=[1,50,100,150,200,300,400,500,600,700,800,900,1000],ABBR={knight:"EK",paladin:"RP",sorcerer:"MS",druid:"ED",monk:"MK"};
+var VOCN={knight:"Knight",paladin:"Paladin",sorcerer:"Sorcerer",druid:"Druid",monk:"Monk"};
+var meta,hunts=[],markers=[],spawns=null,map,tl,floor=7,active=null,creatures=[],sugList=[];
+var huntLayer=L.layerGroup(),poiLayer=L.layerGroup(),crLayer=L.layerGroup();
+var LET="ABCDEFGHIJKLMNOPQRSTUVWXYZ";
+var $=function(i){return document.getElementById(i)};
+var esc=function(s){return String(s==null?"":s).replace(/[&<>"']/g,function(c){return{"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]})};
+var fmt=function(n){if(n==null)return "—";return Math.abs(n)>=1000?(n/1000).toFixed(1).replace(".0","")+"kk":n+"k"};
+var sprite=function(n){return"https://static.tibia.com/images/library/"+String(n).toLowerCase().replace(/[^a-z]/g,"")+".gif"};
+function getJSON(u){return fetch(u).then(function(r){if(!r.ok)throw 0;return r.json()}).catch(function(){return null})}
+function warn(t){var w=$("warn");w.textContent=t;w.hidden=!t;if(t)setTimeout(function(){if(w.textContent===t)w.hidden=true},6000)}
+function ll(x,y){return L.latLng(-(y-meta.originY),x-meta.originX)}
+function xy(p){return{x:Math.floor(p.lng+meta.originX),y:Math.floor(-p.lat+meta.originY)}}
+function tierOf(lv){var t=-1;TIERS.forEach(function(x,i){if(lv>=x)t=i});return t}
+
+function setFloor(f){
+  floor=f;var rel=7-f;$("fl").textContent=rel>0?"+"+rel:String(rel);
+  if(tl)map.removeLayer(tl);
+  var W=meta.width,H=meta.height,errs=0,oks=0;
+  tl=L.tileLayer(TILES+"/"+f+"/{z}/{x}/{y}.png",{tileSize:256,minNativeZoom:-meta.levels,maxNativeZoom:0,minZoom:-meta.levels,maxZoom:6,zoomOffset:meta.levels,
+    bounds:L.latLngBounds([-H,0],[0,W]),noWrap:true,className:"px",
+    attribution:'Mapa: <a href="https://tibiamaps.io" target="_blank" rel="noopener">TibiaMaps.io</a> (MIT) · Tibia © CipSoft GmbH'}).addTo(map);
+  tl.on("tileload",function(){oks++});
+  tl.on("tileerror",function(){errs++;if(errs>6&&!oks)warn("Tiles não encontrados. Rode build_tiles.py e publique a pasta tiles/ (veja o README).")});
+  tl.bringToBack();drawPoi();drawHunts();drawCreatures();
+}
+function floorStep(d){var fs=meta.floors||[7],i=fs.indexOf(floor);if(i<0)i=fs.indexOf(7);var n=fs[Math.max(0,Math.min(fs.length-1,i+d))];if(n!==floor)setFloor(n)}
+function zoomClasses(){var z=map.getZoom(),c=map.getContainer().classList;c.toggle("v-city",z>=-3);c.toggle("v-hunt",z>=-3);c.toggle("v-poi",z>=0);c.toggle("v-lbl",z>=1)}
+
+function drawPoi(){
+  poiLayer.clearLayers();
+  markers.forEach(function(m){
+    if(m.z!==floor)return;var d=m.description||m.name||"";if(!d)return;var city=/temple/i.test(d);
+    var ic=L.divIcon({className:city?"m-city":"m-poi",iconSize:[0,0],html:city?"<span>"+esc(d.replace(/\s*temple\s*/i,""))+"</span>":"<i></i><span>"+esc(d)+"</span>"});
+    L.marker(ll(m.x,m.y),{icon:ic,interactive:false,keyboard:false}).addTo(poiLayer);
+  });
+}
+
+function filtered(){
+  var v=$("voc").value,lv=+$("lv").value||0,t=lv?tierOf(lv):-1;
+  var list=hunts.filter(function(h){
+    if(v&&h.vocations.indexOf(v)<0)return false;
+    if($("fv").checked&&!h.video)return false;
+    if($("fc").checked&&!h.coords)return false;
+    if(lv){if(t<0)return false;var n=TIERS[t+1];if(!(h.minLevel>=TIERS[t]&&(n==null||h.minLevel<n)))return false}
+    if(creatures.length){var ms=(h.monsters||[]).map(function(m){return m.toLowerCase()});if(!creatures.some(function(c){return ms.indexOf(c.toLowerCase())>=0}))return false}
+    return true;
+  });
+  var s=$("sort").value;
+  list.sort(function(a,b){
+    if(s==="lv")return a.minLevel-b.minLevel;
+    var k=s==="loot"?"loot":"exp";return(b[k]==null?-1e9:b[k])-(a[k]==null?-1e9:a[k]);
+  });
+  return list;
+}
+function drawHunts(){
+  huntLayer.clearLayers();
+  filtered().slice(0,26).forEach(function(h,i){
+    if(!h.coords||h.coords.z!==floor)return;
+    var mk=L.marker(ll(h.coords.x,h.coords.y),{icon:L.divIcon({className:"m-hunt",html:'<span class="pin'+(active&&active.id===h.id?" hl":"")+'"><b>'+LET[i]+'</b></span>',iconSize:[26,26],iconAnchor:[13,26]}),title:h.name}).addTo(huntLayer);
+    mk.bindTooltip(esc(h.name)+" · "+h.minLevel+"+",{direction:"top",offset:[0,-22]});
+    mk.on("click",function(){openSheet(h,false)});
+  });
+}
+function renderCards(){
+  var l=filtered(),box=$("cards");
+  box.innerHTML=l.slice(0,60).map(function(h,i){
+    var th=h.monsters&&h.monsters[0]?'<img class="th" alt="" src="'+esc(sprite(h.monsters[0]))+'" onerror="this.outerHTML=\'<div class=th0>⚔</div>\'">':'<div class="th0">⚔</div>';
+    return'<div class="cd" data-id="'+esc(h.id)+'">'+(i<26?'<span class="lt">'+LET[i]+'</span>':"")+'<div class="top">'+th+'<div><b>'+esc(h.name)+'</b><small>Lv. '+h.minLevel+(h.coords?"":" · sem coordenada")+'</small></div></div>'+
+      '<div class="bd">'+(h.video?'<span class="v">▶ Vídeo</span>':"")+h.vocations.slice(0,5).map(function(v){return"<span>"+ABBR[v]+"</span>"}).join("")+(h.exp!=null?"<span>"+fmt(h.exp)+" XP/h</span>":"")+'</div></div>';
+  }).join("")||'<div style="padding:14px;color:var(--mu)">Nenhuma hunt nesse filtro.</div>';
+  var n=($("voc").value?1:0)+($("fv").checked?1:0)+($("fc").checked?1:0);$("fb").textContent=n?"("+n+")":"";
+  renderChips();drawHunts();
+}
+function renderChips(){
+  var c=[],v=$("voc").value,lv=$("lv").value;
+  if(v)c.push('<span class="chip">'+esc(VOCN[v])+' <button data-x="voc" aria-label="Remover">✕</button></span>');
+  if(lv)c.push('<span class="chip">Level '+esc(lv)+' <button data-x="lv" aria-label="Remover">✕</button></span>');
+  creatures.forEach(function(n,i){c.push('<span class="chip"><img src="'+esc(sprite(n))+'" alt="" width="22" height="22" onerror="this.remove()"> '+esc(n)+' <button data-x="c'+i+'" aria-label="Remover">✕</button></span>')});
+  if(c.length)c.push('<button class="chip clr" data-x="all">Limpar filtros</button>');
+  $("chips").innerHTML=c.join("");
+}
+function clearAll(){$("fv").checked=false;$("fc").checked=false;$("voc").value="";$("lv").value="";creatures=[];drawCreatures();renderCards()}
+
+function loadSpawns(cb){
+  if(spawns)return cb();
+  getJSON("data/spawns.json").then(function(d){if(!d){warn("Sem dados de spawn ainda (rode build_spawns.py). Os filtros por criatura funcionam nas hunts.");d={}}spawns=d;cb()});
+}
+function drawCreatures(){
+  crLayer.clearLayers();if(!spawns)return;
+  creatures.forEach(function(n){
+    (spawns[n]||[]).forEach(function(p){
+      if(p[2]!==floor)return;
+      var ic=L.divIcon({className:"",iconSize:[0,0],html:'<div class="cr"><span class="dot"></span><img alt="" src="'+esc(sprite(n))+'" onerror="this.style.display=\'none\'">'+(p[3]>1?"<em>"+p[3]+"</em>":"")+'</div>'});
+      L.marker(ll(p[0],p[1]),{icon:ic,title:n+" · "+p[3]+" spawn(s)"}).addTo(crLayer);
+    });
+  });
+}
+function creatureNames(){
+  var set={};Object.keys(spawns||{}).forEach(function(n){set[n]=1});
+  hunts.forEach(function(h){(h.monsters||[]).forEach(function(m){set[m]=1})});
+  return Object.keys(set).sort();
+}
+function pcList(){
+  var q=$("pcq").value.trim().toLowerCase();
+  var l=creatureNames().filter(function(n){return!q||n.toLowerCase().indexOf(q)>=0}).slice(0,14);
+  $("pcl").innerHTML=l.map(function(n){return'<div class="sg" data-n="'+esc(n)+'"><img alt="" src="'+esc(sprite(n))+'" onerror="this.remove()"><span>'+esc(n)+'</span><small>'+(creatures.indexOf(n)>=0?"✓":"")+'</small></div>'}).join("")||'<div class="sg"><small>Nenhuma criatura encontrada.</small></div>';
+}
+function addCreature(name){
+  loadSpawns(function(){
+    var key=creatureNames().filter(function(k){return k.toLowerCase()===name.toLowerCase()})[0];
+    if(!key){warn('Criatura "'+name+'" não encontrada.');return}
+    if(creatures.indexOf(key)<0)creatures.push(key);
+    if(!spawns[key]){drawCreatures();renderCards();return}
+    var best=spawns[key].slice().sort(function(a,b){return(b[2]===floor)-(a[2]===floor)||b[3]-a[3]})[0];
+    if(best&&best[2]!==floor&&(meta.floors||[]).indexOf(best[2])>=0)setFloor(best[2]);else drawCreatures();
+    if(best)map.flyTo(ll(best[0],best[1]),0,{duration:1});
+    renderCards();
+  });
+}
+
+function suggest(q){
+  q=q.trim().toLowerCase();var out=[];if(!q)return out;
+  creatureNames().filter(function(n){return n.toLowerCase().indexOf(q)>=0}).slice(0,6).forEach(function(n){out.push({t:"c",n:n,s:"criatura"})});
+  markers.filter(function(m){return /temple/i.test(m.description||"")&&(m.description||"").toLowerCase().indexOf(q)>=0}).slice(0,4).forEach(function(m){out.push({t:"p",n:m.description.replace(/\s*temple\s*/i,""),m:m,s:"lugar"})});
+  hunts.filter(function(h){return h.name.toLowerCase().indexOf(q)>=0}).slice(0,5).forEach(function(h){out.push({t:"h",n:h.name,h:h,s:"hunt · Lv. "+h.minLevel})});
+  return out;
+}
+function showSug(){
+  sugList=suggest($("q").value);var b=$("sug");b.hidden=!sugList.length;
+  b.innerHTML=sugList.map(function(x,i){return'<div class="sg" data-i="'+i+'">'+(x.t==="c"?'<img alt="" src="'+esc(sprite(x.n))+'" onerror="this.remove()">':'<span>'+(x.t==="p"?"📍":"⚔")+'</span>')+'<span>'+esc(x.n)+'</span><small>'+esc(x.s)+'</small></div>'}).join("");
+}
+function pick(x){
+  $("sug").hidden=true;$("q").value="";
+  if(x.t==="c")addCreature(x.n);
+  else if(x.t==="p"){if(x.m.z!==floor&&(meta.floors||[]).indexOf(x.m.z)>=0)setFloor(x.m.z);map.flyTo(ll(x.m.x,x.m.y),0,{duration:1})}
+  else openSheet(x.h,true);
+}
+
+function openSheet(h,fly){
+  active=h;var c=h.coords,coord=c?c.x+", "+c.y+", "+c.z:"ainda não cadastrada";
+  var route=h.route&&h.route.length?"<ol>"+h.route.map(function(r){return"<li>"+esc(r)+"</li>"}).join("")+"</ol>":'<span class="nc">Rota em breve.</span>';
+  var mons=h.monsters&&h.monsters.length?"<ul>"+h.monsters.map(function(m){return"<li>"+esc(m)+"</li>"}).join("")+"</ul>":'<span class="nc">Monstros em breve.</span>';
+  $("sheet").innerHTML='<div class="sh-img">'+(h.image?'<img alt="" src="'+esc(h.image)+'">':(h.monsters&&h.monsters[0]?'<img alt="" src="'+esc(sprite(h.monsters[0]))+'" onerror="this.remove()">':"🗺"))+'<button class="btn x" id="cl" aria-label="Fechar">✕</button></div>'+
+   '<div class="sh-b"><h2>'+esc(h.name)+'</h2><div class="tags"><span class="tag a">Level '+h.minLevel+'+</span>'+h.vocations.map(function(v){return'<span class="tag">'+esc(VOCN[v]||v)+'</span>'}).join("")+(h.city?'<span class="tag">'+esc(h.city)+'</span>':"")+'</div>'+
+   '<div class="kv"><div><small>Exp/h</small><b>'+fmt(h.exp)+'</b></div><div><small>Loot/h</small><b>'+fmt(h.loot)+'</b></div></div>'+
+   '<h4>Coordenadas</h4><div>'+esc(coord)+'</div><h4>Monstros</h4>'+mons+'<h4>Como chegar (a partir do DP)</h4>'+route+
+   '<div class="row">'+(c?'<button class="btn p" id="go2">Ver no mapa</button><button class="btn" id="cp">Copiar coordenadas</button><a class="btn" target="_blank" rel="noopener" href="https://tibiamaps.io/map#'+c.x+','+c.y+','+c.z+':3">TibiaMaps ↗</a>':"")+
+   (h.video?'<a class="btn p" target="_blank" rel="noopener" href="https://www.youtube.com/watch?v='+esc(h.video)+'">▶ Assistir no YouTube</a>':"")+
+   '<a class="btn" target="_blank" rel="noopener" href="https://tibia.fandom.com/wiki/Special:Search?query='+encodeURIComponent(h.name)+'">TibiaWiki ↗</a></div>'+
+   (h.video?'<p style="color:var(--mu);font-size:12px;margin-top:12px">Vídeo do canal '+esc(h.channel||"")+(h.source?' · dados: <a style="color:var(--ac2)" target="_blank" rel="noopener" href="'+esc(h.source)+'">Intibia.com ↗</a>':"")+'</p>':"")+'</div>';
+  $("sheet").classList.add("open");
+  $("cl").onclick=function(){$("sheet").classList.remove("open");active=null;drawHunts();history.replaceState(null,"",location.pathname)};
+  if(c){
+    $("go2").onclick=function(){goTo(h)};
+    $("cp").onclick=function(){var t=c.x+","+c.y+","+c.z;(navigator.clipboard?navigator.clipboard.writeText(t):Promise.reject()).then(function(){$("cp").textContent="Copiado ✓"},function(){prompt("Copie:",t)})};
+    if(fly)goTo(h);
+  }
+  drawHunts();history.replaceState(null,"","#"+h.id);
+}
+function goTo(h){if(!h.coords)return;if(h.coords.z!==floor&&(meta.floors||[]).indexOf(h.coords.z)>=0)setFloor(h.coords.z);map.flyTo(ll(h.coords.x,h.coords.y),2,{duration:1.1})}
+
+function start(){
+  map=L.map("map",{crs:L.CRS.Simple,minZoom:-meta.levels,maxZoom:6,zoomSnap:.5,zoomDelta:.5,wheelPxPerZoomLevel:100,zoomControl:false,
+    maxBounds:L.latLngBounds([-meta.height-200,-200],[200,meta.width+200]),maxBoundsViscosity:.9});
+  var zc=L.control.zoom({position:"topright",zoomInTitle:"Aproximar",zoomOutTitle:"Afastar"}).addTo(map);
+  $("zoomhost").appendChild(zc.getContainer());
+  huntLayer.addTo(map);poiLayer.addTo(map);crLayer.addTo(map);
+  map.setView(ll(32369,32241),-2);
+  setFloor((meta.floors||[7]).indexOf(7)>=0?7:meta.floors[0]);zoomClasses();
+  map.on("zoomend",zoomClasses);
+  map.on("mousemove",function(e){var p=xy(e.latlng);$("coord").textContent=p.x+", "+p.y+", "+floor});
+  map.on("contextmenu",function(e){var p=xy(e.latlng),t=p.x+","+p.y+","+floor;if(navigator.clipboard)navigator.clipboard.writeText(t);$("coord").textContent="copiado: "+t});
+  renderCards();
+
+  $("up").onclick=function(){floorStep(-1)};$("down").onclick=function(){floorStep(1)};
+  $("fs").onclick=function(){var d=document;if(d.fullscreenElement)d.exitFullscreen();else if(d.documentElement.requestFullscreen)d.documentElement.requestFullscreen()};
+  $("lyb").onclick=function(){$("lay").hidden=!$("lay").hidden};
+  $("lay").addEventListener("change",function(e){var l=e.target.dataset.l;if(l)map.getContainer().classList.toggle("hide-"+l,!e.target.checked)});
+  $("burger").onclick=function(e){e.stopPropagation();$("menu").hidden=!$("menu").hidden};
+  $("mClear").onclick=function(){clearAll();$("menu").hidden=true};
+  $("hide").onclick=function(){$("dock").classList.add("hid");$("chips").hidden=true;$("show").hidden=false};
+  $("show").onclick=function(){$("dock").classList.remove("hid");$("chips").hidden=false;$("show").hidden=true};
+  ["lv","voc","sort"].forEach(function(i){$(i).addEventListener("input",renderCards)});
+  $("addc").onclick=function(e){e.stopPropagation();$("fp").hidden=true;var o=$("pc").hidden;$("pc").hidden=!o;if(o)loadSpawns(function(){pcList();$("pcq").focus()})};
+  $("pcq").addEventListener("input",pcList);
+  $("pcl").addEventListener("click",function(e){var r=e.target.closest(".sg");if(r&&r.dataset.n){addCreature(r.dataset.n);setTimeout(pcList,50)}});
+  $("filt").onclick=function(e){e.stopPropagation();$("pc").hidden=true;$("fp").hidden=!$("fp").hidden};
+  ["fv","fc"].forEach(function(i){$(i).addEventListener("change",renderCards)});
+  $("cards").addEventListener("click",function(e){var c=e.target.closest(".cd");if(!c)return;var h=hunts.filter(function(x){return x.id===c.dataset.id})[0];if(h)openSheet(h,true)});
+  $("chips").addEventListener("click",function(e){
+    var b=e.target.closest("button");if(!b)return;var k=b.dataset.x;
+    if(k==="all")return clearAll();
+    if(k==="voc")$("voc").value="";else if(k==="lv")$("lv").value="";else if(k[0]==="c")creatures.splice(+k.slice(1),1);
+    drawCreatures();renderCards();
+  });
+  var q=$("q");
+  q.addEventListener("focus",function(){loadSpawns(showSug)});
+  q.addEventListener("input",function(){if(!spawns)loadSpawns(showSug);else showSug()});
+  q.addEventListener("keydown",function(e){if(e.key==="Enter"&&sugList[0])pick(sugList[0]);if(e.key==="Escape")$("sug").hidden=true});
+  $("go").onclick=function(){if(sugList[0])pick(sugList[0])};
+  $("sug").addEventListener("mousedown",function(e){var s=e.target.closest(".sg");if(s)pick(sugList[+s.dataset.i])});
+  document.addEventListener("click",function(e){if(!e.target.closest("#srch"))$("sug").hidden=true;if(!e.target.closest("#menu"))$("menu").hidden=true;if(!e.target.closest("#pc,#fp"))$("pc").hidden=$("fp").hidden=true});
+  var id=decodeURIComponent(location.hash.slice(1)),h0=hunts.filter(function(x){return x.id===id})[0];if(h0)openSheet(h0,true);
+}
+Promise.all([getJSON(TILES+"/meta.json"),getJSON("data/hunts.json"),getJSON("data/markers.json")]).then(function(r){
+  meta=r[0];hunts=r[1]||[];markers=r[2]||[];var ok=!!meta;
+  if(!meta)meta={width:2560,height:2048,originX:31744,originY:30976,levels:4,floors:[7]};
+  start();if(!ok)warn("Tiles não encontrados. Rode build_tiles.py e publique a pasta tiles/ (veja o README).");
+});
+})();
+</script>
+</body>
+</html>

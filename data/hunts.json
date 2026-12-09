@@ -1,0 +1,7096 @@
+[
+ {
+  "id": "amazon-camp-venore",
+  "name": "Amazon Camp Venore",
+  "minLevel": 8,
+  "vocations": [
+   "knight",
+   "paladin",
+   "sorcerer",
+   "druid",
+   "monk"
+  ],
+  "exp": 5,
+  "loot": 15,
+  "city": null,
+  "coords": null,
+  "monsters": [],
+  "route": [],
+  "video": null,
+  "channel": null,
+  "source": null,
+  "supplies": [],
+  "imbuements": [],
+  "image": null
+ },
+ {
+  "id": "crocodiles-port-hope",
+  "name": "Crocodiles Port Hope",
+  "minLevel": 8,
+  "vocations": [
+   "knight",
+   "paladin",
+   "sorcerer",
+   "druid",
+   "monk"
+  ],
+  "exp": 25,
+  "loot": 4,
+  "city": null,
+  "coords": null,
+  "monsters": [],
+  "route": [],
+  "video": null,
+  "channel": null,
+  "source": null,
+  "supplies": [],
+  "imbuements": [],
+  "image": null
+ },
+ {
+  "id": "edron-troll-goblin-peninsula",
+  "name": "Edron Troll-Goblin Peninsula",
+  "minLevel": 8,
+  "vocations": [
+   "knight",
+   "paladin",
+   "sorcerer",
+   "druid",
+   "monk"
+  ],
+  "exp": 10,
+  "loot": 5,
+  "city": null,
+  "coords": null,
+  "monsters": [],
+  "route": [],
+  "video": null,
+  "channel": null,
+  "source": null,
+  "supplies": [],
+  "imbuements": [],
+  "image": null
+ },
+ {
+  "id": "fibula-rotworm-cave",
+  "name": "Fibula Rotworm Cave",
+  "minLevel": 8,
+  "vocations": [
+   "knight",
+   "paladin",
+   "sorcerer",
+   "druid",
+   "monk"
+  ],
+  "exp": 12,
+  "loot": 3,
+  "city": null,
+  "coords": null,
+  "monsters": [],
+  "route": [],
+  "video": null,
+  "channel": null,
+  "source": null,
+  "supplies": [],
+  "imbuements": [],
+  "image": null
+ },
+ {
+  "id": "larva-ankrahmun",
+  "name": "Larva Ankrahmun",
+  "minLevel": 8,
+  "vocations": [
+   "knight",
+   "paladin",
+   "sorcerer",
+   "druid",
+   "monk"
+  ],
+  "exp": 30,
+  "loot": 3,
+  "city": null,
+  "coords": null,
+  "monsters": [],
+  "route": [],
+  "video": null,
+  "channel": null,
+  "source": null,
+  "supplies": [],
+  "imbuements": [],
+  "image": null
+ },
+ {
+  "id": "mistrock-cyclops-stealth-ring",
+  "name": "Mistrock Cyclops (Stealth Ring)",
+  "minLevel": 8,
+  "vocations": [
+   "knight"
+  ],
+  "exp": 80,
+  "loot": 5,
+  "city": null,
+  "coords": null,
+  "monsters": [],
+  "route": [],
+  "video": null,
+  "channel": null,
+  "source": null,
+  "supplies": [],
+  "imbuements": [],
+  "image": null
+ },
+ {
+  "id": "rotworms-liberty-bay-darashia",
+  "name": "Rotworms Liberty Bay/Darashia",
+  "minLevel": 8,
+  "vocations": [
+   "knight",
+   "paladin",
+   "sorcerer",
+   "druid",
+   "monk"
+  ],
+  "exp": 35,
+  "loot": 5,
+  "city": null,
+  "coords": null,
+  "monsters": [],
+  "route": [],
+  "video": null,
+  "channel": null,
+  "source": null,
+  "supplies": [],
+  "imbuements": [],
+  "image": null
+ },
+ {
+  "id": "swamp-troll-cave-venore",
+  "name": "Swamp Troll Cave (Venore)",
+  "minLevel": 8,
+  "vocations": [
+   "knight",
+   "paladin",
+   "sorcerer",
+   "druid",
+   "monk"
+  ],
+  "exp": 23,
+  "loot": 11,
+  "city": null,
+  "coords": null,
+  "monsters": [
+   "Swamp Troll",
+   "Slug",
+   "Rotworm",
+   "Bat",
+   "Cave Rat"
+  ],
+  "route": [],
+  "video": null,
+  "channel": null,
+  "source": null,
+  "supplies": [],
+  "imbuements": [],
+  "image": null
+ },
+ {
+  "id": "swamp-trolls-port-hope-venore",
+  "name": "Swamp Trolls Port Hope/Venore",
+  "minLevel": 8,
+  "vocations": [
+   "knight",
+   "paladin",
+   "sorcerer",
+   "druid",
+   "monk"
+  ],
+  "exp": 25,
+  "loot": 50,
+  "city": null,
+  "coords": null,
+  "monsters": [],
+  "route": [],
+  "video": null,
+  "channel": null,
+  "source": null,
+  "supplies": [],
+  "imbuements": [],
+  "image": null
+ },
+ {
+  "id": "darashia-rotworm-cave",
+  "name": "Darashia Rotworm Cave",
+  "minLevel": 10,
+  "vocations": [
+   "knight",
+   "paladin",
+   "sorcerer",
+   "druid",
+   "monk"
+  ],
+  "exp": 15,
+  "loot": 4,
+  "city": null,
+  "coords": null,
+  "monsters": [],
+  "route": [],
+  "video": null,
+  "channel": null,
+  "source": null,
+  "supplies": [],
+  "imbuements": [],
+  "image": null
+ },
+ {
+  "id": "edron-rotworm-cave",
+  "name": "Edron Rotworm Cave",
+  "minLevel": 10,
+  "vocations": [
+   "knight",
+   "paladin",
+   "sorcerer",
+   "druid",
+   "monk"
+  ],
+  "exp": 14,
+  "loot": 4,
+  "city": null,
+  "coords": null,
+  "monsters": [],
+  "route": [],
+  "video": null,
+  "channel": null,
+  "source": null,
+  "supplies": [],
+  "imbuements": [],
+  "image": null
+ },
+ {
+  "id": "forgotten-tomb",
+  "name": "Forgotten Tomb",
+  "minLevel": 10,
+  "vocations": [
+   "knight",
+   "paladin",
+   "sorcerer",
+   "druid",
+   "monk"
+  ],
+  "exp": 55,
+  "loot": 50,
+  "city": null,
+  "coords": null,
+  "monsters": [
+   "Skeleton",
+   "Ghoul",
+   "Mummy",
+   "Gargoyle",
+   "Crypt Shambler"
+  ],
+  "route": [],
+  "video": null,
+  "channel": null,
+  "source": null,
+  "supplies": [],
+  "imbuements": [],
+  "image": null
+ },
+ {
+  "id": "mistrock",
+  "name": "Mistrock",
+  "minLevel": 10,
+  "vocations": [
+   "knight",
+   "paladin",
+   "sorcerer",
+   "druid",
+   "monk"
+  ],
+  "exp": 50,
+  "loot": null,
+  "city": null,
+  "coords": null,
+  "monsters": [
+   "Blood Crab"
+  ],
+  "route": [],
+  "video": null,
+  "channel": null,
+  "source": null,
+  "supplies": [],
+  "imbuements": [],
+  "image": null
+ },
+ {
+  "id": "mother-of-scarabs-lair",
+  "name": "Mother of Scarabs Lair",
+  "minLevel": 10,
+  "vocations": [
+   "knight",
+   "paladin",
+   "sorcerer",
+   "druid",
+   "monk"
+  ],
+  "exp": 395,
+  "loot": 225,
+  "city": null,
+  "coords": null,
+  "monsters": [
+   "Larva",
+   "Mummy",
+   "Scarab",
+   "Bonebeast",
+   "Necromancer"
+  ],
+  "route": [],
+  "video": null,
+  "channel": null,
+  "source": null,
+  "supplies": [],
+  "imbuements": [],
+  "image": null
+ },
+ {
+  "id": "venore-amazon-camp",
+  "name": "Venore Amazon Camp",
+  "minLevel": 10,
+  "vocations": [
+   "knight",
+   "paladin",
+   "sorcerer",
+   "druid",
+   "monk"
+  ],
+  "exp": 58,
+  "loot": 21,
+  "city": null,
+  "coords": null,
+  "monsters": [
+   "Lion",
+   "Amazon",
+   "Poacher",
+   "Ghoul",
+   "Valkyrie"
+  ],
+  "route": [],
+  "video": null,
+  "channel": null,
+  "source": null,
+  "supplies": [],
+  "imbuements": [],
+  "image": null
+ },
+ {
+  "id": "drefia-surface",
+  "name": "Drefia Surface",
+  "minLevel": 12,
+  "vocations": [
+   "sorcerer",
+   "druid"
+  ],
+  "exp": 75,
+  "loot": 50,
+  "city": null,
+  "coords": null,
+  "monsters": [],
+  "route": [],
+  "video": null,
+  "channel": null,
+  "source": null,
+  "supplies": [],
+  "imbuements": [],
+  "image": null
+ },
+ {
+  "id": "edron-forgotten-tomb",
+  "name": "Edron Forgotten Tomb",
+  "minLevel": 12,
+  "vocations": [
+   "sorcerer",
+   "druid"
+  ],
+  "exp": 75,
+  "loot": 50,
+  "city": null,
+  "coords": null,
+  "monsters": [],
+  "route": [],
+  "video": null,
+  "channel": null,
+  "source": null,
+  "supplies": [],
+  "imbuements": [],
+  "image": null
+ },
+ {
+  "id": "fenrock-tortoises-crocodiles",
+  "name": "Fenrock Tortoises & Crocodiles",
+  "minLevel": 13,
+  "vocations": [
+   "knight"
+  ],
+  "exp": 30,
+  "loot": 50,
+  "city": null,
+  "coords": null,
+  "monsters": [],
+  "route": [],
+  "video": null,
+  "channel": null,
+  "source": null,
+  "supplies": [],
+  "imbuements": [],
+  "image": null
+ },
+ {
+  "id": "coryms-port-hope-stealth-ring",
+  "name": "Coryms Port Hope (Stealth Ring)",
+  "minLevel": 14,
+  "vocations": [
+   "sorcerer",
+   "druid"
+  ],
+  "exp": 100,
+  "loot": -5,
+  "city": null,
+  "coords": null,
+  "monsters": [],
+  "route": [],
+  "video": null,
+  "channel": null,
+  "source": null,
+  "supplies": [],
+  "imbuements": [],
+  "image": null
+ },
+ {
+  "id": "mintwallin-minotaurs",
+  "name": "Mintwallin Minotaurs",
+  "minLevel": 15,
+  "vocations": [
+   "knight"
+  ],
+  "exp": 25,
+  "loot": 10,
+  "city": null,
+  "coords": null,
+  "monsters": [],
+  "route": [],
+  "video": null,
+  "channel": null,
+  "source": null,
+  "supplies": [],
+  "imbuements": [],
+  "image": null
+ },
+ {
+  "id": "elves-yalahar",
+  "name": "Elves Yalahar",
+  "minLevel": 16,
+  "vocations": [
+   "knight",
+   "paladin",
+   "sorcerer",
+   "druid",
+   "monk"
+  ],
+  "exp": 50,
+  "loot": 75,
+  "city": null,
+  "coords": null,
+  "monsters": [],
+  "route": [],
+  "video": null,
+  "channel": null,
+  "source": null,
+  "supplies": [],
+  "imbuements": [],
+  "image": null
+ },
+ {
+  "id": "tarantulas-port-hope",
+  "name": "Tarantulas Port Hope",
+  "minLevel": 16,
+  "vocations": [
+   "knight",
+   "paladin",
+   "sorcerer",
+   "druid",
+   "monk"
+  ],
+  "exp": 55,
+  "loot": 10,
+  "city": null,
+  "coords": null,
+  "monsters": [],
+  "route": [],
+  "video": null,
+  "channel": null,
+  "source": null,
+  "supplies": [],
+  "imbuements": [],
+  "image": null
+ },
+ {
+  "id": "yalahar-darashia-minotaurs-stealth-ring",
+  "name": "Yalahar/Darashia Minotaurs (Stealth Ring)",
+  "minLevel": 16,
+  "vocations": [
+   "knight"
+  ],
+  "exp": 50,
+  "loot": -5,
+  "city": null,
+  "coords": null,
+  "monsters": [],
+  "route": [],
+  "video": null,
+  "channel": null,
+  "source": null,
+  "supplies": [],
+  "imbuements": [],
+  "image": null
+ },
+ {
+  "id": "alchemist-quarter",
+  "name": "Alchemist Quarter",
+  "minLevel": 20,
+  "vocations": [
+   "knight",
+   "paladin",
+   "sorcerer",
+   "druid",
+   "monk"
+  ],
+  "exp": 325,
+  "loot": 110,
+  "city": null,
+  "coords": null,
+  "monsters": [
+   "Mutated Human",
+   "Mercury Blob",
+   "Slime",
+   "Acid Blob",
+   "Mutated Rat"
+  ],
+  "route": [],
+  "video": null,
+  "channel": null,
+  "source": null,
+  "supplies": [],
+  "imbuements": [],
+  "image": null
+ },
+ {
+  "id": "corym-mines",
+  "name": "Corym Mines",
+  "minLevel": 20,
+  "vocations": [
+   "knight",
+   "paladin",
+   "sorcerer",
+   "druid",
+   "monk"
+  ],
+  "exp": 205,
+  "loot": 130,
+  "city": null,
+  "coords": null,
+  "monsters": [
+   "Corym Charlatan",
+   "Corym Skirmisher",
+   "Corym Vanguard",
+   "Bat",
+   "Cave Rat"
+  ],
+  "route": [],
+  "video": null,
+  "channel": null,
+  "source": null,
+  "supplies": [],
+  "imbuements": [],
+  "image": null
+ },
+ {
+  "id": "dworcs-port-hope",
+  "name": "Dworcs Port Hope",
+  "minLevel": 20,
+  "vocations": [
+   "knight"
+  ],
+  "exp": 30,
+  "loot": 15,
+  "city": null,
+  "coords": null,
+  "monsters": [],
+  "route": [],
+  "video": null,
+  "channel": null,
+  "source": null,
+  "supplies": [],
+  "imbuements": [],
+  "image": null
+ },
+ {
+  "id": "edron-earth-elementals",
+  "name": "Edron Earth Elementals",
+  "minLevel": 20,
+  "vocations": [
+   "sorcerer",
+   "druid"
+  ],
+  "exp": 150,
+  "loot": 10,
+  "city": null,
+  "coords": null,
+  "monsters": [],
+  "route": [],
+  "video": null,
+  "channel": null,
+  "source": null,
+  "supplies": [],
+  "imbuements": [],
+  "image": null
+ },
+ {
+  "id": "krimhorn-barbarian-camp",
+  "name": "Krimhorn Barbarian Camp",
+  "minLevel": 20,
+  "vocations": [
+   "knight"
+  ],
+  "exp": 100,
+  "loot": 3,
+  "city": null,
+  "coords": null,
+  "monsters": [],
+  "route": [],
+  "video": null,
+  "channel": null,
+  "source": null,
+  "supplies": [],
+  "imbuements": [],
+  "image": null
+ },
+ {
+  "id": "meriana-gargoyle-cave",
+  "name": "Meriana Gargoyle Cave",
+  "minLevel": 20,
+  "vocations": [
+   "knight",
+   "paladin",
+   "sorcerer",
+   "druid",
+   "monk"
+  ],
+  "exp": 220,
+  "loot": 300,
+  "city": null,
+  "coords": null,
+  "monsters": [
+   "Tarantula",
+   "Gargoyle",
+   "Stone Golem",
+   "Blood Crab",
+   "Thornback Tortoise"
+  ],
+  "route": [],
+  "video": null,
+  "channel": null,
+  "source": null,
+  "supplies": [],
+  "imbuements": [],
+  "image": null
+ },
+ {
+  "id": "mount-sternum-undead",
+  "name": "Mount Sternum Undead",
+  "minLevel": 20,
+  "vocations": [
+   "knight"
+  ],
+  "exp": 60,
+  "loot": 20,
+  "city": null,
+  "coords": null,
+  "monsters": [],
+  "route": [],
+  "video": null,
+  "channel": null,
+  "source": null,
+  "supplies": [],
+  "imbuements": [],
+  "image": null
+ },
+ {
+  "id": "mutated-humans-yalahar-single-target",
+  "name": "Mutated Humans Yalahar (single target)",
+  "minLevel": 20,
+  "vocations": [
+   "knight"
+  ],
+  "exp": 85,
+  "loot": 5,
+  "city": null,
+  "coords": null,
+  "monsters": [],
+  "route": [],
+  "video": null,
+  "channel": null,
+  "source": null,
+  "supplies": [],
+  "imbuements": [],
+  "image": null
+ },
+ {
+  "id": "stonerefiners-stealth-ring",
+  "name": "Stonerefiners (Stealth Ring)",
+  "minLevel": 20,
+  "vocations": [
+   "knight",
+   "sorcerer",
+   "druid"
+  ],
+  "exp": 100,
+  "loot": 20,
+  "city": null,
+  "coords": null,
+  "monsters": [],
+  "route": [],
+  "video": null,
+  "channel": null,
+  "source": null,
+  "supplies": [],
+  "imbuements": [],
+  "image": null
+ },
+ {
+  "id": "tiquanda-corym-cave",
+  "name": "Tiquanda Corym Cave",
+  "minLevel": 20,
+  "vocations": [
+   "knight",
+   "paladin",
+   "sorcerer",
+   "druid",
+   "monk"
+  ],
+  "exp": 202,
+  "loot": 300,
+  "city": null,
+  "coords": null,
+  "monsters": [
+   "Corym Charlatan",
+   "Corym Skirmisher",
+   "Corym Vanguard"
+  ],
+  "route": [],
+  "video": null,
+  "channel": null,
+  "source": null,
+  "supplies": [],
+  "imbuements": [],
+  "image": null
+ },
+ {
+  "id": "venore-salamander-cave",
+  "name": "Venore Salamander Cave",
+  "minLevel": 20,
+  "vocations": [
+   "knight",
+   "paladin",
+   "sorcerer",
+   "druid",
+   "monk"
+  ],
+  "exp": 35,
+  "loot": 45,
+  "city": null,
+  "coords": null,
+  "monsters": [],
+  "route": [],
+  "video": null,
+  "channel": null,
+  "source": null,
+  "supplies": [],
+  "imbuements": [],
+  "image": null
+ },
+ {
+  "id": "mistrock-cyclops",
+  "name": "Mistrock Cyclops",
+  "minLevel": 25,
+  "vocations": [
+   "sorcerer",
+   "druid"
+  ],
+  "exp": 130,
+  "loot": 30,
+  "city": null,
+  "coords": null,
+  "monsters": [],
+  "route": [],
+  "video": null,
+  "channel": null,
+  "source": null,
+  "supplies": [],
+  "imbuements": [],
+  "image": null
+ },
+ {
+  "id": "banuta-2",
+  "name": "Banuta -2",
+  "minLevel": 30,
+  "vocations": [
+   "knight",
+   "paladin",
+   "sorcerer",
+   "druid",
+   "monk"
+  ],
+  "exp": 210,
+  "loot": 250,
+  "city": null,
+  "coords": null,
+  "monsters": [
+   "Sibang",
+   "Kongra",
+   "Merlkin"
+  ],
+  "route": [],
+  "video": null,
+  "channel": null,
+  "source": null,
+  "supplies": [],
+  "imbuements": [],
+  "image": null
+ },
+ {
+  "id": "chor",
+  "name": "Chor",
+  "minLevel": 30,
+  "vocations": [
+   "knight",
+   "paladin",
+   "sorcerer",
+   "druid",
+   "monk"
+  ],
+  "exp": 325,
+  "loot": null,
+  "city": null,
+  "coords": null,
+  "monsters": [
+   "Poison Spider",
+   "Bat",
+   "Cobra",
+   "Crocodile",
+   "Larva"
+  ],
+  "route": [],
+  "video": null,
+  "channel": null,
+  "source": null,
+  "supplies": [],
+  "imbuements": [],
+  "image": null
+ },
+ {
+  "id": "dryad-gardens",
+  "name": "Dryad Gardens",
+  "minLevel": 30,
+  "vocations": [
+   "knight",
+   "paladin",
+   "sorcerer",
+   "druid",
+   "monk"
+  ],
+  "exp": 220,
+  "loot": 400,
+  "city": null,
+  "coords": null,
+  "monsters": [
+   "Rabbit",
+   "Deer",
+   "Emerald Damselfly",
+   "Leaf Golem",
+   "Marsh Stalker"
+  ],
+  "route": [],
+  "video": null,
+  "channel": null,
+  "source": null,
+  "supplies": [],
+  "imbuements": [],
+  "image": null
+ },
+ {
+  "id": "edron-cyclopolis",
+  "name": "Edron Cyclopolis",
+  "minLevel": 30,
+  "vocations": [
+   "knight"
+  ],
+  "exp": 85,
+  "loot": 6,
+  "city": null,
+  "coords": null,
+  "monsters": [],
+  "route": [],
+  "video": null,
+  "channel": null,
+  "source": null,
+  "supplies": [],
+  "imbuements": [],
+  "image": null
+ },
+ {
+  "id": "forbidden-lands",
+  "name": "Forbidden Lands",
+  "minLevel": 30,
+  "vocations": [
+   "knight",
+   "paladin",
+   "sorcerer",
+   "druid",
+   "monk"
+  ],
+  "exp": null,
+  "loot": 120,
+  "city": null,
+  "coords": null,
+  "monsters": [
+   "Snake",
+   "Crab",
+   "Cobra",
+   "Centipede",
+   "Tiger"
+  ],
+  "route": [],
+  "video": null,
+  "channel": null,
+  "source": null,
+  "supplies": [],
+  "imbuements": [],
+  "image": null
+ },
+ {
+  "id": "laguna-islands",
+  "name": "Laguna Islands",
+  "minLevel": 30,
+  "vocations": [
+   "knight",
+   "paladin",
+   "sorcerer",
+   "druid",
+   "monk"
+  ],
+  "exp": 235,
+  "loot": 500,
+  "city": null,
+  "coords": null,
+  "monsters": [
+   "Amazon",
+   "Azure Frog",
+   "Crab",
+   "Crocodile",
+   "Seagull"
+  ],
+  "route": [],
+  "video": null,
+  "channel": null,
+  "source": null,
+  "supplies": [],
+  "imbuements": [],
+  "image": null
+ },
+ {
+  "id": "peninsula-tomb",
+  "name": "Peninsula Tomb",
+  "minLevel": 30,
+  "vocations": [
+   "knight",
+   "paladin",
+   "sorcerer",
+   "druid",
+   "monk"
+  ],
+  "exp": 315,
+  "loot": 80,
+  "city": null,
+  "coords": null,
+  "monsters": [
+   "Snake",
+   "Spider",
+   "Poison Spider",
+   "Skeleton",
+   "Lion"
+  ],
+  "route": [],
+  "video": null,
+  "channel": null,
+  "source": null,
+  "supplies": [],
+  "imbuements": [],
+  "image": null
+ },
+ {
+  "id": "treasure-island",
+  "name": "Treasure Island",
+  "minLevel": 30,
+  "vocations": [
+   "knight",
+   "paladin",
+   "sorcerer",
+   "druid",
+   "monk"
+  ],
+  "exp": 200,
+  "loot": 300,
+  "city": null,
+  "coords": null,
+  "monsters": [
+   "Seagull",
+   "Crab",
+   "Larva",
+   "Scorpion",
+   "Blood Crab"
+  ],
+  "route": [],
+  "video": null,
+  "channel": null,
+  "source": null,
+  "supplies": [],
+  "imbuements": [],
+  "image": null
+ },
+ {
+  "id": "cemetery-quarter",
+  "name": "Cemetery Quarter",
+  "minLevel": 40,
+  "vocations": [
+   "knight",
+   "paladin",
+   "sorcerer",
+   "druid",
+   "monk"
+  ],
+  "exp": 255,
+  "loot": 105,
+  "city": null,
+  "coords": null,
+  "monsters": [
+   "Skeleton",
+   "Ghoul",
+   "Crypt Shambler",
+   "Demon Skeleton",
+   "Zombie"
+  ],
+  "route": [],
+  "video": null,
+  "channel": null,
+  "source": null,
+  "supplies": [],
+  "imbuements": [],
+  "image": null
+ },
+ {
+  "id": "grimvale-1-2-3",
+  "name": "Grimvale -1/-2/-3",
+  "minLevel": 50,
+  "vocations": [
+   "knight",
+   "paladin",
+   "sorcerer",
+   "druid",
+   "monk"
+  ],
+  "exp": 230,
+  "loot": null,
+  "city": null,
+  "coords": null,
+  "monsters": [
+   "Badger",
+   "Werebadger",
+   "Wereboar"
+  ],
+  "route": [],
+  "video": null,
+  "channel": null,
+  "source": null,
+  "supplies": [],
+  "imbuements": [],
+  "image": null
+ },
+ {
+  "id": "killer-caiman-cave",
+  "name": "Killer Caiman Cave",
+  "minLevel": 50,
+  "vocations": [
+   "knight",
+   "paladin",
+   "sorcerer",
+   "druid",
+   "monk"
+  ],
+  "exp": 320,
+  "loot": null,
+  "city": null,
+  "coords": null,
+  "monsters": [
+   "Killer Caiman"
+  ],
+  "route": [],
+  "video": null,
+  "channel": null,
+  "source": null,
+  "supplies": [],
+  "imbuements": [],
+  "image": null
+ },
+ {
+  "id": "lion-s-rock",
+  "name": "Lion's Rock",
+  "minLevel": 50,
+  "vocations": [
+   "knight",
+   "paladin",
+   "sorcerer",
+   "druid",
+   "monk"
+  ],
+  "exp": 437,
+  "loot": 50,
+  "city": null,
+  "coords": null,
+  "monsters": [
+   "Cobra",
+   "Larva",
+   "Scorpion",
+   "Ghoul",
+   "Scarab"
+  ],
+  "route": [],
+  "video": null,
+  "channel": null,
+  "source": null,
+  "supplies": [],
+  "imbuements": [],
+  "image": null
+ },
+ {
+  "id": "middle-spike",
+  "name": "Middle Spike",
+  "minLevel": 50,
+  "vocations": [
+   "knight",
+   "paladin",
+   "sorcerer",
+   "druid",
+   "monk"
+  ],
+  "exp": 775,
+  "loot": 150,
+  "city": null,
+  "coords": null,
+  "monsters": [
+   "Clay Guardian",
+   "Earth Elemental",
+   "Mutated Rat",
+   "Crystalcrusher",
+   "Bonebeast"
+  ],
+  "route": [],
+  "video": null,
+  "channel": null,
+  "source": null,
+  "supplies": [],
+  "imbuements": [],
+  "image": null
+ },
+ {
+  "id": "nibelor-ice-cave",
+  "name": "Nibelor Ice Cave",
+  "minLevel": 50,
+  "vocations": [
+   "knight",
+   "paladin",
+   "sorcerer",
+   "druid",
+   "monk"
+  ],
+  "exp": 450,
+  "loot": 400,
+  "city": null,
+  "coords": null,
+  "monsters": [
+   "Ice Golem",
+   "Crystal Spider"
+  ],
+  "route": [],
+  "video": null,
+  "channel": null,
+  "source": null,
+  "supplies": [],
+  "imbuements": [],
+  "image": null
+ },
+ {
+  "id": "ramoa",
+  "name": "Ramoa",
+  "minLevel": 50,
+  "vocations": [
+   "knight",
+   "paladin",
+   "sorcerer",
+   "druid",
+   "monk"
+  ],
+  "exp": 350,
+  "loot": null,
+  "city": null,
+  "coords": null,
+  "monsters": [
+   "Cobra",
+   "Scorpion",
+   "Ghost",
+   "Crypt Shambler",
+   "Demon Skeleton"
+  ],
+  "route": [],
+  "video": null,
+  "channel": null,
+  "source": null,
+  "supplies": [],
+  "imbuements": [],
+  "image": null
+ },
+ {
+  "id": "tiquanda-water-elemental-cave",
+  "name": "Tiquanda/Water Elemental Cave",
+  "minLevel": 50,
+  "vocations": [
+   "knight",
+   "paladin",
+   "sorcerer",
+   "druid",
+   "monk"
+  ],
+  "exp": 535,
+  "loot": null,
+  "city": null,
+  "coords": null,
+  "monsters": [
+   "Water Elemental",
+   "Quara Mantassin Scout"
+  ],
+  "route": [],
+  "video": null,
+  "channel": null,
+  "source": null,
+  "supplies": [],
+  "imbuements": [],
+  "image": null
+ },
+ {
+  "id": "vandura-mountain",
+  "name": "Vandura Mountain",
+  "minLevel": 50,
+  "vocations": [
+   "knight",
+   "paladin",
+   "sorcerer",
+   "druid",
+   "monk"
+  ],
+  "exp": 510,
+  "loot": 125,
+  "city": null,
+  "coords": null,
+  "monsters": [
+   "Nightstalker",
+   "Wyvern",
+   "Bonebeast",
+   "Giant Spider",
+   "Earth Elemental"
+  ],
+  "route": [],
+  "video": null,
+  "channel": null,
+  "source": null,
+  "supplies": [],
+  "imbuements": [],
+  "image": null
+ },
+ {
+  "id": "vengoth-castle",
+  "name": "Vengoth/Castle",
+  "minLevel": 50,
+  "vocations": [
+   "knight",
+   "paladin",
+   "sorcerer",
+   "druid",
+   "monk"
+  ],
+  "exp": 375,
+  "loot": null,
+  "city": null,
+  "coords": null,
+  "monsters": [
+   "Vampire Bride",
+   "Werewolf",
+   "Hellspawn",
+   "Vampire",
+   "Mutated Bat"
+  ],
+  "route": [],
+  "video": null,
+  "channel": null,
+  "source": null,
+  "supplies": [],
+  "imbuements": [],
+  "image": null
+ },
+ {
+  "id": "alchemist-quarter-mutated-humans",
+  "name": "Alchemist Quarter - Mutated Humans",
+  "minLevel": 60,
+  "vocations": [
+   "knight",
+   "paladin",
+   "sorcerer",
+   "druid",
+   "monk"
+  ],
+  "exp": null,
+  "loot": null,
+  "city": null,
+  "coords": null,
+  "monsters": [],
+  "route": [],
+  "video": null,
+  "channel": null,
+  "source": null,
+  "supplies": [],
+  "imbuements": [],
+  "image": null
+ },
+ {
+  "id": "krailos-steppe",
+  "name": "Krailos Steppe",
+  "minLevel": 60,
+  "vocations": [
+   "knight"
+  ],
+  "exp": 475,
+  "loot": 70,
+  "city": null,
+  "coords": null,
+  "monsters": [],
+  "route": [],
+  "video": null,
+  "channel": null,
+  "source": null,
+  "supplies": [],
+  "imbuements": [],
+  "image": null
+ },
+ {
+  "id": "water-elemental-dungeon",
+  "name": "Water Elemental Dungeon",
+  "minLevel": 60,
+  "vocations": [
+   "knight",
+   "paladin",
+   "sorcerer",
+   "druid",
+   "monk"
+  ],
+  "exp": 650,
+  "loot": 50,
+  "city": null,
+  "coords": null,
+  "monsters": [
+   "Water Elemental",
+   "Quara Hydromancer Scout",
+   "Quara Mantassin Scout",
+   "Quara Pincher Scout",
+   "Massive Water Elemental"
+  ],
+  "route": [],
+  "video": null,
+  "channel": null,
+  "source": null,
+  "supplies": [],
+  "imbuements": [],
+  "image": null
+ },
+ {
+  "id": "werehyaenas-darashia",
+  "name": "Werehyaenas Darashia",
+  "minLevel": 60,
+  "vocations": [
+   "knight",
+   "paladin",
+   "sorcerer",
+   "druid",
+   "monk"
+  ],
+  "exp": 350,
+  "loot": 140,
+  "city": null,
+  "coords": null,
+  "monsters": [],
+  "route": [],
+  "video": null,
+  "channel": null,
+  "source": null,
+  "supplies": [],
+  "imbuements": [],
+  "image": null
+ },
+ {
+  "id": "yalahar-cults",
+  "name": "Yalahar Cults",
+  "minLevel": 60,
+  "vocations": [
+   "paladin"
+  ],
+  "exp": null,
+  "loot": null,
+  "city": null,
+  "coords": null,
+  "monsters": [],
+  "route": [],
+  "video": null,
+  "channel": null,
+  "source": null,
+  "supplies": [],
+  "imbuements": [],
+  "image": null
+ },
+ {
+  "id": "edron-vampire-crypt",
+  "name": "Edron Vampire Crypt",
+  "minLevel": 70,
+  "vocations": [
+   "knight",
+   "sorcerer",
+   "druid"
+  ],
+  "exp": 425,
+  "loot": 125,
+  "city": null,
+  "coords": null,
+  "monsters": [],
+  "route": [],
+  "video": null,
+  "channel": null,
+  "source": null,
+  "supplies": [],
+  "imbuements": [],
+  "image": null
+ },
+ {
+  "id": "fenrock-dragon-lair",
+  "name": "Fenrock Dragon Lair",
+  "minLevel": 70,
+  "vocations": [
+   "knight",
+   "paladin",
+   "sorcerer",
+   "druid",
+   "monk"
+  ],
+  "exp": 950,
+  "loot": 125,
+  "city": null,
+  "coords": null,
+  "monsters": [
+   "Dragon Lord Hatchling",
+   "Dragon Lord"
+  ],
+  "route": [],
+  "video": null,
+  "channel": null,
+  "source": null,
+  "supplies": [],
+  "imbuements": [],
+  "image": null
+ },
+ {
+  "id": "forbidden-temple-carlin",
+  "name": "Forbidden Temple (Carlin)",
+  "minLevel": 70,
+  "vocations": [
+   "knight",
+   "paladin",
+   "sorcerer",
+   "druid",
+   "monk"
+  ],
+  "exp": 1550,
+  "loot": 100,
+  "city": null,
+  "coords": null,
+  "monsters": [
+   "Cult Believer",
+   "Vicious Squire",
+   "Renegade Knight",
+   "Vile Grandmaster",
+   "Cult Enforcer"
+  ],
+  "route": [],
+  "video": null,
+  "channel": null,
+  "source": null,
+  "supplies": [],
+  "imbuements": [],
+  "image": null
+ },
+ {
+  "id": "iksupan-1-2",
+  "name": "Iksupan -1/-2",
+  "minLevel": 70,
+  "vocations": [
+   "knight",
+   "paladin",
+   "sorcerer",
+   "druid",
+   "monk"
+  ],
+  "exp": 812,
+  "loot": 550,
+  "city": null,
+  "coords": null,
+  "monsters": [
+   "Cursed Ape",
+   "Iks Pututu",
+   "Iks Chuka",
+   "Iks Aucar"
+  ],
+  "route": [],
+  "video": null,
+  "channel": null,
+  "source": null,
+  "supplies": [],
+  "imbuements": [],
+  "image": null
+ },
+ {
+  "id": "krailos-ruins",
+  "name": "Krailos Ruins",
+  "minLevel": 70,
+  "vocations": [
+   "knight",
+   "paladin",
+   "sorcerer",
+   "druid",
+   "monk"
+  ],
+  "exp": 1219,
+  "loot": null,
+  "city": null,
+  "coords": null,
+  "monsters": [
+   "Undead Gladiator",
+   "Nightmare Scion",
+   "Nightmare"
+  ],
+  "route": [],
+  "video": null,
+  "channel": null,
+  "source": null,
+  "supplies": [],
+  "imbuements": [],
+  "image": null
+ },
+ {
+  "id": "malada",
+  "name": "Malada",
+  "minLevel": 70,
+  "vocations": [
+   "knight",
+   "paladin",
+   "sorcerer",
+   "druid",
+   "monk"
+  ],
+  "exp": 937,
+  "loot": 300,
+  "city": null,
+  "coords": null,
+  "monsters": [
+   "Seagull",
+   "Tarantula",
+   "Quara Constrictor Scout",
+   "Quara Mantassin Scout",
+   "Quara Pincher Scout"
+  ],
+  "route": [],
+  "video": null,
+  "channel": null,
+  "source": null,
+  "supplies": [],
+  "imbuements": [],
+  "image": null
+ },
+ {
+  "id": "pits-of-inferno",
+  "name": "Pits of Inferno",
+  "minLevel": 70,
+  "vocations": [
+   "knight",
+   "paladin",
+   "sorcerer",
+   "druid",
+   "monk"
+  ],
+  "exp": 900,
+  "loot": 1200,
+  "city": null,
+  "coords": null,
+  "monsters": [
+   "Demon Skeleton",
+   "Spectre",
+   "Nightmare",
+   "Diabolic Imp",
+   "Defiler"
+  ],
+  "route": [],
+  "video": null,
+  "channel": null,
+  "source": null,
+  "supplies": [],
+  "imbuements": [],
+  "image": null
+ },
+ {
+  "id": "wyrms-drefia",
+  "name": "Wyrms Drefia",
+  "minLevel": 70,
+  "vocations": [
+   "knight",
+   "paladin",
+   "sorcerer",
+   "druid",
+   "monk"
+  ],
+  "exp": 350,
+  "loot": 100,
+  "city": null,
+  "coords": null,
+  "monsters": [],
+  "route": [],
+  "video": null,
+  "channel": null,
+  "source": null,
+  "supplies": [],
+  "imbuements": [],
+  "image": null
+ },
+ {
+  "id": "ancient-scarabs",
+  "name": "Ancient Scarabs",
+  "minLevel": 80,
+  "vocations": [
+   "sorcerer",
+   "druid"
+  ],
+  "exp": null,
+  "loot": null,
+  "city": null,
+  "coords": null,
+  "monsters": [],
+  "route": [],
+  "video": null,
+  "channel": null,
+  "source": null,
+  "supplies": [],
+  "imbuements": [],
+  "image": null
+ },
+ {
+  "id": "brimstone-bug-caves",
+  "name": "Brimstone Bug Caves",
+  "minLevel": 80,
+  "vocations": [
+   "knight",
+   "paladin",
+   "sorcerer",
+   "druid",
+   "monk"
+  ],
+  "exp": 900,
+  "loot": 650,
+  "city": null,
+  "coords": null,
+  "monsters": [
+   "Toad",
+   "Lancer Beetle",
+   "Wailing Widow",
+   "Brimstone Bug"
+  ],
+  "route": [],
+  "video": null,
+  "channel": null,
+  "source": null,
+  "supplies": [],
+  "imbuements": [],
+  "image": null
+ },
+ {
+  "id": "farmine-dragonblaze-peaks-dragon-lords",
+  "name": "Farmine Dragonblaze Peaks (Dragon Lords)",
+  "minLevel": 80,
+  "vocations": [
+   "knight"
+  ],
+  "exp": 275,
+  "loot": null,
+  "city": null,
+  "coords": null,
+  "monsters": [],
+  "route": [],
+  "video": null,
+  "channel": null,
+  "source": null,
+  "supplies": [],
+  "imbuements": [],
+  "image": null
+ },
+ {
+  "id": "feyrist-meadows",
+  "name": "Feyrist Meadows",
+  "minLevel": 80,
+  "vocations": [
+   "knight",
+   "paladin",
+   "sorcerer",
+   "druid",
+   "monk"
+  ],
+  "exp": 875,
+  "loot": 600,
+  "city": null,
+  "coords": null,
+  "monsters": [
+   "Faun",
+   "Nymph",
+   "Pixie",
+   "Pooka",
+   "Swan Maiden"
+  ],
+  "route": [],
+  "video": null,
+  "channel": null,
+  "source": null,
+  "supplies": [],
+  "imbuements": [],
+  "image": null
+ },
+ {
+  "id": "muggy-plains",
+  "name": "Muggy Plains",
+  "minLevel": 80,
+  "vocations": [
+   "knight",
+   "paladin",
+   "sorcerer",
+   "druid",
+   "monk"
+  ],
+  "exp": 700,
+  "loot": 500,
+  "city": null,
+  "coords": null,
+  "monsters": [
+   "Death Blob",
+   "Mutated Bat",
+   "Dragon",
+   "Mutated Tiger",
+   "Killer Caiman"
+  ],
+  "route": [],
+  "video": null,
+  "channel": null,
+  "source": null,
+  "supplies": [],
+  "imbuements": [],
+  "image": null
+ },
+ {
+  "id": "okolnir",
+  "name": "Okolnir",
+  "minLevel": 80,
+  "vocations": [
+   "knight",
+   "paladin",
+   "sorcerer",
+   "druid",
+   "monk"
+  ],
+  "exp": 1525,
+  "loot": 75,
+  "city": null,
+  "coords": null,
+  "monsters": [
+   "Penguin",
+   "Frost Dragon Hatchling",
+   "Frost Dragon"
+  ],
+  "route": [],
+  "video": null,
+  "channel": null,
+  "source": null,
+  "supplies": [],
+  "imbuements": [],
+  "image": null
+ },
+ {
+  "id": "old-masonry",
+  "name": "Old Masonry",
+  "minLevel": 80,
+  "vocations": [
+   "knight",
+   "paladin",
+   "sorcerer",
+   "druid",
+   "monk"
+  ],
+  "exp": 888,
+  "loot": 80,
+  "city": null,
+  "coords": null,
+  "monsters": [
+   "Necromancer",
+   "Lich",
+   "Undead Gladiator",
+   "Vicious Squire",
+   "Renegade Knight"
+  ],
+  "route": [],
+  "video": null,
+  "channel": null,
+  "source": null,
+  "supplies": [],
+  "imbuements": [],
+  "image": null
+ },
+ {
+  "id": "spider-caves",
+  "name": "Spider Caves",
+  "minLevel": 80,
+  "vocations": [
+   "knight",
+   "paladin",
+   "sorcerer",
+   "druid",
+   "monk"
+  ],
+  "exp": 600,
+  "loot": null,
+  "city": null,
+  "coords": null,
+  "monsters": [
+   "Poison Spider",
+   "Tarantula",
+   "Giant Spider"
+  ],
+  "route": [],
+  "video": null,
+  "channel": null,
+  "source": null,
+  "supplies": [],
+  "imbuements": [],
+  "image": null
+ },
+ {
+  "id": "yielothax-dimension",
+  "name": "Yielothax Dimension",
+  "minLevel": 80,
+  "vocations": [
+   "knight",
+   "paladin",
+   "sorcerer",
+   "druid",
+   "monk"
+  ],
+  "exp": 875,
+  "loot": 145,
+  "city": null,
+  "coords": null,
+  "monsters": [
+   "Sandcrawler",
+   "Gnarlhound",
+   "Death Blob",
+   "Yielothax"
+  ],
+  "route": [],
+  "video": null,
+  "channel": null,
+  "source": null,
+  "supplies": [],
+  "imbuements": [],
+  "image": null
+ },
+ {
+  "id": "edron-lycanthropes-cave",
+  "name": "Edron Lycanthropes Cave",
+  "minLevel": 90,
+  "vocations": [
+   "knight",
+   "paladin",
+   "sorcerer",
+   "druid",
+   "monk"
+  ],
+  "exp": 1300,
+  "loot": 350,
+  "city": null,
+  "coords": null,
+  "monsters": [
+   "Werefox",
+   "Werebadger",
+   "Werewolf",
+   "Wereboar",
+   "Werebear"
+  ],
+  "route": [],
+  "video": null,
+  "channel": null,
+  "source": null,
+  "supplies": [],
+  "imbuements": [],
+  "image": null
+ },
+ {
+  "id": "fire-dragon-dojo",
+  "name": "Fire Dragon Dojo",
+  "minLevel": 90,
+  "vocations": [
+   "knight",
+   "paladin",
+   "sorcerer",
+   "druid",
+   "monk"
+  ],
+  "exp": 1100,
+  "loot": 150,
+  "city": null,
+  "coords": null,
+  "monsters": [
+   "Lizard Chosen"
+  ],
+  "route": [],
+  "video": null,
+  "channel": null,
+  "source": null,
+  "supplies": [],
+  "imbuements": [],
+  "image": null
+ },
+ {
+  "id": "krailos-spider-lair",
+  "name": "Krailos Spider Lair",
+  "minLevel": 90,
+  "vocations": [
+   "knight",
+   "paladin",
+   "sorcerer",
+   "druid",
+   "monk"
+  ],
+  "exp": 600,
+  "loot": 150,
+  "city": null,
+  "coords": null,
+  "monsters": [
+   "Wailing Widow",
+   "Brimstone Bug",
+   "Giant Spider"
+  ],
+  "route": [],
+  "video": null,
+  "channel": null,
+  "source": null,
+  "supplies": [],
+  "imbuements": [],
+  "image": null
+ },
+ {
+  "id": "mini-rosha-feyrist",
+  "name": "Mini Rosha (Feyrist)",
+  "minLevel": 90,
+  "vocations": [
+   "knight",
+   "paladin",
+   "sorcerer",
+   "druid",
+   "monk"
+  ],
+  "exp": 950,
+  "loot": 500,
+  "city": null,
+  "coords": null,
+  "monsters": [
+   "Weakened Frazzlemaw",
+   "Enfeebled Silencer"
+  ],
+  "route": [],
+  "video": null,
+  "channel": null,
+  "source": null,
+  "supplies": [],
+  "imbuements": [],
+  "image": null
+ },
+ {
+  "id": "old-fortress-1-hero-cave",
+  "name": "Old Fortress -1 (Hero Cave)",
+  "minLevel": 90,
+  "vocations": [
+   "knight",
+   "paladin",
+   "sorcerer",
+   "druid",
+   "monk"
+  ],
+  "exp": 1200,
+  "loot": 150,
+  "city": null,
+  "coords": null,
+  "monsters": [
+   "Bonebeast",
+   "Necromancer",
+   "Vicious Squire"
+  ],
+  "route": [],
+  "video": null,
+  "channel": null,
+  "source": null,
+  "supplies": [],
+  "imbuements": [],
+  "image": null
+ },
+ {
+  "id": "old-fortress-2-hero-cave",
+  "name": "Old Fortress -2 (Hero Cave)",
+  "minLevel": 90,
+  "vocations": [
+   "knight",
+   "paladin",
+   "sorcerer",
+   "druid",
+   "monk"
+  ],
+  "exp": 1575,
+  "loot": 90,
+  "city": null,
+  "coords": null,
+  "monsters": [
+   "Necromancer",
+   "Blood Priest",
+   "Lich",
+   "Vicious Squire",
+   "Hero"
+  ],
+  "route": [],
+  "video": null,
+  "channel": null,
+  "source": null,
+  "supplies": [],
+  "imbuements": [],
+  "image": null
+ },
+ {
+  "id": "oramond-dungeon",
+  "name": "Oramond Dungeon",
+  "minLevel": 90,
+  "vocations": [
+   "knight",
+   "paladin",
+   "sorcerer",
+   "druid",
+   "monk"
+  ],
+  "exp": 3075,
+  "loot": 450,
+  "city": null,
+  "coords": null,
+  "monsters": [
+   "Glooth Golem",
+   "Rustheap Golem",
+   "Worker Golem"
+  ],
+  "route": [],
+  "video": null,
+  "channel": null,
+  "source": null,
+  "supplies": [],
+  "imbuements": [],
+  "image": null
+ },
+ {
+  "id": "oramond-western-plains",
+  "name": "Oramond Western Plains",
+  "minLevel": 90,
+  "vocations": [
+   "knight",
+   "paladin",
+   "sorcerer",
+   "druid",
+   "monk"
+  ],
+  "exp": 1925,
+  "loot": 250,
+  "city": null,
+  "coords": null,
+  "monsters": [
+   "Devourer",
+   "Blood Beast",
+   "Rot Elemental",
+   "Glooth Blob",
+   "Quara Pincher Scout"
+  ],
+  "route": [],
+  "video": null,
+  "channel": null,
+  "source": null,
+  "supplies": [],
+  "imbuements": [],
+  "image": null
+ },
+ {
+  "id": "putrid-mummy-1",
+  "name": "Putrid Mummy -1",
+  "minLevel": 90,
+  "vocations": [
+   "knight",
+   "paladin",
+   "sorcerer",
+   "druid",
+   "monk"
+  ],
+  "exp": 600,
+  "loot": 500,
+  "city": null,
+  "coords": null,
+  "monsters": [
+   "Putrid Mummy"
+  ],
+  "route": [],
+  "video": null,
+  "channel": null,
+  "source": null,
+  "supplies": [],
+  "imbuements": [],
+  "image": null
+ },
+ {
+  "id": "souleater-mountains",
+  "name": "Souleater Mountains",
+  "minLevel": 90,
+  "vocations": [
+   "knight",
+   "paladin",
+   "sorcerer",
+   "druid",
+   "monk"
+  ],
+  "exp": 1150,
+  "loot": 300,
+  "city": null,
+  "coords": null,
+  "monsters": [
+   "Death Blob",
+   "Mutated Rat",
+   "Mutated Bat",
+   "Mutated Tiger",
+   "Killer Caiman"
+  ],
+  "route": [],
+  "video": null,
+  "channel": null,
+  "source": null,
+  "supplies": [],
+  "imbuements": [],
+  "image": null
+ },
+ {
+  "id": "werehyaenas-1",
+  "name": "Werehyaenas -1",
+  "minLevel": 90,
+  "vocations": [
+   "knight",
+   "paladin",
+   "sorcerer",
+   "druid",
+   "monk"
+  ],
+  "exp": 800,
+  "loot": 250,
+  "city": null,
+  "coords": null,
+  "monsters": [
+   "Werehyaena"
+  ],
+  "route": [],
+  "video": null,
+  "channel": null,
+  "source": null,
+  "supplies": [],
+  "imbuements": [],
+  "image": null
+ },
+ {
+  "id": "werehyaenas-2-north",
+  "name": "Werehyaenas -2 (North)",
+  "minLevel": 90,
+  "vocations": [
+   "knight",
+   "paladin",
+   "sorcerer",
+   "druid",
+   "monk"
+  ],
+  "exp": 1800,
+  "loot": 475,
+  "city": null,
+  "coords": null,
+  "monsters": [
+   "Werehyaena",
+   "Werehyaena Shaman"
+  ],
+  "route": [],
+  "video": null,
+  "channel": null,
+  "source": null,
+  "supplies": [],
+  "imbuements": [],
+  "image": null
+ },
+ {
+  "id": "banuta-port-hope",
+  "name": "Banuta Port Hope",
+  "minLevel": 100,
+  "vocations": [
+   "knight",
+   "paladin",
+   "sorcerer",
+   "druid",
+   "monk"
+  ],
+  "exp": 900,
+  "loot": 200,
+  "city": null,
+  "coords": null,
+  "monsters": [],
+  "route": [],
+  "video": null,
+  "channel": null,
+  "source": null,
+  "supplies": [],
+  "imbuements": [],
+  "image": null
+ },
+ {
+  "id": "calassa",
+  "name": "Calassa",
+  "minLevel": 100,
+  "vocations": [
+   "knight",
+   "paladin",
+   "sorcerer",
+   "druid",
+   "monk"
+  ],
+  "exp": 850,
+  "loot": 200,
+  "city": null,
+  "coords": null,
+  "monsters": [],
+  "route": [],
+  "video": null,
+  "channel": null,
+  "source": null,
+  "supplies": [],
+  "imbuements": [],
+  "image": null
+ },
+ {
+  "id": "chyllfroest",
+  "name": "Chyllfroest",
+  "minLevel": 100,
+  "vocations": [
+   "knight",
+   "paladin",
+   "sorcerer",
+   "druid",
+   "monk"
+  ],
+  "exp": 1750,
+  "loot": 125,
+  "city": null,
+  "coords": null,
+  "monsters": [],
+  "route": [],
+  "video": null,
+  "channel": null,
+  "source": null,
+  "supplies": [],
+  "imbuements": [],
+  "image": null
+ },
+ {
+  "id": "desecrated-glade",
+  "name": "Desecrated Glade",
+  "minLevel": 100,
+  "vocations": [
+   "knight",
+   "paladin",
+   "sorcerer",
+   "druid",
+   "monk"
+  ],
+  "exp": 850,
+  "loot": 100,
+  "city": null,
+  "coords": null,
+  "monsters": [],
+  "route": [],
+  "video": null,
+  "channel": null,
+  "source": null,
+  "supplies": [],
+  "imbuements": [],
+  "image": null
+ },
+ {
+  "id": "edron-orc-cults",
+  "name": "Edron Orc Cults",
+  "minLevel": 100,
+  "vocations": [
+   "knight",
+   "paladin",
+   "sorcerer",
+   "druid",
+   "monk"
+  ],
+  "exp": 525,
+  "loot": 400,
+  "city": null,
+  "coords": null,
+  "monsters": [
+   "Orc Cult Fanatic",
+   "Orc Cultist",
+   "Orc Cult Priest",
+   "Orc Cult Inquisitor",
+   "Orc Cult Minion"
+  ],
+  "route": [],
+  "video": null,
+  "channel": null,
+  "source": null,
+  "supplies": [],
+  "imbuements": [],
+  "image": null
+ },
+ {
+  "id": "edron-were-south",
+  "name": "Edron Were South",
+  "minLevel": 100,
+  "vocations": [
+   "knight",
+   "paladin",
+   "sorcerer",
+   "druid",
+   "monk"
+  ],
+  "exp": 1400,
+  "loot": 550,
+  "city": null,
+  "coords": null,
+  "monsters": [],
+  "route": [],
+  "video": null,
+  "channel": null,
+  "source": null,
+  "supplies": [],
+  "imbuements": [],
+  "image": null
+ },
+ {
+  "id": "exotic-cave",
+  "name": "Exotic Cave",
+  "minLevel": 100,
+  "vocations": [
+   "knight",
+   "paladin",
+   "sorcerer",
+   "druid",
+   "monk"
+  ],
+  "exp": 1600,
+  "loot": null,
+  "city": null,
+  "coords": null,
+  "monsters": [],
+  "route": [],
+  "video": null,
+  "channel": null,
+  "source": null,
+  "supplies": [],
+  "imbuements": [],
+  "image": null
+ },
+ {
+  "id": "glooth-bandits-east",
+  "name": "Glooth Bandits East",
+  "minLevel": 100,
+  "vocations": [
+   "sorcerer",
+   "druid"
+  ],
+  "exp": 1100,
+  "loot": 150,
+  "city": null,
+  "coords": null,
+  "monsters": [],
+  "route": [],
+  "video": null,
+  "channel": null,
+  "source": null,
+  "supplies": [],
+  "imbuements": [],
+  "image": null
+ },
+ {
+  "id": "lava-lurkers",
+  "name": "Lava Lurkers",
+  "minLevel": 100,
+  "vocations": [
+   "knight",
+   "paladin",
+   "sorcerer",
+   "druid",
+   "monk"
+  ],
+  "exp": 1750,
+  "loot": 0,
+  "city": null,
+  "coords": null,
+  "monsters": [],
+  "route": [],
+  "video": null,
+  "channel": null,
+  "source": null,
+  "supplies": [],
+  "imbuements": [],
+  "image": null
+ },
+ {
+  "id": "lizard-city-zao",
+  "name": "Lizard City Zao",
+  "minLevel": 100,
+  "vocations": [
+   "knight",
+   "paladin",
+   "sorcerer",
+   "druid",
+   "monk"
+  ],
+  "exp": 900,
+  "loot": 175,
+  "city": null,
+  "coords": null,
+  "monsters": [],
+  "route": [],
+  "video": null,
+  "channel": null,
+  "source": null,
+  "supplies": [],
+  "imbuements": [],
+  "image": null
+ },
+ {
+  "id": "replica-dungeon",
+  "name": "Replica Dungeon",
+  "minLevel": 100,
+  "vocations": [
+   "knight",
+   "paladin",
+   "sorcerer",
+   "druid",
+   "monk"
+  ],
+  "exp": 1200,
+  "loot": null,
+  "city": null,
+  "coords": null,
+  "monsters": [],
+  "route": [],
+  "video": null,
+  "channel": null,
+  "source": null,
+  "supplies": [],
+  "imbuements": [],
+  "image": null
+ },
+ {
+  "id": "souleater-mountain",
+  "name": "Souleater Mountain",
+  "minLevel": 100,
+  "vocations": [
+   "knight",
+   "paladin",
+   "sorcerer",
+   "druid",
+   "monk"
+  ],
+  "exp": 1000,
+  "loot": 100,
+  "city": null,
+  "coords": null,
+  "monsters": [],
+  "route": [],
+  "video": null,
+  "channel": null,
+  "source": null,
+  "supplies": [],
+  "imbuements": [],
+  "image": null
+ },
+ {
+  "id": "sunken-quarter",
+  "name": "Sunken Quarter",
+  "minLevel": 100,
+  "vocations": [
+   "knight",
+   "paladin",
+   "sorcerer",
+   "druid",
+   "monk"
+  ],
+  "exp": 1250,
+  "loot": 300,
+  "city": null,
+  "coords": null,
+  "monsters": [],
+  "route": [],
+  "video": null,
+  "channel": null,
+  "source": null,
+  "supplies": [],
+  "imbuements": [],
+  "image": null
+ },
+ {
+  "id": "upper-spike-kazordoon",
+  "name": "Upper Spike Kazordoon",
+  "minLevel": 100,
+  "vocations": [
+   "knight",
+   "paladin",
+   "sorcerer",
+   "druid",
+   "monk"
+  ],
+  "exp": 750,
+  "loot": 200,
+  "city": null,
+  "coords": null,
+  "monsters": [],
+  "route": [],
+  "video": null,
+  "channel": null,
+  "source": null,
+  "supplies": [],
+  "imbuements": [],
+  "image": null
+ },
+ {
+  "id": "yalahar-hellspawns-1",
+  "name": "Yalahar Hellspawns (-1)",
+  "minLevel": 100,
+  "vocations": [
+   "sorcerer",
+   "druid"
+  ],
+  "exp": 375,
+  "loot": 65,
+  "city": null,
+  "coords": null,
+  "monsters": [],
+  "route": [],
+  "video": null,
+  "channel": null,
+  "source": null,
+  "supplies": [],
+  "imbuements": [],
+  "image": null
+ },
+ {
+  "id": "drowned-library",
+  "name": "Drowned Library",
+  "minLevel": 120,
+  "vocations": [
+   "paladin"
+  ],
+  "exp": 1600,
+  "loot": 800,
+  "city": null,
+  "coords": null,
+  "monsters": [],
+  "route": [],
+  "video": null,
+  "channel": null,
+  "source": null,
+  "supplies": [],
+  "imbuements": [],
+  "image": null
+ },
+ {
+  "id": "glooth-bandit-hideouts",
+  "name": "Glooth Bandit Hideouts",
+  "minLevel": 120,
+  "vocations": [
+   "knight",
+   "paladin",
+   "sorcerer",
+   "druid",
+   "monk"
+  ],
+  "exp": 1750,
+  "loot": 400,
+  "city": null,
+  "coords": null,
+  "monsters": [
+   "Glooth Bandit",
+   "Glooth Brigand"
+  ],
+  "route": [],
+  "video": null,
+  "channel": null,
+  "source": null,
+  "supplies": [],
+  "imbuements": [],
+  "image": null
+ },
+ {
+  "id": "lizard-city",
+  "name": "Lizard City",
+  "minLevel": 120,
+  "vocations": [
+   "knight",
+   "paladin",
+   "sorcerer",
+   "druid",
+   "monk"
+  ],
+  "exp": 1400,
+  "loot": 1200,
+  "city": null,
+  "coords": null,
+  "monsters": [
+   "Lizard Sentinel",
+   "Lizard Snakecharmer",
+   "Lizard Templar",
+   "Lizard Dragon Priest",
+   "Lizard High Guard"
+  ],
+  "route": [],
+  "video": null,
+  "channel": null,
+  "source": null,
+  "supplies": [],
+  "imbuements": [],
+  "image": null
+ },
+ {
+  "id": "old-fortress-3-hero-cave",
+  "name": "Old Fortress -3 (Hero Cave)",
+  "minLevel": 120,
+  "vocations": [
+   "knight",
+   "paladin",
+   "sorcerer",
+   "druid",
+   "monk"
+  ],
+  "exp": 1200,
+  "loot": 50,
+  "city": null,
+  "coords": null,
+  "monsters": [
+   "Bonebeast",
+   "Necromancer",
+   "Undead Gladiator",
+   "Blood Priest",
+   "Lich"
+  ],
+  "route": [],
+  "video": null,
+  "channel": null,
+  "source": null,
+  "supplies": [],
+  "imbuements": [],
+  "image": null
+ },
+ {
+  "id": "souleaters",
+  "name": "Souleaters",
+  "minLevel": 120,
+  "vocations": [
+   "sorcerer",
+   "druid"
+  ],
+  "exp": 550,
+  "loot": 40,
+  "city": null,
+  "coords": null,
+  "monsters": [],
+  "route": [],
+  "video": null,
+  "channel": null,
+  "source": null,
+  "supplies": [],
+  "imbuements": [],
+  "image": null
+ },
+ {
+  "id": "banuta-1",
+  "name": "Banuta -1",
+  "minLevel": 130,
+  "vocations": [
+   "knight",
+   "paladin",
+   "sorcerer",
+   "druid",
+   "monk"
+  ],
+  "exp": 750,
+  "loot": 475,
+  "city": null,
+  "coords": null,
+  "monsters": [
+   "Sibang",
+   "Kongra",
+   "Merlkin"
+  ],
+  "route": [],
+  "video": null,
+  "channel": null,
+  "source": null,
+  "supplies": [],
+  "imbuements": [],
+  "image": null
+ },
+ {
+  "id": "deeper-banuta",
+  "name": "Deeper Banuta",
+  "minLevel": 130,
+  "vocations": [
+   "knight",
+   "paladin",
+   "sorcerer",
+   "druid",
+   "monk"
+  ],
+  "exp": 2350,
+  "loot": 600,
+  "city": null,
+  "coords": null,
+  "monsters": [
+   "Centipede",
+   "Gargoyle",
+   "Carniphila",
+   "Slime",
+   "Stone Golem"
+  ],
+  "route": [],
+  "video": null,
+  "channel": null,
+  "source": null,
+  "supplies": [],
+  "imbuements": [],
+  "image": null
+ },
+ {
+  "id": "fiehonja",
+  "name": "Fiehonja",
+  "minLevel": 130,
+  "vocations": [
+   "knight",
+   "paladin",
+   "sorcerer",
+   "druid",
+   "monk"
+  ],
+  "exp": 1600,
+  "loot": 1500,
+  "city": null,
+  "coords": null,
+  "monsters": [
+   "Jellyfish",
+   "Calamary",
+   "Manta Ray",
+   "Deepling Worker",
+   "Deepling Scout"
+  ],
+  "route": [],
+  "video": null,
+  "channel": null,
+  "source": null,
+  "supplies": [],
+  "imbuements": [],
+  "image": null
+ },
+ {
+  "id": "ghastly-dragon-lair",
+  "name": "Ghastly Dragon Lair",
+  "minLevel": 130,
+  "vocations": [
+   "knight",
+   "paladin",
+   "sorcerer",
+   "druid",
+   "monk"
+  ],
+  "exp": 500,
+  "loot": 200,
+  "city": null,
+  "coords": null,
+  "monsters": [
+   "Ghastly Dragon"
+  ],
+  "route": [],
+  "video": null,
+  "channel": null,
+  "source": null,
+  "supplies": [],
+  "imbuements": [],
+  "image": null
+ },
+ {
+  "id": "hydra-mountain",
+  "name": "Hydra Mountain",
+  "minLevel": 130,
+  "vocations": [
+   "knight",
+   "paladin",
+   "sorcerer",
+   "druid",
+   "monk"
+  ],
+  "exp": 700,
+  "loot": null,
+  "city": null,
+  "coords": null,
+  "monsters": [
+   "Stone Golem",
+   "Hydra"
+  ],
+  "route": [],
+  "video": null,
+  "channel": null,
+  "source": null,
+  "supplies": [],
+  "imbuements": [],
+  "image": null
+ },
+ {
+  "id": "oramond-hydra-bog-raider-cave",
+  "name": "Oramond Hydra/Bog Raider Cave",
+  "minLevel": 130,
+  "vocations": [
+   "knight",
+   "paladin",
+   "sorcerer",
+   "druid",
+   "monk"
+  ],
+  "exp": 1200,
+  "loot": 200,
+  "city": null,
+  "coords": null,
+  "monsters": [
+   "Hydra",
+   "Bog Raider"
+  ],
+  "route": [],
+  "video": null,
+  "channel": null,
+  "source": null,
+  "supplies": [],
+  "imbuements": [],
+  "image": null
+ },
+ {
+  "id": "oramond-minos",
+  "name": "Oramond Minos",
+  "minLevel": 130,
+  "vocations": [
+   "paladin",
+   "sorcerer",
+   "druid"
+  ],
+  "exp": null,
+  "loot": null,
+  "city": null,
+  "coords": null,
+  "monsters": [],
+  "route": [],
+  "video": null,
+  "channel": null,
+  "source": null,
+  "supplies": [],
+  "imbuements": [],
+  "image": null
+ },
+ {
+  "id": "roshamuul-shock-heads",
+  "name": "Roshamuul Shock Heads",
+  "minLevel": 130,
+  "vocations": [
+   "knight",
+   "paladin",
+   "sorcerer",
+   "druid",
+   "monk"
+  ],
+  "exp": 2950,
+  "loot": 600,
+  "city": null,
+  "coords": null,
+  "monsters": [
+   "Shock Head",
+   "Silencer",
+   "Frazzlemaw",
+   "Guzzlemaw"
+  ],
+  "route": [],
+  "video": null,
+  "channel": null,
+  "source": null,
+  "supplies": [],
+  "imbuements": [],
+  "image": null
+ },
+ {
+  "id": "shadowthorn",
+  "name": "Shadowthorn",
+  "minLevel": 130,
+  "vocations": [
+   "knight",
+   "paladin",
+   "sorcerer",
+   "druid",
+   "monk"
+  ],
+  "exp": 2500,
+  "loot": -325,
+  "city": null,
+  "coords": null,
+  "monsters": [
+   "Bog Frog",
+   "Elf Toad",
+   "Elf Scout",
+   "Firestarter"
+  ],
+  "route": [],
+  "video": null,
+  "channel": null,
+  "source": null,
+  "supplies": [],
+  "imbuements": [],
+  "image": null
+ },
+ {
+  "id": "werehyaenas-2-south",
+  "name": "Werehyaenas -2 (South)",
+  "minLevel": 130,
+  "vocations": [
+   "knight",
+   "paladin",
+   "sorcerer",
+   "druid",
+   "monk"
+  ],
+  "exp": 2875,
+  "loot": 500,
+  "city": null,
+  "coords": null,
+  "monsters": [
+   "Werehyaena Lich",
+   "Werehyaena Shaman"
+  ],
+  "route": [],
+  "video": null,
+  "channel": null,
+  "source": null,
+  "supplies": [],
+  "imbuements": [],
+  "image": null
+ },
+ {
+  "id": "wyrm-lair-drefia-2",
+  "name": "Wyrm Lair Drefia -2",
+  "minLevel": 130,
+  "vocations": [
+   "knight",
+   "paladin",
+   "sorcerer",
+   "druid",
+   "monk"
+  ],
+  "exp": 1775,
+  "loot": 150,
+  "city": null,
+  "coords": null,
+  "monsters": [
+   "Skeleton Wyrm",
+   "Elder Wyrm",
+   "Grim Reaper"
+  ],
+  "route": [],
+  "video": null,
+  "channel": null,
+  "source": null,
+  "supplies": [],
+  "imbuements": [],
+  "image": null
+ },
+ {
+  "id": "barkless-ab-cults",
+  "name": "Barkless Ab Cults",
+  "minLevel": 150,
+  "vocations": [
+   "knight"
+  ],
+  "exp": 2200,
+  "loot": -250,
+  "city": null,
+  "coords": null,
+  "monsters": [],
+  "route": [],
+  "video": null,
+  "channel": null,
+  "source": null,
+  "supplies": [],
+  "imbuements": [],
+  "image": null
+ },
+ {
+  "id": "gazer-spectres",
+  "name": "Gazer Spectres",
+  "minLevel": 150,
+  "vocations": [
+   "knight",
+   "paladin",
+   "sorcerer",
+   "druid",
+   "monk"
+  ],
+  "exp": 4600,
+  "loot": 675,
+  "city": null,
+  "coords": null,
+  "monsters": [
+   "Gazer Spectre",
+   "Thanatursus"
+  ],
+  "route": [],
+  "video": null,
+  "channel": null,
+  "source": null,
+  "supplies": [],
+  "imbuements": [],
+  "image": null
+ },
+ {
+  "id": "glooth-bandits",
+  "name": "Glooth Bandits",
+  "minLevel": 150,
+  "vocations": [
+   "knight"
+  ],
+  "exp": 1250,
+  "loot": 250,
+  "city": null,
+  "coords": null,
+  "monsters": [],
+  "route": [],
+  "video": null,
+  "channel": null,
+  "source": null,
+  "supplies": [],
+  "imbuements": [],
+  "image": null
+ },
+ {
+  "id": "glooth-tower",
+  "name": "Glooth Tower",
+  "minLevel": 150,
+  "vocations": [
+   "knight",
+   "paladin",
+   "sorcerer",
+   "druid",
+   "monk"
+  ],
+  "exp": 2100,
+  "loot": 150,
+  "city": null,
+  "coords": null,
+  "monsters": [
+   "Rot Elemental",
+   "Rustheap Golem",
+   "Glooth Golem",
+   "Devourer"
+  ],
+  "route": [],
+  "video": null,
+  "channel": null,
+  "source": null,
+  "supplies": [],
+  "imbuements": [],
+  "image": null
+ },
+ {
+  "id": "northern-zao-plantations",
+  "name": "Northern Zao Plantations",
+  "minLevel": 150,
+  "vocations": [
+   "paladin"
+  ],
+  "exp": 1300,
+  "loot": 1000,
+  "city": null,
+  "coords": null,
+  "monsters": [],
+  "route": [],
+  "video": null,
+  "channel": null,
+  "source": null,
+  "supplies": [],
+  "imbuements": [],
+  "image": null
+ },
+ {
+  "id": "oramond-minotaur-camp",
+  "name": "Oramond Minotaur Camp",
+  "minLevel": 150,
+  "vocations": [
+   "knight",
+   "paladin",
+   "sorcerer",
+   "druid",
+   "monk"
+  ],
+  "exp": 1500,
+  "loot": 200,
+  "city": null,
+  "coords": null,
+  "monsters": [
+   "Mooh'Tah Warrior",
+   "Minotaur Hunter",
+   "Worm Priestess",
+   "Execowtioner",
+   "Moohtant"
+  ],
+  "route": [],
+  "video": null,
+  "channel": null,
+  "source": null,
+  "supplies": [],
+  "imbuements": [],
+  "image": null
+ },
+ {
+  "id": "oramond-wild-life-raid-6",
+  "name": "Oramond Wild Life Raid -6",
+  "minLevel": 150,
+  "vocations": [
+   "paladin"
+  ],
+  "exp": 2600,
+  "loot": 500,
+  "city": null,
+  "coords": null,
+  "monsters": [],
+  "route": [],
+  "video": null,
+  "channel": null,
+  "source": null,
+  "supplies": [],
+  "imbuements": [],
+  "image": null
+ },
+ {
+  "id": "otherworld",
+  "name": "Otherworld",
+  "minLevel": 150,
+  "vocations": [
+   "knight",
+   "paladin",
+   "sorcerer",
+   "druid",
+   "monk"
+  ],
+  "exp": 2100,
+  "loot": 2000,
+  "city": null,
+  "coords": null,
+  "monsters": [
+   "Reality Reaver",
+   "Dread Intruder",
+   "Breach Brood",
+   "Sparkion"
+  ],
+  "route": [],
+  "video": null,
+  "channel": null,
+  "source": null,
+  "supplies": [],
+  "imbuements": [],
+  "image": null
+ },
+ {
+  "id": "werehyenas",
+  "name": "Werehyenas",
+  "minLevel": 150,
+  "vocations": [
+   "knight",
+   "paladin",
+   "sorcerer",
+   "druid",
+   "monk"
+  ],
+  "exp": 1500,
+  "loot": 300,
+  "city": null,
+  "coords": null,
+  "monsters": [],
+  "route": [],
+  "video": null,
+  "channel": null,
+  "source": null,
+  "supplies": [],
+  "imbuements": [],
+  "image": null
+ },
+ {
+  "id": "yalahar-grim-reapers",
+  "name": "Yalahar Grim Reapers",
+  "minLevel": 150,
+  "vocations": [
+   "knight",
+   "paladin",
+   "sorcerer",
+   "druid",
+   "monk"
+  ],
+  "exp": 4000,
+  "loot": -34,
+  "city": null,
+  "coords": null,
+  "monsters": [
+   "Grim Reaper"
+  ],
+  "route": [],
+  "video": null,
+  "channel": null,
+  "source": null,
+  "supplies": [],
+  "imbuements": [],
+  "image": null
+ },
+ {
+  "id": "zaoan-draken-walls",
+  "name": "Zaoan Draken Walls",
+  "minLevel": 150,
+  "vocations": [
+   "knight",
+   "paladin",
+   "sorcerer",
+   "druid",
+   "monk"
+  ],
+  "exp": 2200,
+  "loot": 500,
+  "city": null,
+  "coords": null,
+  "monsters": [
+   "Draken Spellweaver",
+   "Draken Warmaster"
+  ],
+  "route": [],
+  "video": null,
+  "channel": null,
+  "source": null,
+  "supplies": [],
+  "imbuements": [],
+  "image": null
+ },
+ {
+  "id": "kilmaresh-catacombs",
+  "name": "Kilmaresh Catacombs",
+  "minLevel": 170,
+  "vocations": [
+   "knight",
+   "paladin",
+   "sorcerer",
+   "druid",
+   "monk"
+  ],
+  "exp": 4050,
+  "loot": 700,
+  "city": null,
+  "coords": null,
+  "monsters": [
+   "Crypt Warden",
+   "Black Sphinx Acolyte",
+   "Sphinx",
+   "Burning Gladiator"
+  ],
+  "route": [],
+  "video": null,
+  "channel": null,
+  "source": null,
+  "supplies": [],
+  "imbuements": [],
+  "image": null
+ },
+ {
+  "id": "asura-palace",
+  "name": "Asura Palace",
+  "minLevel": 200,
+  "vocations": [
+   "knight",
+   "paladin",
+   "sorcerer",
+   "druid",
+   "monk"
+  ],
+  "exp": 3350,
+  "loot": 100,
+  "city": null,
+  "coords": null,
+  "monsters": [
+   "Dawnfire Asura",
+   "Midnight Asura",
+   "Frost Flower Asura",
+   "Hellspawn"
+  ],
+  "route": [],
+  "video": null,
+  "channel": null,
+  "source": null,
+  "supplies": [],
+  "imbuements": [],
+  "image": null
+ },
+ {
+  "id": "book-world-chapter-ii",
+  "name": "Book World: Chapter II",
+  "minLevel": 200,
+  "vocations": [
+   "knight",
+   "paladin",
+   "sorcerer",
+   "druid",
+   "monk"
+  ],
+  "exp": 2500,
+  "loot": 600,
+  "city": null,
+  "coords": null,
+  "monsters": [
+   "Dark Monk",
+   "Assassin",
+   "Crypt Warrior",
+   "Ghost"
+  ],
+  "route": [],
+  "video": null,
+  "channel": null,
+  "source": null,
+  "supplies": [],
+  "imbuements": [],
+  "image": null
+ },
+ {
+  "id": "book-world-chapter-iii",
+  "name": "Book World: Chapter III",
+  "minLevel": 200,
+  "vocations": [
+   "knight",
+   "paladin",
+   "sorcerer",
+   "druid",
+   "monk"
+  ],
+  "exp": 3500,
+  "loot": 600,
+  "city": null,
+  "coords": null,
+  "monsters": [
+   "Tortoise",
+   "Smuggler",
+   "Bandit",
+   "Wolf"
+  ],
+  "route": [],
+  "video": null,
+  "channel": null,
+  "source": null,
+  "supplies": [],
+  "imbuements": [],
+  "image": null
+ },
+ {
+  "id": "book-world-chapter-iv",
+  "name": "Book World: Chapter IV",
+  "minLevel": 200,
+  "vocations": [
+   "knight",
+   "paladin",
+   "sorcerer",
+   "druid",
+   "monk"
+  ],
+  "exp": 3700,
+  "loot": 1000,
+  "city": null,
+  "coords": null,
+  "monsters": [
+   "Gargoyle",
+   "Thornback Tortoise",
+   "Dark Carnisylvan",
+   "Stone Golem",
+   "Poisonous Carnisylvan"
+  ],
+  "route": [],
+  "video": null,
+  "channel": null,
+  "source": null,
+  "supplies": [],
+  "imbuements": [],
+  "image": null
+ },
+ {
+  "id": "burster-spectres",
+  "name": "Burster Spectres",
+  "minLevel": 200,
+  "vocations": [
+   "knight",
+   "paladin",
+   "sorcerer",
+   "druid",
+   "monk"
+  ],
+  "exp": 4000,
+  "loot": 400,
+  "city": null,
+  "coords": null,
+  "monsters": [
+   "Burster Spectre"
+  ],
+  "route": [],
+  "video": null,
+  "channel": null,
+  "source": null,
+  "supplies": [],
+  "imbuements": [],
+  "image": null
+ },
+ {
+  "id": "formorgar-mines",
+  "name": "Formorgar Mines",
+  "minLevel": 200,
+  "vocations": [
+   "knight",
+   "paladin",
+   "sorcerer",
+   "druid",
+   "monk"
+  ],
+  "exp": 1050,
+  "loot": 500,
+  "city": null,
+  "coords": null,
+  "monsters": [
+   "Frost Troll",
+   "Bandit",
+   "Novice of the Cult",
+   "Gargoyle",
+   "Stone Golem"
+  ],
+  "route": [],
+  "video": null,
+  "channel": null,
+  "source": null,
+  "supplies": [],
+  "imbuements": [],
+  "image": null
+ },
+ {
+  "id": "grim-reapers",
+  "name": "Grim Reapers",
+  "minLevel": 200,
+  "vocations": [
+   "sorcerer",
+   "druid"
+  ],
+  "exp": 750,
+  "loot": null,
+  "city": null,
+  "coords": null,
+  "monsters": [],
+  "route": [],
+  "video": null,
+  "channel": null,
+  "source": null,
+  "supplies": [],
+  "imbuements": [],
+  "image": null
+ },
+ {
+  "id": "grimvale-4",
+  "name": "Grimvale (-4)",
+  "minLevel": 200,
+  "vocations": [
+   "knight",
+   "paladin",
+   "sorcerer",
+   "druid",
+   "monk"
+  ],
+  "exp": 1000,
+  "loot": 500,
+  "city": null,
+  "coords": null,
+  "monsters": [],
+  "route": [],
+  "video": null,
+  "channel": null,
+  "source": null,
+  "supplies": [],
+  "imbuements": [],
+  "image": null
+ },
+ {
+  "id": "oramond-catacombs",
+  "name": "Oramond Catacombs",
+  "minLevel": 200,
+  "vocations": [
+   "knight",
+   "paladin",
+   "sorcerer",
+   "druid",
+   "monk"
+  ],
+  "exp": 3500,
+  "loot": 550,
+  "city": null,
+  "coords": null,
+  "monsters": [
+   "Destroyer",
+   "Juggernaut",
+   "Grim Reaper",
+   "Dark Torturer",
+   "Demon"
+  ],
+  "route": [],
+  "video": null,
+  "channel": null,
+  "source": null,
+  "supplies": [],
+  "imbuements": [],
+  "image": null
+ },
+ {
+  "id": "oramond-west",
+  "name": "Oramond West",
+  "minLevel": 200,
+  "vocations": [
+   "paladin"
+  ],
+  "exp": null,
+  "loot": null,
+  "city": null,
+  "coords": null,
+  "monsters": [],
+  "route": [],
+  "video": null,
+  "channel": null,
+  "source": null,
+  "supplies": [],
+  "imbuements": [],
+  "image": null
+ },
+ {
+  "id": "otherworld-edron",
+  "name": "Otherworld (Edron)",
+  "minLevel": 200,
+  "vocations": [
+   "knight",
+   "paladin",
+   "sorcerer",
+   "druid",
+   "monk"
+  ],
+  "exp": 1700,
+  "loot": -250,
+  "city": null,
+  "coords": null,
+  "monsters": [
+   "Stabilizing Reality Reaver",
+   "Stabilizing Dread Intruder"
+  ],
+  "route": [],
+  "video": null,
+  "channel": null,
+  "source": null,
+  "supplies": [],
+  "imbuements": [],
+  "image": null
+ },
+ {
+  "id": "seacrest-grounds",
+  "name": "Seacrest Grounds",
+  "minLevel": 200,
+  "vocations": [
+   "knight",
+   "paladin",
+   "sorcerer",
+   "druid",
+   "monk"
+  ],
+  "exp": 2500,
+  "loot": 525,
+  "city": null,
+  "coords": null,
+  "monsters": [
+   "Blood Crab",
+   "Shark",
+   "Quara Mantassin",
+   "Quara Constrictor",
+   "Quara Hydromancer"
+  ],
+  "route": [],
+  "video": null,
+  "channel": null,
+  "source": null,
+  "supplies": [],
+  "imbuements": [],
+  "image": null
+ },
+ {
+  "id": "the-hive-demon-forge",
+  "name": "The Hive (Demon Forge)",
+  "minLevel": 200,
+  "vocations": [
+   "knight",
+   "paladin",
+   "sorcerer",
+   "druid",
+   "monk"
+  ],
+  "exp": 2100,
+  "loot": 600,
+  "city": null,
+  "coords": null,
+  "monsters": [
+   "Bonebeast",
+   "Ancient Scarab",
+   "Nightmare",
+   "Son of Verminor",
+   "Demon"
+  ],
+  "route": [],
+  "video": null,
+  "channel": null,
+  "source": null,
+  "supplies": [],
+  "imbuements": [],
+  "image": null
+ },
+ {
+  "id": "warzone-5",
+  "name": "Warzone 5",
+  "minLevel": 200,
+  "vocations": [
+   "knight",
+   "paladin",
+   "sorcerer",
+   "druid",
+   "monk"
+  ],
+  "exp": 4150,
+  "loot": 1000,
+  "city": null,
+  "coords": null,
+  "monsters": [
+   "High Voltage Elemental",
+   "Cave Devourer",
+   "Tunnel Tyrant"
+  ],
+  "route": [],
+  "video": null,
+  "channel": null,
+  "source": null,
+  "supplies": [],
+  "imbuements": [],
+  "image": null
+ },
+ {
+  "id": "werelions-2",
+  "name": "Werelions -2",
+  "minLevel": 200,
+  "vocations": [
+   "knight",
+   "paladin",
+   "sorcerer",
+   "druid",
+   "monk"
+  ],
+  "exp": 2525,
+  "loot": 575,
+  "city": null,
+  "coords": null,
+  "monsters": [
+   "Werelion",
+   "White Lion",
+   "Werelioness"
+  ],
+  "route": [],
+  "video": null,
+  "channel": null,
+  "source": null,
+  "supplies": [],
+  "imbuements": [],
+  "image": null
+ },
+ {
+  "id": "asura-mirror",
+  "name": "Asura Mirror",
+  "minLevel": 250,
+  "vocations": [
+   "paladin"
+  ],
+  "exp": null,
+  "loot": null,
+  "city": null,
+  "coords": null,
+  "monsters": [],
+  "route": [],
+  "video": null,
+  "channel": null,
+  "source": null,
+  "supplies": [],
+  "imbuements": [],
+  "image": null
+ },
+ {
+  "id": "carnivora-s-rocks",
+  "name": "Carnivora's Rocks",
+  "minLevel": 250,
+  "vocations": [
+   "knight",
+   "paladin",
+   "sorcerer",
+   "druid",
+   "monk"
+  ],
+  "exp": 2150,
+  "loot": 2000,
+  "city": null,
+  "coords": null,
+  "monsters": [
+   "Menacing Carnivor",
+   "Spiky Carnivor",
+   "Lumbering Carnivor"
+  ],
+  "route": [],
+  "video": null,
+  "channel": null,
+  "source": null,
+  "supplies": [],
+  "imbuements": [],
+  "image": null
+ },
+ {
+  "id": "chocolate-mines",
+  "name": "Chocolate Mines",
+  "minLevel": 250,
+  "vocations": [
+   "knight",
+   "paladin",
+   "sorcerer",
+   "druid",
+   "monk"
+  ],
+  "exp": 3550,
+  "loot": -250,
+  "city": null,
+  "coords": null,
+  "monsters": [
+   "Candy Horror",
+   "Nibblemaw",
+   "Honey Elemental",
+   "Sugar Cube Worker",
+   "Fruit Drop"
+  ],
+  "route": [],
+  "video": null,
+  "channel": null,
+  "source": null,
+  "supplies": [],
+  "imbuements": [],
+  "image": null
+ },
+ {
+  "id": "desert-dungeons-druid",
+  "name": "Desert Dungeons (Druid)",
+  "minLevel": 250,
+  "vocations": [
+   "sorcerer",
+   "druid"
+  ],
+  "exp": 3100,
+  "loot": 200,
+  "city": null,
+  "coords": null,
+  "monsters": [],
+  "route": [],
+  "video": null,
+  "channel": null,
+  "source": null,
+  "supplies": [],
+  "imbuements": [],
+  "image": null
+ },
+ {
+  "id": "falcon-bastion-team",
+  "name": "Falcon Bastion (team)",
+  "minLevel": 250,
+  "vocations": [
+   "knight",
+   "paladin",
+   "sorcerer",
+   "druid",
+   "monk"
+  ],
+  "exp": 7000,
+  "loot": 2200,
+  "city": null,
+  "coords": null,
+  "monsters": [],
+  "route": [],
+  "video": null,
+  "channel": null,
+  "source": null,
+  "supplies": [],
+  "imbuements": [],
+  "image": null
+ },
+ {
+  "id": "ferumbras-tower-team",
+  "name": "Ferumbras Tower (team)",
+  "minLevel": 250,
+  "vocations": [
+   "knight",
+   "paladin",
+   "sorcerer",
+   "druid",
+   "monk"
+  ],
+  "exp": 7500,
+  "loot": 950,
+  "city": null,
+  "coords": null,
+  "monsters": [],
+  "route": [],
+  "video": null,
+  "channel": null,
+  "source": null,
+  "supplies": [],
+  "imbuements": [],
+  "image": null
+ },
+ {
+  "id": "flimsy-lost-souls-team",
+  "name": "Flimsy Lost Souls (team)",
+  "minLevel": 250,
+  "vocations": [
+   "knight",
+   "paladin",
+   "sorcerer",
+   "druid",
+   "monk"
+  ],
+  "exp": 9000,
+  "loot": 700,
+  "city": null,
+  "coords": null,
+  "monsters": [],
+  "route": [],
+  "video": null,
+  "channel": null,
+  "source": null,
+  "supplies": [],
+  "imbuements": [],
+  "image": null
+ },
+ {
+  "id": "guzzlemaw-valley",
+  "name": "Guzzlemaw Valley",
+  "minLevel": 250,
+  "vocations": [
+   "paladin",
+   "monk"
+  ],
+  "exp": 7000,
+  "loot": 1700,
+  "city": null,
+  "coords": null,
+  "monsters": [
+   "Guzzlemaw",
+   "Silencer",
+   "Frazzlemaw",
+   "Shock Head"
+  ],
+  "route": [
+   "Roshamuul: pegue o barco de Thais até Roshamuul.",
+   "Guzzlemaw Valley: nordeste e suba, norte e suba, norte e desça, norte e desça."
+  ],
+  "video": "hTq2TGj5WBU",
+  "channel": "KsGamer",
+  "source": "https://intibia.com/pt/hunts/3Kg2V/paladin-guzzlemaw-valley",
+  "supplies": [
+   "Diamond Arrow",
+   "Bullseye Potion",
+   "Ultimate Mana Potion",
+   "Ultimate Spirit Potion"
+  ],
+  "imbuements": [
+   "Strike III",
+   "Void III",
+   "Vampirism III",
+   "Epiphany III",
+   "Featherweight III",
+   "Lich Shroud III"
+  ],
+  "image": null
+ },
+ {
+  "id": "medusa-tower",
+  "name": "Medusa Tower",
+  "minLevel": 250,
+  "vocations": [
+   "knight"
+  ],
+  "exp": 2200,
+  "loot": 400,
+  "city": null,
+  "coords": null,
+  "monsters": [],
+  "route": [],
+  "video": null,
+  "channel": null,
+  "source": null,
+  "supplies": [],
+  "imbuements": [],
+  "image": null
+ },
+ {
+  "id": "oramond-fury-dungeon",
+  "name": "Oramond Fury Dungeon",
+  "minLevel": 250,
+  "vocations": [
+   "knight",
+   "paladin",
+   "sorcerer",
+   "druid",
+   "monk"
+  ],
+  "exp": 3950,
+  "loot": 900,
+  "city": null,
+  "coords": null,
+  "monsters": [
+   "Spectre",
+   "Nightmare",
+   "Fury",
+   "Minotaur Hunter",
+   "Mooh'Tah Warrior"
+  ],
+  "route": [],
+  "video": null,
+  "channel": null,
+  "source": null,
+  "supplies": [],
+  "imbuements": [],
+  "image": null
+ },
+ {
+  "id": "secret-library-team",
+  "name": "Secret Library (team)",
+  "minLevel": 250,
+  "vocations": [
+   "knight",
+   "paladin",
+   "sorcerer",
+   "druid",
+   "monk"
+  ],
+  "exp": 11500,
+  "loot": 400,
+  "city": null,
+  "coords": null,
+  "monsters": [],
+  "route": [],
+  "video": null,
+  "channel": null,
+  "source": null,
+  "supplies": [],
+  "imbuements": [],
+  "image": null
+ },
+ {
+  "id": "summer-court",
+  "name": "Summer Court",
+  "minLevel": 250,
+  "vocations": [
+   "knight",
+   "paladin",
+   "sorcerer",
+   "druid",
+   "monk"
+  ],
+  "exp": 6200,
+  "loot": 1080,
+  "city": null,
+  "coords": null,
+  "monsters": [
+   "Insane Siren",
+   "Crazed Summer Vanguard",
+   "Crazed Summer Rearguard",
+   "Arachnophobica"
+  ],
+  "route": [],
+  "video": null,
+  "channel": null,
+  "source": null,
+  "supplies": [],
+  "imbuements": [],
+  "image": null
+ },
+ {
+  "id": "sunken-temple",
+  "name": "Sunken Temple",
+  "minLevel": 250,
+  "vocations": [
+   "knight"
+  ],
+  "exp": 3800,
+  "loot": 1400,
+  "city": null,
+  "coords": null,
+  "monsters": [
+   "Deathling Spellsinger",
+   "Deathling Scout",
+   "Deepling Warrior"
+  ],
+  "route": [
+   "Port Hope: pegue o barco de Venore até Port Hope.",
+   "Sunken Temple: ande para o norte e suba as escadas, desça as escadas, entre no water vortex e siga para o norte subindo."
+  ],
+  "video": "3RaAntbtxDQ",
+  "channel": "Tibia Hunt",
+  "source": "https://intibia.com/pt/hunts/hyzon/knight-sunken-temple",
+  "supplies": [
+   "Brown Mushroom",
+   "Berserk Potion",
+   "Distilled Ultimate Mana Potion",
+   "Supreme Health Potion",
+   "Ultimate Health Potion"
+  ],
+  "imbuements": [
+   "Strike III",
+   "Void III",
+   "Vampirism III",
+   "Featherweight III",
+   "Slash III"
+  ],
+  "image": null
+ },
+ {
+  "id": "temple-of-the-moon-goddess",
+  "name": "Temple of the Moon Goddess",
+  "minLevel": 250,
+  "vocations": [
+   "knight",
+   "paladin",
+   "sorcerer",
+   "druid",
+   "monk"
+  ],
+  "exp": 6100,
+  "loot": 1100,
+  "city": null,
+  "coords": null,
+  "monsters": [
+   "Naga Warrior",
+   "Makara",
+   "Naga Archer"
+  ],
+  "route": [],
+  "video": null,
+  "channel": null,
+  "source": null,
+  "supplies": [],
+  "imbuements": [],
+  "image": null
+ },
+ {
+  "id": "warzone-4",
+  "name": "Warzone 4",
+  "minLevel": 250,
+  "vocations": [
+   "knight",
+   "paladin",
+   "sorcerer",
+   "druid",
+   "monk"
+  ],
+  "exp": 2250,
+  "loot": 1250,
+  "city": null,
+  "coords": null,
+  "monsters": [
+   "Drillworm",
+   "Elder Wyrm",
+   "Lava Lurker",
+   "Chasm Spawn"
+  ],
+  "route": [],
+  "video": null,
+  "channel": null,
+  "source": null,
+  "supplies": [],
+  "imbuements": [],
+  "image": null
+ },
+ {
+  "id": "werecrocodiles-1",
+  "name": "Werecrocodiles -1",
+  "minLevel": 250,
+  "vocations": [
+   "knight",
+   "paladin",
+   "sorcerer",
+   "druid",
+   "monk"
+  ],
+  "exp": 2650,
+  "loot": 800,
+  "city": null,
+  "coords": null,
+  "monsters": [
+   "Werepanther",
+   "Feral Werecrocodile",
+   "Werecrocodile"
+  ],
+  "route": [],
+  "video": null,
+  "channel": null,
+  "source": null,
+  "supplies": [],
+  "imbuements": [],
+  "image": null
+ },
+ {
+  "id": "weretigers-1",
+  "name": "Weretigers -1",
+  "minLevel": 250,
+  "vocations": [
+   "knight",
+   "paladin",
+   "sorcerer",
+   "druid",
+   "monk"
+  ],
+  "exp": 4300,
+  "loot": 1025,
+  "city": null,
+  "coords": null,
+  "monsters": [
+   "Weretiger",
+   "Cunning Werepanther",
+   "White Weretiger"
+  ],
+  "route": [],
+  "video": null,
+  "channel": null,
+  "source": null,
+  "supplies": [],
+  "imbuements": [],
+  "image": null
+ },
+ {
+  "id": "winter-court",
+  "name": "Winter Court",
+  "minLevel": 250,
+  "vocations": [
+   "knight",
+   "paladin",
+   "sorcerer",
+   "druid",
+   "monk"
+  ],
+  "exp": 5800,
+  "loot": 1500,
+  "city": null,
+  "coords": null,
+  "monsters": [
+   "Soul-broken Harbinger",
+   "Crazed Winter Vanguard",
+   "Crazed Winter Rearguard",
+   "Arachnophobica"
+  ],
+  "route": [],
+  "video": null,
+  "channel": null,
+  "source": null,
+  "supplies": [],
+  "imbuements": [],
+  "image": null
+ },
+ {
+  "id": "crumbling-caverns",
+  "name": "Crumbling Caverns",
+  "minLevel": 270,
+  "vocations": [
+   "knight",
+   "paladin",
+   "sorcerer",
+   "druid",
+   "monk"
+  ],
+  "exp": 1000,
+  "loot": 1000,
+  "city": null,
+  "coords": null,
+  "monsters": [
+   "Cinder Wyrmling",
+   "Shell Drake"
+  ],
+  "route": [],
+  "video": null,
+  "channel": null,
+  "source": null,
+  "supplies": [],
+  "imbuements": [],
+  "image": null
+ },
+ {
+  "id": "great-pearl-fan-reef",
+  "name": "Great Pearl Fan Reef",
+  "minLevel": 270,
+  "vocations": [
+   "knight",
+   "paladin",
+   "sorcerer",
+   "druid",
+   "monk"
+  ],
+  "exp": 2800,
+  "loot": 1600,
+  "city": null,
+  "coords": null,
+  "monsters": [
+   "Foam Stalker",
+   "Two-headed Turtle"
+  ],
+  "route": [],
+  "video": null,
+  "channel": null,
+  "source": null,
+  "supplies": [],
+  "imbuements": [],
+  "image": null
+ },
+ {
+  "id": "warzone-6",
+  "name": "Warzone 6",
+  "minLevel": 270,
+  "vocations": [
+   "knight",
+   "paladin",
+   "sorcerer",
+   "druid",
+   "monk"
+  ],
+  "exp": 3300,
+  "loot": 1250,
+  "city": null,
+  "coords": null,
+  "monsters": [
+   "Spit Nettle",
+   "Deepworm",
+   "Diremaw"
+  ],
+  "route": [],
+  "video": null,
+  "channel": null,
+  "source": null,
+  "supplies": [],
+  "imbuements": [],
+  "image": null
+ },
+ {
+  "id": "drefia-grim-reaper-dungeons",
+  "name": "Drefia Grim Reaper Dungeons",
+  "minLevel": 290,
+  "vocations": [
+   "knight",
+   "paladin",
+   "sorcerer",
+   "druid",
+   "monk"
+  ],
+  "exp": 2450,
+  "loot": 250,
+  "city": null,
+  "coords": null,
+  "monsters": [
+   "Grim Reaper",
+   "Necromancer",
+   "Lich",
+   "Demon Skeleton",
+   "Zombie"
+  ],
+  "route": [],
+  "video": null,
+  "channel": null,
+  "source": null,
+  "supplies": [],
+  "imbuements": [],
+  "image": null
+ },
+ {
+  "id": "buried-cathedral-8",
+  "name": "Buried Cathedral -8",
+  "minLevel": 300,
+  "vocations": [
+   "knight",
+   "paladin",
+   "sorcerer",
+   "druid",
+   "monk"
+  ],
+  "exp": 5200,
+  "loot": 300,
+  "city": null,
+  "coords": null,
+  "monsters": [
+   "Ripper Spectre",
+   "Gazer Spectre",
+   "Burster Spectre",
+   "Arachnophobica"
+  ],
+  "route": [],
+  "video": null,
+  "channel": null,
+  "source": null,
+  "supplies": [],
+  "imbuements": [],
+  "image": null
+ },
+ {
+  "id": "deathlings-gray-island",
+  "name": "Deathlings Gray Island",
+  "minLevel": 300,
+  "vocations": [
+   "knight",
+   "paladin",
+   "sorcerer",
+   "druid",
+   "monk"
+  ],
+  "exp": 5700,
+  "loot": 1800,
+  "city": null,
+  "coords": null,
+  "monsters": [
+   "Deathling Spellsinger",
+   "Deathling Scout"
+  ],
+  "route": [],
+  "video": null,
+  "channel": null,
+  "source": null,
+  "supplies": [],
+  "imbuements": [],
+  "image": null
+ },
+ {
+  "id": "fury-dungeon",
+  "name": "Fury Dungeon",
+  "minLevel": 300,
+  "vocations": [
+   "knight",
+   "paladin",
+   "sorcerer",
+   "druid",
+   "monk"
+  ],
+  "exp": 2300,
+  "loot": 475,
+  "city": null,
+  "coords": null,
+  "monsters": [
+   "Massive Fire Elemental",
+   "Dragon Lord",
+   "Dragonling",
+   "Diabolic Imp",
+   "Hellfire Fighter"
+  ],
+  "route": [],
+  "video": null,
+  "channel": null,
+  "source": null,
+  "supplies": [],
+  "imbuements": [],
+  "image": null
+ },
+ {
+  "id": "issavi-surface",
+  "name": "Issavi Surface",
+  "minLevel": 300,
+  "vocations": [
+   "paladin"
+  ],
+  "exp": null,
+  "loot": null,
+  "city": null,
+  "coords": null,
+  "monsters": [],
+  "route": [],
+  "video": null,
+  "channel": null,
+  "source": null,
+  "supplies": [],
+  "imbuements": [],
+  "image": null
+ },
+ {
+  "id": "lower-roshamuul",
+  "name": "Lower Roshamuul",
+  "minLevel": 300,
+  "vocations": [
+   "knight",
+   "paladin",
+   "sorcerer",
+   "druid",
+   "monk"
+  ],
+  "exp": 5500,
+  "loot": 1100,
+  "city": null,
+  "coords": null,
+  "monsters": [
+   "Shock Head",
+   "Frazzlemaw",
+   "Silencer"
+  ],
+  "route": [],
+  "video": null,
+  "channel": null,
+  "source": null,
+  "supplies": [],
+  "imbuements": [],
+  "image": null
+ },
+ {
+  "id": "oskayaat-weretigers-2",
+  "name": "Oskayaat Weretigers -2",
+  "minLevel": 300,
+  "vocations": [
+   "paladin"
+  ],
+  "exp": 4600,
+  "loot": 780,
+  "city": null,
+  "coords": null,
+  "monsters": [],
+  "route": [],
+  "video": null,
+  "channel": null,
+  "source": null,
+  "supplies": [],
+  "imbuements": [],
+  "image": null
+ },
+ {
+  "id": "razachai",
+  "name": "Razachai",
+  "minLevel": 300,
+  "vocations": [
+   "knight",
+   "paladin",
+   "sorcerer",
+   "druid",
+   "monk"
+  ],
+  "exp": 2300,
+  "loot": 800,
+  "city": null,
+  "coords": null,
+  "monsters": [
+   "Lizard Legionnaire",
+   "Lizard Dragon Priest",
+   "Lizard High Guard",
+   "Lizard Zaogun",
+   "Draken Warmaster"
+  ],
+  "route": [],
+  "video": null,
+  "channel": null,
+  "source": null,
+  "supplies": [],
+  "imbuements": [],
+  "image": null
+ },
+ {
+  "id": "roshamuul-prison-team",
+  "name": "Roshamuul Prison (team)",
+  "minLevel": 300,
+  "vocations": [
+   "knight",
+   "paladin",
+   "sorcerer",
+   "druid",
+   "monk"
+  ],
+  "exp": 5500,
+  "loot": 750,
+  "city": null,
+  "coords": null,
+  "monsters": [],
+  "route": [],
+  "video": null,
+  "channel": null,
+  "source": null,
+  "supplies": [],
+  "imbuements": [],
+  "image": null
+ },
+ {
+  "id": "soul-war-zarganash-team",
+  "name": "Soul War - Zarganash (team)",
+  "minLevel": 300,
+  "vocations": [
+   "knight",
+   "paladin",
+   "sorcerer",
+   "druid",
+   "monk"
+  ],
+  "exp": 15000,
+  "loot": 1250,
+  "city": null,
+  "coords": null,
+  "monsters": [],
+  "route": [],
+  "video": null,
+  "channel": null,
+  "source": null,
+  "supplies": [],
+  "imbuements": [],
+  "image": null
+ },
+ {
+  "id": "werelions-1",
+  "name": "Werelions -1",
+  "minLevel": 300,
+  "vocations": [
+   "knight",
+   "paladin",
+   "sorcerer",
+   "druid",
+   "monk"
+  ],
+  "exp": 2750,
+  "loot": 900,
+  "city": null,
+  "coords": null,
+  "monsters": [
+   "Werelion"
+  ],
+  "route": [],
+  "video": null,
+  "channel": null,
+  "source": null,
+  "supplies": [],
+  "imbuements": [],
+  "image": null
+ },
+ {
+  "id": "asura-mirror-1",
+  "name": "Asura Mirror (-1)",
+  "minLevel": 350,
+  "vocations": [
+   "knight"
+  ],
+  "exp": 5700,
+  "loot": 800,
+  "city": null,
+  "coords": null,
+  "monsters": [],
+  "route": [],
+  "video": null,
+  "channel": null,
+  "source": null,
+  "supplies": [],
+  "imbuements": [],
+  "image": null
+ },
+ {
+  "id": "bazir-seal",
+  "name": "Bazir Seal",
+  "minLevel": 350,
+  "vocations": [
+   "knight",
+   "paladin",
+   "sorcerer",
+   "druid",
+   "monk"
+  ],
+  "exp": 4500,
+  "loot": 2100,
+  "city": null,
+  "coords": null,
+  "monsters": [
+   "Vexclaw",
+   "Hellflayer",
+   "Grimeleech",
+   "Phantasm",
+   "Nightmare"
+  ],
+  "route": [],
+  "video": null,
+  "channel": null,
+  "source": null,
+  "supplies": [],
+  "imbuements": [],
+  "image": null
+ },
+ {
+  "id": "buried-cathedral-5",
+  "name": "Buried Cathedral -5",
+  "minLevel": 350,
+  "vocations": [
+   "knight",
+   "paladin",
+   "sorcerer",
+   "druid",
+   "monk"
+  ],
+  "exp": 750,
+  "loot": null,
+  "city": null,
+  "coords": null,
+  "monsters": [
+   "Ripper Spectre",
+   "Gazer Spectre",
+   "Burster Spectre",
+   "Arachnophobica"
+  ],
+  "route": [],
+  "video": null,
+  "channel": null,
+  "source": null,
+  "supplies": [],
+  "imbuements": [],
+  "image": null
+ },
+ {
+  "id": "dt-seal-1",
+  "name": "DT Seal -1",
+  "minLevel": 350,
+  "vocations": [
+   "knight",
+   "paladin",
+   "sorcerer",
+   "druid",
+   "monk"
+  ],
+  "exp": null,
+  "loot": 2500,
+  "city": null,
+  "coords": null,
+  "monsters": [
+   "Grimeleech",
+   "Vexclaw",
+   "Demon",
+   "Fire Elemental",
+   "Hellflayer"
+  ],
+  "route": [],
+  "video": null,
+  "channel": null,
+  "source": null,
+  "supplies": [],
+  "imbuements": [],
+  "image": null
+ },
+ {
+  "id": "infernatil-seal-poi",
+  "name": "Infernatil Seal (POI)",
+  "minLevel": 350,
+  "vocations": [
+   "knight",
+   "paladin",
+   "sorcerer",
+   "druid",
+   "monk"
+  ],
+  "exp": 3650,
+  "loot": 1150,
+  "city": null,
+  "coords": null,
+  "monsters": [
+   "Hellfire Fighter",
+   "Hellhound",
+   "Demon"
+  ],
+  "route": [],
+  "video": null,
+  "channel": null,
+  "source": null,
+  "supplies": [],
+  "imbuements": [],
+  "image": null
+ },
+ {
+  "id": "prison-1",
+  "name": "Prison -1",
+  "minLevel": 350,
+  "vocations": [
+   "knight",
+   "paladin",
+   "sorcerer",
+   "druid",
+   "monk"
+  ],
+  "exp": 4100,
+  "loot": 900,
+  "city": null,
+  "coords": null,
+  "monsters": [
+   "Demon Outcast",
+   "Dark Torturer",
+   "Plaguesmith",
+   "Nightmare",
+   "Blightwalker"
+  ],
+  "route": [],
+  "video": null,
+  "channel": null,
+  "source": null,
+  "supplies": [],
+  "imbuements": [],
+  "image": null
+ },
+ {
+  "id": "summer-court-druid",
+  "name": "Summer Court (Druid)",
+  "minLevel": 350,
+  "vocations": [
+   "sorcerer",
+   "druid"
+  ],
+  "exp": null,
+  "loot": null,
+  "city": null,
+  "coords": null,
+  "monsters": [],
+  "route": [],
+  "video": null,
+  "channel": null,
+  "source": null,
+  "supplies": [],
+  "imbuements": [],
+  "image": null
+ },
+ {
+  "id": "iks-last-stand",
+  "name": "Iks Last Stand",
+  "minLevel": 360,
+  "vocations": [
+   "knight",
+   "paladin",
+   "sorcerer",
+   "druid",
+   "monk"
+  ],
+  "exp": 4550,
+  "loot": 2200,
+  "city": null,
+  "coords": null,
+  "monsters": [
+   "Mitmah Seer",
+   "Mitmah Scout",
+   "Iks Yapunac",
+   "Cursed Ape"
+  ],
+  "route": [],
+  "video": null,
+  "channel": null,
+  "source": null,
+  "supplies": [],
+  "imbuements": [],
+  "image": null
+ },
+ {
+  "id": "netherworld-flimsies-port-hope",
+  "name": "Netherworld (Flimsies Port Hope)",
+  "minLevel": 390,
+  "vocations": [
+   "knight",
+   "paladin",
+   "sorcerer",
+   "druid",
+   "monk"
+  ],
+  "exp": 6250,
+  "loot": 940,
+  "city": null,
+  "coords": null,
+  "monsters": [
+   "Freakish Lost Soul",
+   "Mean Lost Soul",
+   "Flimsy Lost Soul"
+  ],
+  "route": [],
+  "video": null,
+  "channel": null,
+  "source": null,
+  "supplies": [],
+  "imbuements": [],
+  "image": null
+ },
+ {
+  "id": "azzilon-castle",
+  "name": "Azzilon Castle",
+  "minLevel": 400,
+  "vocations": [
+   "knight",
+   "paladin",
+   "sorcerer",
+   "druid",
+   "monk"
+  ],
+  "exp": 5800,
+  "loot": 1250,
+  "city": null,
+  "coords": null,
+  "monsters": [
+   "Broodrider Inferniarch",
+   "Gorger Inferniarch",
+   "Sineater Inferniarch"
+  ],
+  "route": [],
+  "video": null,
+  "channel": null,
+  "source": null,
+  "supplies": [],
+  "imbuements": [],
+  "image": null
+ },
+ {
+  "id": "bounac",
+  "name": "Bounac",
+  "minLevel": 400,
+  "vocations": [
+   "knight",
+   "paladin",
+   "sorcerer",
+   "druid",
+   "monk"
+  ],
+  "exp": 8400,
+  "loot": 650,
+  "city": null,
+  "coords": null,
+  "monsters": [
+   "Usurper Warlock",
+   "Usurper Archer",
+   "Usurper Knight",
+   "Crypt Warrior"
+  ],
+  "route": [],
+  "video": null,
+  "channel": null,
+  "source": null,
+  "supplies": [],
+  "imbuements": [],
+  "image": null
+ },
+ {
+  "id": "falcons",
+  "name": "Falcons",
+  "minLevel": 400,
+  "vocations": [
+   "sorcerer",
+   "druid"
+  ],
+  "exp": 5500,
+  "loot": 1300,
+  "city": null,
+  "coords": null,
+  "monsters": [],
+  "route": [],
+  "video": null,
+  "channel": null,
+  "source": null,
+  "supplies": [],
+  "imbuements": [],
+  "image": null
+ },
+ {
+  "id": "iks-occupied-sanctuary",
+  "name": "Iks Occupied Sanctuary",
+  "minLevel": 400,
+  "vocations": [
+   "knight",
+   "paladin",
+   "sorcerer",
+   "druid",
+   "monk"
+  ],
+  "exp": 5000,
+  "loot": 5000,
+  "city": null,
+  "coords": null,
+  "monsters": [
+   "Mitmah Seer",
+   "Mitmah Scout",
+   "Iks Yapunac"
+  ],
+  "route": [],
+  "video": null,
+  "channel": null,
+  "source": null,
+  "supplies": [],
+  "imbuements": [],
+  "image": null
+ },
+ {
+  "id": "issavi-goannas-team",
+  "name": "Issavi Goannas (team)",
+  "minLevel": 400,
+  "vocations": [
+   "knight"
+  ],
+  "exp": null,
+  "loot": null,
+  "city": null,
+  "coords": null,
+  "monsters": [],
+  "route": [],
+  "video": null,
+  "channel": null,
+  "source": null,
+  "supplies": [],
+  "imbuements": [],
+  "image": null
+ },
+ {
+  "id": "marapur-turtles-foam-stalkers",
+  "name": "Marapur Turtles & Foam Stalkers",
+  "minLevel": 400,
+  "vocations": [
+   "knight"
+  ],
+  "exp": 2600,
+  "loot": 1200,
+  "city": null,
+  "coords": null,
+  "monsters": [],
+  "route": [],
+  "video": null,
+  "channel": null,
+  "source": null,
+  "supplies": [],
+  "imbuements": [],
+  "image": null
+ },
+ {
+  "id": "razachai-inner-sanctum",
+  "name": "Razachai Inner Sanctum",
+  "minLevel": 400,
+  "vocations": [
+   "knight",
+   "paladin",
+   "sorcerer",
+   "druid",
+   "monk"
+  ],
+  "exp": 3300,
+  "loot": null,
+  "city": null,
+  "coords": null,
+  "monsters": [
+   "Undead Dragon",
+   "Draken Elite",
+   "Ghastly Dragon",
+   "Draken Abomination"
+  ],
+  "route": [],
+  "video": null,
+  "channel": null,
+  "source": null,
+  "supplies": [],
+  "imbuements": [],
+  "image": null
+ },
+ {
+  "id": "rosha-west",
+  "name": "Rosha West",
+  "minLevel": 400,
+  "vocations": [
+   "knight"
+  ],
+  "exp": 4300,
+  "loot": 1000,
+  "city": null,
+  "coords": null,
+  "monsters": [],
+  "route": [],
+  "video": null,
+  "channel": null,
+  "source": null,
+  "supplies": [],
+  "imbuements": [],
+  "image": null
+ },
+ {
+  "id": "verminor-seal-poi",
+  "name": "Verminor Seal (POI)",
+  "minLevel": 400,
+  "vocations": [
+   "knight",
+   "paladin",
+   "sorcerer",
+   "druid",
+   "monk"
+  ],
+  "exp": 2600,
+  "loot": 500,
+  "city": null,
+  "coords": null,
+  "monsters": [
+   "Blightwalker",
+   "Plaguesmith",
+   "Son of Verminor",
+   "Defiler",
+   "Destroyer"
+  ],
+  "route": [],
+  "video": null,
+  "channel": null,
+  "source": null,
+  "supplies": [],
+  "imbuements": [],
+  "image": null
+ },
+ {
+  "id": "warzone-1",
+  "name": "Warzone 1",
+  "minLevel": 400,
+  "vocations": [
+   "knight",
+   "paladin",
+   "sorcerer",
+   "druid",
+   "monk"
+  ],
+  "exp": 5400,
+  "loot": null,
+  "city": null,
+  "coords": null,
+  "monsters": [],
+  "route": [],
+  "video": null,
+  "channel": null,
+  "source": null,
+  "supplies": [],
+  "imbuements": [],
+  "image": null
+ },
+ {
+  "id": "warzone-9",
+  "name": "Warzone 9",
+  "minLevel": 400,
+  "vocations": [
+   "knight",
+   "paladin",
+   "sorcerer",
+   "druid",
+   "monk"
+  ],
+  "exp": 3150,
+  "loot": 1900,
+  "city": null,
+  "coords": null,
+  "monsters": [],
+  "route": [],
+  "video": null,
+  "channel": null,
+  "source": null,
+  "supplies": [],
+  "imbuements": [],
+  "image": null
+ },
+ {
+  "id": "weretigers-2",
+  "name": "Weretigers -2",
+  "minLevel": 400,
+  "vocations": [
+   "knight",
+   "paladin",
+   "sorcerer",
+   "druid",
+   "monk"
+  ],
+  "exp": 3000,
+  "loot": null,
+  "city": null,
+  "coords": null,
+  "monsters": [
+   "Weretiger",
+   "Cunning Werepanther",
+   "White Weretiger"
+  ],
+  "route": [],
+  "video": null,
+  "channel": null,
+  "source": null,
+  "supplies": [],
+  "imbuements": [],
+  "image": null
+ },
+ {
+  "id": "deep-desert",
+  "name": "Deep Desert",
+  "minLevel": 450,
+  "vocations": [
+   "knight",
+   "paladin",
+   "sorcerer",
+   "druid",
+   "monk"
+  ],
+  "exp": 4900,
+  "loot": 2200,
+  "city": null,
+  "coords": null,
+  "monsters": [
+   "Undead Elite Gladiator",
+   "Skeleton Elite Warrior",
+   "Sandcrawler"
+  ],
+  "route": [
+   "Darashia: pegue o barco de Venore até Darashia.",
+   "Deep Desert: ande para noroeste e entre no teleport."
+  ],
+  "video": "bpXSV7IkSl4",
+  "channel": "Henry Knight",
+  "source": "https://intibia.com/pt/hunts/S0Ul0/knight-deep-desert",
+  "supplies": [
+   "Great Mana Potion",
+   "Supreme Health Potion",
+   "Ultimate Health Potion"
+  ],
+  "imbuements": [
+   "Strike III",
+   "Void III",
+   "Vampirism III"
+  ],
+  "image": null
+ },
+ {
+  "id": "nightmare-isles",
+  "name": "Nightmare Isles",
+  "minLevel": 450,
+  "vocations": [
+   "knight",
+   "paladin",
+   "sorcerer",
+   "druid",
+   "monk"
+  ],
+  "exp": 3575,
+  "loot": 700,
+  "city": null,
+  "coords": null,
+  "monsters": [
+   "Terrorsleep",
+   "Silencer",
+   "Choking Fear",
+   "Retching Horror"
+  ],
+  "route": [],
+  "video": null,
+  "channel": null,
+  "source": null,
+  "supplies": [],
+  "imbuements": [],
+  "image": null
+ },
+ {
+  "id": "bashmu",
+  "name": "Bashmu",
+  "minLevel": 500,
+  "vocations": [
+   "knight",
+   "paladin",
+   "sorcerer",
+   "druid",
+   "monk"
+  ],
+  "exp": 3500,
+  "loot": 2800,
+  "city": null,
+  "coords": null,
+  "monsters": [
+   "Bashmu",
+   "Juvenile Bashmu"
+  ],
+  "route": [],
+  "video": null,
+  "channel": null,
+  "source": null,
+  "supplies": [],
+  "imbuements": [],
+  "image": null
+ },
+ {
+  "id": "dt-inquisition-blood-halls",
+  "name": "DT Inquisition (Blood Halls)",
+  "minLevel": 500,
+  "vocations": [
+   "knight",
+   "paladin",
+   "sorcerer",
+   "druid",
+   "monk"
+  ],
+  "exp": 1200,
+  "loot": 1200,
+  "city": null,
+  "coords": null,
+  "monsters": [
+   "Dark Torturer",
+   "Betrayed Wraith",
+   "Lost Soul",
+   "Hand of Cursed Fate"
+  ],
+  "route": [],
+  "video": null,
+  "channel": null,
+  "source": null,
+  "supplies": [],
+  "imbuements": [],
+  "image": null
+ },
+ {
+  "id": "forest-of-life",
+  "name": "Forest of Life",
+  "minLevel": 500,
+  "vocations": [
+   "knight",
+   "paladin",
+   "sorcerer",
+   "druid",
+   "monk"
+  ],
+  "exp": 3200,
+  "loot": 1175,
+  "city": null,
+  "coords": null,
+  "monsters": [
+   "Hulking Carnisylvan",
+   "Dark Carnisylvan",
+   "Poisonous Carnisylvan"
+  ],
+  "route": [],
+  "video": null,
+  "channel": null,
+  "source": null,
+  "supplies": [],
+  "imbuements": [],
+  "image": null
+ },
+ {
+  "id": "issavi-surface-west",
+  "name": "Issavi Surface (West)",
+  "minLevel": 500,
+  "vocations": [
+   "knight",
+   "paladin",
+   "sorcerer",
+   "druid",
+   "monk"
+  ],
+  "exp": 6500,
+  "loot": null,
+  "city": null,
+  "coords": null,
+  "monsters": [
+   "Young Goanna",
+   "Adult Goanna",
+   "Manticore",
+   "Feral Sphinx",
+   "Lamassu"
+  ],
+  "route": [],
+  "video": null,
+  "channel": null,
+  "source": null,
+  "supplies": [],
+  "imbuements": [],
+  "image": null
+ },
+ {
+  "id": "plague-seal",
+  "name": "Plague Seal",
+  "minLevel": 500,
+  "vocations": [
+   "knight",
+   "paladin",
+   "sorcerer",
+   "druid",
+   "monk"
+  ],
+  "exp": 5300,
+  "loot": null,
+  "city": null,
+  "coords": null,
+  "monsters": [
+   "Son of Verminor",
+   "Gargoyle",
+   "Juggernaut",
+   "Nightmare",
+   "Stone Golem"
+  ],
+  "route": [],
+  "video": null,
+  "channel": null,
+  "source": null,
+  "supplies": [],
+  "imbuements": [],
+  "image": null
+ },
+ {
+  "id": "pumin-seal-1-2",
+  "name": "Pumin Seal -1/-2",
+  "minLevel": 500,
+  "vocations": [
+   "knight",
+   "paladin",
+   "sorcerer",
+   "druid",
+   "monk"
+  ],
+  "exp": 5250,
+  "loot": 1450,
+  "city": null,
+  "coords": null,
+  "monsters": [
+   "Betrayed Wraith",
+   "Spectre",
+   "Hand of Cursed Fate",
+   "Phantasm",
+   "Demon"
+  ],
+  "route": [],
+  "video": null,
+  "channel": null,
+  "source": null,
+  "supplies": [],
+  "imbuements": [],
+  "image": null
+ },
+ {
+  "id": "roshamuul-bones",
+  "name": "Roshamuul Bones",
+  "minLevel": 500,
+  "vocations": [
+   "knight",
+   "paladin"
+  ],
+  "exp": 5500,
+  "loot": 1500,
+  "city": null,
+  "coords": null,
+  "monsters": [],
+  "route": [],
+  "video": null,
+  "channel": null,
+  "source": null,
+  "supplies": [],
+  "imbuements": [],
+  "image": null
+ },
+ {
+  "id": "rotten-wasteland-soul-war-team",
+  "name": "Rotten Wasteland (Soul War, team)",
+  "minLevel": 500,
+  "vocations": [
+   "knight",
+   "paladin",
+   "sorcerer",
+   "druid",
+   "monk"
+  ],
+  "exp": null,
+  "loot": null,
+  "city": null,
+  "coords": null,
+  "monsters": [],
+  "route": [],
+  "video": null,
+  "channel": null,
+  "source": null,
+  "supplies": [],
+  "imbuements": [],
+  "image": null
+ },
+ {
+  "id": "ruins-of-nuur",
+  "name": "Ruins of Nuur",
+  "minLevel": 500,
+  "vocations": [
+   "knight",
+   "paladin",
+   "sorcerer",
+   "druid",
+   "monk"
+  ],
+  "exp": 3500,
+  "loot": 1950,
+  "city": null,
+  "coords": null,
+  "monsters": [
+   "Girtablilu Warrior",
+   "Venerable Girtablilu"
+  ],
+  "route": [],
+  "video": null,
+  "channel": null,
+  "source": null,
+  "supplies": [],
+  "imbuements": [],
+  "image": null
+ },
+ {
+  "id": "the-extension-site",
+  "name": "The Extension Site",
+  "minLevel": 500,
+  "vocations": [
+   "knight",
+   "paladin",
+   "sorcerer",
+   "druid",
+   "monk"
+  ],
+  "exp": 1000,
+  "loot": 1000,
+  "city": null,
+  "coords": null,
+  "monsters": [
+   "Floating Savant",
+   "Lava Golem",
+   "Demon",
+   "Hellhound",
+   "Fury"
+  ],
+  "route": [],
+  "video": null,
+  "channel": null,
+  "source": null,
+  "supplies": [],
+  "imbuements": [],
+  "image": null
+ },
+ {
+  "id": "warzone-2",
+  "name": "Warzone 2",
+  "minLevel": 500,
+  "vocations": [
+   "knight",
+   "paladin",
+   "sorcerer",
+   "druid",
+   "monk"
+  ],
+  "exp": 4300,
+  "loot": null,
+  "city": null,
+  "coords": null,
+  "monsters": [
+   "Lost Berserker",
+   "Magma Crawler",
+   "Weeper",
+   "Lava Golem"
+  ],
+  "route": [],
+  "video": null,
+  "channel": null,
+  "source": null,
+  "supplies": [],
+  "imbuements": [],
+  "image": null
+ },
+ {
+  "id": "warzone-7",
+  "name": "Warzone 7",
+  "minLevel": 500,
+  "vocations": [
+   "knight",
+   "paladin",
+   "sorcerer",
+   "druid",
+   "monk"
+  ],
+  "exp": 2700,
+  "loot": 1450,
+  "city": null,
+  "coords": null,
+  "monsters": [
+   "Afflicted Strider",
+   "Eyeless Devourer",
+   "Blemished Spawn"
+  ],
+  "route": [],
+  "video": null,
+  "channel": null,
+  "source": null,
+  "supplies": [],
+  "imbuements": [],
+  "image": null
+ },
+ {
+  "id": "brain-grounds",
+  "name": "Brain Grounds",
+  "minLevel": 520,
+  "vocations": [
+   "knight",
+   "paladin",
+   "sorcerer",
+   "druid",
+   "monk"
+  ],
+  "exp": 8300,
+  "loot": 1275,
+  "city": null,
+  "coords": null,
+  "monsters": [
+   "Freakish Lost Soul",
+   "Mean Lost Soul",
+   "Grim Reaper",
+   "Flimsy Lost Soul"
+  ],
+  "route": [],
+  "video": null,
+  "channel": null,
+  "source": null,
+  "supplies": [],
+  "imbuements": [],
+  "image": null
+ },
+ {
+  "id": "brain-grounds-1-flimsies-venore",
+  "name": "Brain Grounds -1 (Flimsies Venore)",
+  "minLevel": 550,
+  "vocations": [
+   "knight",
+   "paladin",
+   "sorcerer",
+   "druid",
+   "monk"
+  ],
+  "exp": 6320,
+  "loot": 1000,
+  "city": null,
+  "coords": null,
+  "monsters": [
+   "Flimsy Lost Soul",
+   "Grim Reaper"
+  ],
+  "route": [],
+  "video": null,
+  "channel": null,
+  "source": null,
+  "supplies": [],
+  "imbuements": [],
+  "image": null
+ },
+ {
+  "id": "cobra-bastion-1-solo-ek",
+  "name": "Cobra Bastion -1 (solo EK)",
+  "minLevel": 550,
+  "vocations": [
+   "knight"
+  ],
+  "exp": null,
+  "loot": null,
+  "city": null,
+  "coords": null,
+  "monsters": [],
+  "route": [],
+  "video": null,
+  "channel": null,
+  "source": null,
+  "supplies": [],
+  "imbuements": [],
+  "image": null
+ },
+ {
+  "id": "issavi-sphinx-2",
+  "name": "Issavi Sphinx -2",
+  "minLevel": 580,
+  "vocations": [
+   "knight",
+   "paladin",
+   "sorcerer",
+   "druid",
+   "monk"
+  ],
+  "exp": 6500,
+  "loot": 800,
+  "city": null,
+  "coords": null,
+  "monsters": [
+   "Sphinx"
+  ],
+  "route": [],
+  "video": null,
+  "channel": null,
+  "source": null,
+  "supplies": [],
+  "imbuements": [],
+  "image": null
+ },
+ {
+  "id": "azzilon-walls",
+  "name": "Azzilon Walls",
+  "minLevel": 600,
+  "vocations": [
+   "knight",
+   "paladin",
+   "sorcerer",
+   "druid",
+   "monk"
+  ],
+  "exp": 6000,
+  "loot": 1000,
+  "city": null,
+  "coords": null,
+  "monsters": [],
+  "route": [],
+  "video": null,
+  "channel": null,
+  "source": null,
+  "supplies": [],
+  "imbuements": [],
+  "image": null
+ },
+ {
+  "id": "falcon-bastion-2-druid",
+  "name": "Falcon Bastion -2 (Druid)",
+  "minLevel": 600,
+  "vocations": [
+   "sorcerer",
+   "druid"
+  ],
+  "exp": null,
+  "loot": null,
+  "city": null,
+  "coords": null,
+  "monsters": [],
+  "route": [],
+  "video": null,
+  "channel": null,
+  "source": null,
+  "supplies": [],
+  "imbuements": [],
+  "image": null
+ },
+ {
+  "id": "forest-of-life-6-druid",
+  "name": "Forest of Life -6 (Druid)",
+  "minLevel": 600,
+  "vocations": [
+   "sorcerer",
+   "druid"
+  ],
+  "exp": 3900,
+  "loot": 2600,
+  "city": null,
+  "coords": null,
+  "monsters": [],
+  "route": [],
+  "video": null,
+  "channel": null,
+  "source": null,
+  "supplies": [],
+  "imbuements": [],
+  "image": null
+ },
+ {
+  "id": "girtablilus",
+  "name": "Girtablilus",
+  "minLevel": 600,
+  "vocations": [
+   "knight"
+  ],
+  "exp": 3700,
+  "loot": 1400,
+  "city": null,
+  "coords": null,
+  "monsters": [],
+  "route": [],
+  "video": null,
+  "channel": null,
+  "source": null,
+  "supplies": [],
+  "imbuements": [],
+  "image": null
+ },
+ {
+  "id": "gnomprona",
+  "name": "Gnomprona",
+  "minLevel": 600,
+  "vocations": [
+   "knight",
+   "paladin",
+   "sorcerer",
+   "druid",
+   "monk"
+  ],
+  "exp": null,
+  "loot": null,
+  "city": null,
+  "coords": null,
+  "monsters": [],
+  "route": [],
+  "video": null,
+  "channel": null,
+  "source": null,
+  "supplies": [],
+  "imbuements": [],
+  "image": null
+ },
+ {
+  "id": "grounds-of-undeath",
+  "name": "Grounds of Undeath",
+  "minLevel": 600,
+  "vocations": [
+   "knight",
+   "paladin",
+   "sorcerer",
+   "druid",
+   "monk"
+  ],
+  "exp": 5700,
+  "loot": null,
+  "city": null,
+  "coords": null,
+  "monsters": [],
+  "route": [],
+  "video": null,
+  "channel": null,
+  "source": null,
+  "supplies": [],
+  "imbuements": [],
+  "image": null
+ },
+ {
+  "id": "iksupan-undercity",
+  "name": "Iksupan Undercity",
+  "minLevel": 600,
+  "vocations": [
+   "knight",
+   "paladin",
+   "sorcerer",
+   "druid",
+   "monk"
+  ],
+  "exp": 6500,
+  "loot": 1400,
+  "city": null,
+  "coords": null,
+  "monsters": [
+   "Mitmah Seer",
+   "Mitmah Scout",
+   "Iks Yapunac",
+   "Cursed Ape",
+   "Giant Spider"
+  ],
+  "route": [],
+  "video": null,
+  "channel": null,
+  "source": null,
+  "supplies": [],
+  "imbuements": [],
+  "image": null
+ },
+ {
+  "id": "issavi-sewers",
+  "name": "Issavi Sewers",
+  "minLevel": 600,
+  "vocations": [
+   "knight"
+  ],
+  "exp": 5500,
+  "loot": 1000,
+  "city": null,
+  "coords": null,
+  "monsters": [],
+  "route": [],
+  "video": null,
+  "channel": null,
+  "source": null,
+  "supplies": [],
+  "imbuements": [],
+  "image": null
+ },
+ {
+  "id": "issavi-surface-east",
+  "name": "Issavi Surface (East)",
+  "minLevel": 600,
+  "vocations": [
+   "knight"
+  ],
+  "exp": 6000,
+  "loot": 350,
+  "city": null,
+  "coords": null,
+  "monsters": [],
+  "route": [],
+  "video": null,
+  "channel": null,
+  "source": null,
+  "supplies": [],
+  "imbuements": [],
+  "image": null
+ },
+ {
+  "id": "nimmersatt-s-breeding-ground",
+  "name": "Nimmersatt's Breeding Ground",
+  "minLevel": 600,
+  "vocations": [
+   "knight",
+   "paladin",
+   "sorcerer",
+   "druid",
+   "monk"
+  ],
+  "exp": 9550,
+  "loot": 1800,
+  "city": null,
+  "coords": null,
+  "monsters": [
+   "Mega Dragon",
+   "Wardragon",
+   "Dragolisk"
+  ],
+  "route": [],
+  "video": null,
+  "channel": null,
+  "source": null,
+  "supplies": [],
+  "imbuements": [],
+  "image": null
+ },
+ {
+  "id": "norcferatu-dungeons-west",
+  "name": "Norcferatu Dungeons West",
+  "minLevel": 600,
+  "vocations": [
+   "knight",
+   "paladin",
+   "sorcerer",
+   "druid",
+   "monk"
+  ],
+  "exp": 8500,
+  "loot": 800,
+  "city": null,
+  "coords": null,
+  "monsters": [],
+  "route": [],
+  "video": null,
+  "channel": null,
+  "source": null,
+  "supplies": [],
+  "imbuements": [],
+  "image": null
+ },
+ {
+  "id": "norcferatu-fortress",
+  "name": "Norcferatu Fortress",
+  "minLevel": 600,
+  "vocations": [
+   "knight"
+  ],
+  "exp": null,
+  "loot": null,
+  "city": null,
+  "coords": null,
+  "monsters": [],
+  "route": [],
+  "video": null,
+  "channel": null,
+  "source": null,
+  "supplies": [],
+  "imbuements": [],
+  "image": null
+ },
+ {
+  "id": "oramond-mountain-hideout",
+  "name": "Oramond Mountain Hideout",
+  "minLevel": 600,
+  "vocations": [
+   "paladin",
+   "sorcerer",
+   "druid",
+   "monk"
+  ],
+  "exp": null,
+  "loot": 800,
+  "city": null,
+  "coords": null,
+  "monsters": [],
+  "route": [],
+  "video": null,
+  "channel": null,
+  "source": null,
+  "supplies": [],
+  "imbuements": [],
+  "image": null
+ },
+ {
+  "id": "podzilla-quaras",
+  "name": "Podzilla Quaras",
+  "minLevel": 600,
+  "vocations": [
+   "knight",
+   "paladin"
+  ],
+  "exp": null,
+  "loot": null,
+  "city": null,
+  "coords": null,
+  "monsters": [],
+  "route": [],
+  "video": null,
+  "channel": null,
+  "source": null,
+  "supplies": [],
+  "imbuements": [],
+  "image": null
+ },
+ {
+  "id": "raubritters-ada-surroundings",
+  "name": "Raubritters Ada Surroundings",
+  "minLevel": 600,
+  "vocations": [
+   "knight"
+  ],
+  "exp": null,
+  "loot": null,
+  "city": null,
+  "coords": null,
+  "monsters": [],
+  "route": [],
+  "video": null,
+  "channel": null,
+  "source": null,
+  "supplies": [],
+  "imbuements": [],
+  "image": null
+ },
+ {
+  "id": "raubritters-castle",
+  "name": "Raubritters Castle",
+  "minLevel": 600,
+  "vocations": [
+   "knight"
+  ],
+  "exp": null,
+  "loot": null,
+  "city": null,
+  "coords": null,
+  "monsters": [],
+  "route": [],
+  "video": null,
+  "channel": null,
+  "source": null,
+  "supplies": [],
+  "imbuements": [],
+  "image": null
+ },
+ {
+  "id": "soul-war-areas",
+  "name": "Soul War Areas",
+  "minLevel": 600,
+  "vocations": [
+   "knight",
+   "paladin",
+   "sorcerer",
+   "druid",
+   "monk"
+  ],
+  "exp": null,
+  "loot": null,
+  "city": null,
+  "coords": null,
+  "monsters": [],
+  "route": [],
+  "video": null,
+  "channel": null,
+  "source": null,
+  "supplies": [],
+  "imbuements": [],
+  "image": null
+ },
+ {
+  "id": "upper-roshamuul",
+  "name": "Upper Roshamuul",
+  "minLevel": 600,
+  "vocations": [
+   "knight",
+   "paladin",
+   "sorcerer",
+   "druid",
+   "monk"
+  ],
+  "exp": 9000,
+  "loot": 1800,
+  "city": null,
+  "coords": null,
+  "monsters": [],
+  "route": [],
+  "video": null,
+  "channel": null,
+  "source": null,
+  "supplies": [],
+  "imbuements": [],
+  "image": null
+ },
+ {
+  "id": "warzone-3",
+  "name": "Warzone 3",
+  "minLevel": 600,
+  "vocations": [
+   "knight"
+  ],
+  "exp": 5500,
+  "loot": 2000,
+  "city": null,
+  "coords": null,
+  "monsters": [],
+  "route": [],
+  "video": null,
+  "channel": null,
+  "source": null,
+  "supplies": [],
+  "imbuements": [],
+  "image": null
+ },
+ {
+  "id": "ingol-surface",
+  "name": "Ingol Surface",
+  "minLevel": 670,
+  "vocations": [
+   "knight",
+   "paladin",
+   "sorcerer",
+   "druid",
+   "monk"
+  ],
+  "exp": 6150,
+  "loot": 3850,
+  "city": null,
+  "coords": null,
+  "monsters": [
+   "Rhindeer",
+   "Crape Man Harpy"
+  ],
+  "route": [],
+  "video": null,
+  "channel": null,
+  "source": null,
+  "supplies": [],
+  "imbuements": [],
+  "image": null
+ },
+ {
+  "id": "asura-vaults",
+  "name": "Asura Vaults",
+  "minLevel": 700,
+  "vocations": [
+   "knight",
+   "paladin",
+   "sorcerer",
+   "druid",
+   "monk"
+  ],
+  "exp": 5300,
+  "loot": 2000,
+  "city": null,
+  "coords": null,
+  "monsters": [
+   "True Midnight Asura",
+   "True Dawnfire Asura",
+   "True Frost Flower Asura",
+   "Hellspawn",
+   "Hellhound"
+  ],
+  "route": [],
+  "video": null,
+  "channel": null,
+  "source": null,
+  "supplies": [],
+  "imbuements": [],
+  "image": null
+ },
+ {
+  "id": "bulltaur-lair",
+  "name": "Bulltaur Lair",
+  "minLevel": 700,
+  "vocations": [
+   "knight",
+   "paladin",
+   "sorcerer",
+   "druid",
+   "monk"
+  ],
+  "exp": 11500,
+  "loot": 2350,
+  "city": null,
+  "coords": null,
+  "monsters": [
+   "Bulltaur Forgepriest",
+   "Bulltaur Brute",
+   "Bulltaur Alchemist"
+  ],
+  "route": [],
+  "video": null,
+  "channel": null,
+  "source": null,
+  "supplies": [],
+  "imbuements": [],
+  "image": null
+ },
+ {
+  "id": "darkfire-gorge",
+  "name": "Darkfire Gorge",
+  "minLevel": 700,
+  "vocations": [
+   "knight",
+   "paladin",
+   "sorcerer",
+   "druid",
+   "monk"
+  ],
+  "exp": null,
+  "loot": null,
+  "city": null,
+  "coords": null,
+  "monsters": [],
+  "route": [],
+  "video": null,
+  "channel": null,
+  "source": null,
+  "supplies": [],
+  "imbuements": [],
+  "image": null
+ },
+ {
+  "id": "deeper-ingol",
+  "name": "Deeper Ingol",
+  "minLevel": 700,
+  "vocations": [
+   "knight",
+   "paladin",
+   "sorcerer",
+   "druid",
+   "monk"
+  ],
+  "exp": 7750,
+  "loot": 2850,
+  "city": null,
+  "coords": null,
+  "monsters": [
+   "Boar Man",
+   "Carnivostrich",
+   "Liodile",
+   "Crape Man Harpy"
+  ],
+  "route": [],
+  "video": null,
+  "channel": null,
+  "source": null,
+  "supplies": [],
+  "imbuements": [],
+  "image": null
+ },
+ {
+  "id": "east-bounac",
+  "name": "East Bounac",
+  "minLevel": 700,
+  "vocations": [
+   "knight",
+   "paladin"
+  ],
+  "exp": 4500,
+  "loot": 1000,
+  "city": null,
+  "coords": null,
+  "monsters": [],
+  "route": [],
+  "video": null,
+  "channel": null,
+  "source": null,
+  "supplies": [],
+  "imbuements": [],
+  "image": null
+ },
+ {
+  "id": "feru-plague-seal",
+  "name": "Feru Plague Seal",
+  "minLevel": 700,
+  "vocations": [
+   "knight"
+  ],
+  "exp": null,
+  "loot": null,
+  "city": null,
+  "coords": null,
+  "monsters": [],
+  "route": [],
+  "video": null,
+  "channel": null,
+  "source": null,
+  "supplies": [],
+  "imbuements": [],
+  "image": null
+ },
+ {
+  "id": "nimmersatt-s-boss-floor-6",
+  "name": "Nimmersatt's Boss Floor -6",
+  "minLevel": 700,
+  "vocations": [
+   "paladin"
+  ],
+  "exp": 8400,
+  "loot": 800,
+  "city": null,
+  "coords": null,
+  "monsters": [],
+  "route": [],
+  "video": null,
+  "channel": null,
+  "source": null,
+  "supplies": [],
+  "imbuements": [],
+  "image": null
+ },
+ {
+  "id": "norcferatu-dungeons-east",
+  "name": "Norcferatu Dungeons East",
+  "minLevel": 700,
+  "vocations": [
+   "knight",
+   "paladin",
+   "sorcerer",
+   "druid",
+   "monk"
+  ],
+  "exp": 8500,
+  "loot": 800,
+  "city": null,
+  "coords": null,
+  "monsters": [],
+  "route": [],
+  "video": null,
+  "channel": null,
+  "source": null,
+  "supplies": [],
+  "imbuements": [],
+  "image": null
+ },
+ {
+  "id": "onyx-massif",
+  "name": "Onyx Massif",
+  "minLevel": 700,
+  "vocations": [
+   "knight",
+   "paladin",
+   "sorcerer",
+   "druid",
+   "monk"
+  ],
+  "exp": null,
+  "loot": null,
+  "city": null,
+  "coords": null,
+  "monsters": [],
+  "route": [],
+  "video": null,
+  "channel": null,
+  "source": null,
+  "supplies": [],
+  "imbuements": [],
+  "image": null
+ },
+ {
+  "id": "quara-grotto",
+  "name": "Quara Grotto",
+  "minLevel": 700,
+  "vocations": [
+   "knight",
+   "paladin",
+   "sorcerer",
+   "druid",
+   "monk"
+  ],
+  "exp": 9200,
+  "loot": null,
+  "city": null,
+  "coords": null,
+  "monsters": [
+   "Quara Mantassin Scout",
+   "Quara Constrictor Scout",
+   "Quara Predator Scout",
+   "Quara Pincher Scout"
+  ],
+  "route": [],
+  "video": null,
+  "channel": null,
+  "source": null,
+  "supplies": [],
+  "imbuements": [],
+  "image": null
+ },
+ {
+  "id": "red-gullet",
+  "name": "Red Gullet",
+  "minLevel": 700,
+  "vocations": [
+   "knight",
+   "paladin",
+   "sorcerer",
+   "druid",
+   "monk"
+  ],
+  "exp": null,
+  "loot": null,
+  "city": null,
+  "coords": null,
+  "monsters": [],
+  "route": [],
+  "video": null,
+  "channel": null,
+  "source": null,
+  "supplies": [],
+  "imbuements": [],
+  "image": null
+ },
+ {
+  "id": "upper-roshamuul-silencer",
+  "name": "Upper Roshamuul (Silencer)",
+  "minLevel": 700,
+  "vocations": [
+   "knight",
+   "paladin"
+  ],
+  "exp": 7750,
+  "loot": 4150,
+  "city": null,
+  "coords": null,
+  "monsters": [],
+  "route": [],
+  "video": null,
+  "channel": null,
+  "source": null,
+  "supplies": [],
+  "imbuements": [],
+  "image": null
+ },
+ {
+  "id": "warzone-3-orewalker",
+  "name": "Warzone 3 (Orewalker)",
+  "minLevel": 700,
+  "vocations": [
+   "knight",
+   "paladin"
+  ],
+  "exp": 5500,
+  "loot": 1600,
+  "city": null,
+  "coords": null,
+  "monsters": [],
+  "route": [],
+  "video": null,
+  "channel": null,
+  "source": null,
+  "supplies": [],
+  "imbuements": [],
+  "image": null
+ },
+ {
+  "id": "warzone-8",
+  "name": "Warzone 8",
+  "minLevel": 700,
+  "vocations": [
+   "knight",
+   "paladin"
+  ],
+  "exp": 4500,
+  "loot": 2000,
+  "city": null,
+  "coords": null,
+  "monsters": [],
+  "route": [],
+  "video": null,
+  "channel": null,
+  "source": null,
+  "supplies": [],
+  "imbuements": [],
+  "image": null
+ },
+ {
+  "id": "asura-citadel",
+  "name": "Asura Citadel",
+  "minLevel": 800,
+  "vocations": [
+   "paladin"
+  ],
+  "exp": null,
+  "loot": null,
+  "city": null,
+  "coords": null,
+  "monsters": [],
+  "route": [],
+  "video": null,
+  "channel": null,
+  "source": null,
+  "supplies": [],
+  "imbuements": [],
+  "image": null
+ },
+ {
+  "id": "azzilon-catacombs",
+  "name": "Azzilon Catacombs",
+  "minLevel": 800,
+  "vocations": [
+   "knight",
+   "paladin",
+   "sorcerer",
+   "druid",
+   "monk"
+  ],
+  "exp": null,
+  "loot": null,
+  "city": null,
+  "coords": null,
+  "monsters": [],
+  "route": [],
+  "video": null,
+  "channel": null,
+  "source": null,
+  "supplies": [],
+  "imbuements": [],
+  "image": null
+ },
+ {
+  "id": "bloodfire-gorge",
+  "name": "Bloodfire Gorge",
+  "minLevel": 800,
+  "vocations": [
+   "knight",
+   "paladin",
+   "sorcerer",
+   "druid",
+   "monk"
+  ],
+  "exp": 10200,
+  "loot": 2300,
+  "city": null,
+  "coords": null,
+  "monsters": [],
+  "route": [],
+  "video": null,
+  "channel": null,
+  "source": null,
+  "supplies": [],
+  "imbuements": [],
+  "image": null
+ },
+ {
+  "id": "bulltaurs",
+  "name": "Bulltaurs",
+  "minLevel": 800,
+  "vocations": [
+   "knight"
+  ],
+  "exp": 7000,
+  "loot": 1600,
+  "city": null,
+  "coords": null,
+  "monsters": [],
+  "route": [],
+  "video": null,
+  "channel": null,
+  "source": null,
+  "supplies": [],
+  "imbuements": [],
+  "image": null
+ },
+ {
+  "id": "cobra-bastion",
+  "name": "Cobra Bastion",
+  "minLevel": 800,
+  "vocations": [
+   "knight",
+   "paladin"
+  ],
+  "exp": 9000,
+  "loot": 1500,
+  "city": null,
+  "coords": null,
+  "monsters": [],
+  "route": [],
+  "video": null,
+  "channel": null,
+  "source": null,
+  "supplies": [],
+  "imbuements": [],
+  "image": null
+ },
+ {
+  "id": "deep-desert-3",
+  "name": "Deep Desert -3",
+  "minLevel": 800,
+  "vocations": [
+   "knight"
+  ],
+  "exp": 5000,
+  "loot": 2100,
+  "city": null,
+  "coords": null,
+  "monsters": [],
+  "route": [],
+  "video": null,
+  "channel": null,
+  "source": null,
+  "supplies": [],
+  "imbuements": [],
+  "image": null
+ },
+ {
+  "id": "feru-dt-seal",
+  "name": "Feru DT Seal",
+  "minLevel": 800,
+  "vocations": [
+   "knight",
+   "paladin"
+  ],
+  "exp": 6000,
+  "loot": 1500,
+  "city": null,
+  "coords": null,
+  "monsters": [],
+  "route": [],
+  "video": null,
+  "channel": null,
+  "source": null,
+  "supplies": [],
+  "imbuements": [],
+  "image": null
+ },
+ {
+  "id": "feru-infernatil-seal",
+  "name": "Feru Infernatil Seal",
+  "minLevel": 800,
+  "vocations": [
+   "knight"
+  ],
+  "exp": 7000,
+  "loot": 1600,
+  "city": null,
+  "coords": null,
+  "monsters": [],
+  "route": [],
+  "video": null,
+  "channel": null,
+  "source": null,
+  "supplies": [],
+  "imbuements": [],
+  "image": null
+ },
+ {
+  "id": "feru-pumin-seal",
+  "name": "Feru Pumin Seal",
+  "minLevel": 800,
+  "vocations": [
+   "knight",
+   "paladin"
+  ],
+  "exp": 7000,
+  "loot": 1800,
+  "city": null,
+  "coords": null,
+  "monsters": [],
+  "route": [],
+  "video": null,
+  "channel": null,
+  "source": null,
+  "supplies": [],
+  "imbuements": [],
+  "image": null
+ },
+ {
+  "id": "feru-way",
+  "name": "Feru Way",
+  "minLevel": 800,
+  "vocations": [
+   "knight"
+  ],
+  "exp": 6500,
+  "loot": 1500,
+  "city": null,
+  "coords": null,
+  "monsters": [],
+  "route": [],
+  "video": null,
+  "channel": null,
+  "source": null,
+  "supplies": [],
+  "imbuements": [],
+  "image": null
+ },
+ {
+  "id": "ferumbras-way",
+  "name": "Ferumbras Way",
+  "minLevel": 800,
+  "vocations": [
+   "paladin"
+  ],
+  "exp": null,
+  "loot": null,
+  "city": null,
+  "coords": null,
+  "monsters": [],
+  "route": [],
+  "video": null,
+  "channel": null,
+  "source": null,
+  "supplies": [],
+  "imbuements": [],
+  "image": null
+ },
+ {
+  "id": "isle-of-ada",
+  "name": "Isle of Ada",
+  "minLevel": 800,
+  "vocations": [
+   "knight",
+   "paladin",
+   "sorcerer",
+   "druid",
+   "monk"
+  ],
+  "exp": 8150,
+  "loot": null,
+  "city": null,
+  "coords": null,
+  "monsters": [],
+  "route": [],
+  "video": null,
+  "channel": null,
+  "source": null,
+  "supplies": [],
+  "imbuements": [],
+  "image": null
+ },
+ {
+  "id": "rotten-blood",
+  "name": "Rotten Blood",
+  "minLevel": 800,
+  "vocations": [
+   "knight",
+   "paladin",
+   "sorcerer",
+   "druid",
+   "monk"
+  ],
+  "exp": null,
+  "loot": null,
+  "city": null,
+  "coords": null,
+  "monsters": [],
+  "route": [],
+  "video": null,
+  "channel": null,
+  "source": null,
+  "supplies": [],
+  "imbuements": [],
+  "image": null
+ },
+ {
+  "id": "unhallowed-crypt",
+  "name": "Unhallowed Crypt",
+  "minLevel": 800,
+  "vocations": [
+   "knight",
+   "paladin",
+   "sorcerer",
+   "druid",
+   "monk"
+  ],
+  "exp": null,
+  "loot": null,
+  "city": null,
+  "coords": null,
+  "monsters": [],
+  "route": [],
+  "video": null,
+  "channel": null,
+  "source": null,
+  "supplies": [],
+  "imbuements": [],
+  "image": null
+ },
+ {
+  "id": "warzone-3-cliff-striders",
+  "name": "Warzone 3 (Cliff Striders)",
+  "minLevel": 900,
+  "vocations": [
+   "knight",
+   "paladin"
+  ],
+  "exp": 6000,
+  "loot": 1000,
+  "city": null,
+  "coords": null,
+  "monsters": [],
+  "route": [],
+  "video": null,
+  "channel": null,
+  "source": null,
+  "supplies": [],
+  "imbuements": [],
+  "image": null
+ },
+ {
+  "id": "ingol-3-4-5",
+  "name": "Ingol (-3/-4/-5)",
+  "minLevel": 1000,
+  "vocations": [
+   "paladin"
+  ],
+  "exp": null,
+  "loot": null,
+  "city": null,
+  "coords": null,
+  "monsters": [],
+  "route": [],
+  "video": null,
+  "channel": null,
+  "source": null,
+  "supplies": [],
+  "imbuements": [],
+  "image": null
+ },
+ {
+  "id": "radiant-skyhold",
+  "name": "Radiant Skyhold",
+  "minLevel": 1000,
+  "vocations": [
+   "knight",
+   "paladin",
+   "sorcerer",
+   "druid",
+   "monk"
+  ],
+  "exp": null,
+  "loot": null,
+  "city": null,
+  "coords": null,
+  "monsters": [],
+  "route": [],
+  "video": null,
+  "channel": null,
+  "source": null,
+  "supplies": [],
+  "imbuements": [],
+  "image": null
+ },
+ {
+  "id": "true-asuras",
+  "name": "True Asuras",
+  "minLevel": 1000,
+  "vocations": [
+   "knight",
+   "paladin"
+  ],
+  "exp": 5800,
+  "loot": 1800,
+  "city": null,
+  "coords": null,
+  "monsters": [],
+  "route": [],
+  "video": null,
+  "channel": null,
+  "source": null,
+  "supplies": [],
+  "imbuements": [],
+  "image": null
+ },
+ {
+  "id": "roshamuul-mines",
+  "name": "Roshamuul Mines",
+  "minLevel": 1020,
+  "vocations": [
+   "knight",
+   "paladin",
+   "sorcerer",
+   "druid",
+   "monk"
+  ],
+  "exp": 5700,
+  "loot": 1600,
+  "city": null,
+  "coords": null,
+  "monsters": [
+   "Terrorsleep",
+   "Feversleep"
+  ],
+  "route": [],
+  "video": null,
+  "channel": null,
+  "source": null,
+  "supplies": [],
+  "imbuements": [],
+  "image": null
+ },
+ {
+  "id": "issavi-surface-linked",
+  "name": "Issavi Surface - Linked",
+  "minLevel": 1050,
+  "vocations": [
+   "knight",
+   "paladin",
+   "sorcerer",
+   "druid",
+   "monk"
+  ],
+  "exp": 7800,
+  "loot": null,
+  "city": null,
+  "coords": null,
+  "monsters": [
+   "Young Goanna",
+   "Adult Goanna",
+   "Manticore",
+   "Feral Sphinx",
+   "Lamassu"
+  ],
+  "route": [],
+  "video": null,
+  "channel": null,
+  "source": null,
+  "supplies": [],
+  "imbuements": [],
+  "image": null
+ },
+ {
+  "id": "issavi-waterfall",
+  "name": "Issavi Waterfall",
+  "minLevel": 1050,
+  "vocations": [
+   "knight",
+   "paladin",
+   "sorcerer",
+   "druid",
+   "monk"
+  ],
+  "exp": 7400,
+  "loot": 2300,
+  "city": null,
+  "coords": null,
+  "monsters": [
+   "Burning Gladiator",
+   "Black Sphinx Acolyte",
+   "Priestess of the Wild Sun"
+  ],
+  "route": [],
+  "video": null,
+  "channel": null,
+  "source": null,
+  "supplies": [],
+  "imbuements": [],
+  "image": null
+ },
+ {
+  "id": "furious-crater-duo",
+  "name": "Furious Crater (duo)",
+  "minLevel": 1100,
+  "vocations": [
+   "knight",
+   "sorcerer",
+   "druid",
+   "monk"
+  ],
+  "exp": 9700,
+  "loot": 7100,
+  "city": null,
+  "coords": null,
+  "monsters": [],
+  "route": [],
+  "video": null,
+  "channel": null,
+  "source": null,
+  "supplies": [],
+  "imbuements": [],
+  "image": null
+ },
+ {
+  "id": "darklight-core",
+  "name": "Darklight Core",
+  "minLevel": 1110,
+  "vocations": [
+   "knight",
+   "paladin",
+   "sorcerer",
+   "druid",
+   "monk"
+  ],
+  "exp": 10500,
+  "loot": 6100,
+  "city": null,
+  "coords": null,
+  "monsters": [
+   "Walking Pillar",
+   "Darklight Source",
+   "Darklight Striker",
+   "Darklight Matter"
+  ],
+  "route": [],
+  "video": null,
+  "channel": null,
+  "source": null,
+  "supplies": [],
+  "imbuements": [],
+  "image": null
+ },
+ {
+  "id": "energy-library",
+  "name": "Energy Library",
+  "minLevel": 1120,
+  "vocations": [
+   "knight",
+   "paladin",
+   "sorcerer",
+   "druid",
+   "monk"
+  ],
+  "exp": 9000,
+  "loot": 2000,
+  "city": null,
+  "coords": null,
+  "monsters": [
+   "Energetic Book",
+   "Brain Squid",
+   "Knowledge Elemental"
+  ],
+  "route": [],
+  "video": null,
+  "channel": null,
+  "source": null,
+  "supplies": [],
+  "imbuements": [],
+  "image": null
+ },
+ {
+  "id": "podzilla",
+  "name": "Podzilla",
+  "minLevel": 1130,
+  "vocations": [
+   "knight",
+   "paladin",
+   "sorcerer",
+   "druid",
+   "monk"
+  ],
+  "exp": 15450,
+  "loot": 2050,
+  "city": null,
+  "coords": null,
+  "monsters": [
+   "Rootthing Amber Shaper",
+   "Rootthing Bug Tracker",
+   "Rootthing Nutshell",
+   "Quara Raider",
+   "Quara Plunderer"
+  ],
+  "route": [],
+  "video": null,
+  "channel": null,
+  "source": null,
+  "supplies": [],
+  "imbuements": [],
+  "image": null
+ },
+ {
+  "id": "ingol-2",
+  "name": "Ingol -2",
+  "minLevel": 1680,
+  "vocations": [
+   "knight",
+   "paladin",
+   "sorcerer",
+   "druid",
+   "monk"
+  ],
+  "exp": 9700,
+  "loot": 3900,
+  "city": null,
+  "coords": null,
+  "monsters": [
+   "Crape Man Harpy",
+   "Carnivostrich"
+  ],
+  "route": [],
+  "video": null,
+  "channel": null,
+  "source": null,
+  "supplies": [],
+  "imbuements": [],
+  "image": null
+ }
+]
