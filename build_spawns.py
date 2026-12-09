@@ -11,7 +11,7 @@ Uso:
 Se o link padrão mudar no GitHub, abra o repositório opentibiabr/canary, procure o arquivo
 *monster.xml dentro de data-otservbr-global/world e passe o link raw em --url.
 """
-import argparse, json, urllib.request, collections
+import argparse, json, os, urllib.request, collections
 import xml.etree.ElementTree as ET
 
 DEFAULT = "https://raw.githubusercontent.com/opentibiabr/canary/main/data-otservbr-global/world/otservbr-monster.xml"
@@ -42,6 +42,9 @@ def main():
     ap.add_argument("--file", help="XML local"); ap.add_argument("--url", help="link raw do XML")
     ap.add_argument("--out", default="data/spawns.json")
     a = ap.parse_args()
+    import glob
+    for old_f in glob.glob(os.path.join(os.path.dirname(a.out) or ".", "overview-*.json")):
+        os.remove(old_f)
     cells = collections.defaultdict(lambda: collections.defaultdict(int))
     if a.file:
         collect(open(a.file, "rb").read(), cells)
@@ -61,8 +64,23 @@ def main():
         raise SystemExit("Nenhum spawn encontrado. Passe --file ou --url com o XML de monstros.")
     out = {n: [[x, y, z, c] for (x, y, z), c in sorted(v.items(), key=lambda kv: -kv[1])] for n, v in sorted(cells.items())}
     Path_out = a.out
-    import os; os.makedirs(os.path.dirname(Path_out) or ".", exist_ok=True)
+    os.makedirs(os.path.dirname(Path_out) or ".", exist_ok=True)
     json.dump(out, open(Path_out, "w"), separators=(",", ":"))
+    # visão geral: 1 criatura dominante por bloco (128 = longe, 32 = perto), um arquivo por andar
+    for bucket in (128, 32):
+        agg = collections.defaultdict(lambda: collections.defaultdict(int))
+        for n, d in cells.items():
+            for (x, y, z), c in d.items():
+                agg[(x // bucket * bucket + bucket // 2, y // bucket * bucket + bucket // 2, z)][n] += c
+        per_z = collections.defaultdict(list)
+        for (bx, by, z), names in agg.items():
+            top = max(names.items(), key=lambda kv: kv[1])
+            per_z[z].append([bx, by, top[0], sum(names.values())])
+        for z, pts in per_z.items():
+            f = os.path.join(os.path.dirname(Path_out) or ".", f"overview-{z}.json")
+            cur = json.load(open(f)) if os.path.exists(f) else {}
+            cur[str(bucket)] = pts
+            json.dump(cur, open(f, "w"), separators=(",", ":"))
     print(f"{len(out)} criaturas, {sum(len(v) for v in out.values())} pontos -> {Path_out}")
 
 main()

@@ -9,6 +9,7 @@
 <style>
 :root{--bg:#070d1c;--sf:#0e1a33;--sf2:#13244a;--tx:#eaf1ff;--mu:#93a7c8;--ac:#3b82f6;--ac2:#38bdf8;--bd:#1c2c52;--gold:#fbbf24;--sat:env(safe-area-inset-top,0px);--sab:env(safe-area-inset-bottom,0px)}
 *{box-sizing:border-box}
+[hidden]{display:none!important}
 html,body{height:100%;margin:0;background:var(--bg);color:var(--tx);font:14px/1.45 Inter,system-ui,-apple-system,"Segoe UI",sans-serif;overflow:hidden}
 button{font:inherit;color:inherit;cursor:pointer}
 #map{position:fixed;inset:0;background:#336699}
@@ -80,7 +81,8 @@ button{font:inherit;color:inherit;cursor:pointer}
 
 .m-city,.m-poi,.m-hunt{display:none}
 .v-city .m-city{display:block}.v-poi .m-poi{display:block}.v-hunt .m-hunt{display:block}
-.hide-city .m-city,.hide-poi .m-poi,.hide-hunt .m-hunt{display:none!important}
+.hide-city .m-city,.hide-poi .m-poi,.hide-hunt .m-hunt,.hide-ov .m-ov{display:none!important}
+.ov{width:38px;height:38px;transform:translate(-19px,-19px)}.ov img{width:38px;height:38px;object-fit:contain;filter:drop-shadow(0 2px 2px rgba(0,0,0,.75))}
 .m-city span{position:absolute;transform:translate(-50%,-50%);white-space:nowrap;font:700 13px Inter,sans-serif;color:#fff;text-shadow:0 0 3px #000,0 0 6px #000}
 .m-poi i{position:absolute;width:8px;height:8px;margin:-4px 0 0 -4px;border-radius:50%;background:var(--ac2);border:1px solid #fff}
 .m-poi span{display:none;position:absolute;left:7px;top:-9px;white-space:nowrap;font-size:11px;color:#fff;text-shadow:0 0 3px #000}
@@ -127,6 +129,7 @@ button{font:inherit;color:inherit;cursor:pointer}
  <label><input type="checkbox" data-l="city" checked> Cidades</label>
  <label><input type="checkbox" data-l="poi" checked> Pontos de interesse</label>
  <label><input type="checkbox" data-l="hunt" checked> Hunts</label>
+ <label><input type="checkbox" data-l="ov" checked> Criaturas no mapa</label>
 </div>
 
 <div id="pc" class="glass pop" hidden><input id="pcq" type="search" placeholder="Buscar criatura…" autocomplete="off" aria-label="Buscar criatura"><div id="pcl"></div></div>
@@ -159,7 +162,7 @@ button{font:inherit;color:inherit;cursor:pointer}
 var TILES="tiles",TIERS=[1,50,100,150,200,300,400,500,600,700,800,900,1000],ABBR={knight:"EK",paladin:"RP",sorcerer:"MS",druid:"ED",monk:"MK"};
 var VOCN={knight:"Knight",paladin:"Paladin",sorcerer:"Sorcerer",druid:"Druid",monk:"Monk"};
 var meta,hunts=[],markers=[],spawns=null,map,tl,floor=7,active=null,creatures=[],sugList=[];
-var huntLayer=L.layerGroup(),poiLayer=L.layerGroup(),crLayer=L.layerGroup();
+var huntLayer=L.layerGroup(),poiLayer=L.layerGroup(),crLayer=L.layerGroup(),ovLayer=L.layerGroup(),ovCache={},ovTimer=null;
 var LET="ABCDEFGHIJKLMNOPQRSTUVWXYZ";
 var $=function(i){return document.getElementById(i)};
 var esc=function(s){return String(s==null?"":s).replace(/[&<>"']/g,function(c){return{"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]})};
@@ -180,16 +183,17 @@ function setFloor(f){
     attribution:'Mapa: <a href="https://tibiamaps.io" target="_blank" rel="noopener">TibiaMaps.io</a> (MIT) · Tibia © CipSoft GmbH'}).addTo(map);
   tl.on("tileload",function(){oks++});
   tl.on("tileerror",function(){errs++;if(errs>6&&!oks)warn("Tiles não encontrados. Rode build_tiles.py e publique a pasta tiles/ (veja o README).")});
-  tl.bringToBack();drawPoi();drawHunts();drawCreatures();
+  tl.bringToBack();drawPoi();drawHunts();drawCreatures();drawOverview();
 }
 function floorStep(d){var fs=meta.floors||[7],i=fs.indexOf(floor);if(i<0)i=fs.indexOf(7);var n=fs[Math.max(0,Math.min(fs.length-1,i+d))];if(n!==floor)setFloor(n)}
 function zoomClasses(){var z=map.getZoom(),c=map.getContainer().classList;c.toggle("v-city",z>=-3);c.toggle("v-hunt",z>=-3);c.toggle("v-poi",z>=0);c.toggle("v-lbl",z>=1)}
 
+function cityName(d){var m=/^([A-Z][A-Za-z'-]*(?: [A-Z][A-Za-z'-]*)?) Temple$/.exec(String(d||"").trim());return m?m[1].trim():null}
 function drawPoi(){
   poiLayer.clearLayers();
   markers.forEach(function(m){
-    if(m.z!==floor)return;var d=m.description||m.name||"";if(!d)return;var city=/temple/i.test(d);
-    var ic=L.divIcon({className:city?"m-city":"m-poi",iconSize:[0,0],html:city?"<span>"+esc(d.replace(/\s*temple\s*/i,""))+"</span>":"<i></i><span>"+esc(d)+"</span>"});
+    if(m.z!==floor)return;var d=m.description||m.name||"";if(!d)return;var cn=cityName(d),city=!!cn;
+    var ic=L.divIcon({className:city?"m-city":"m-poi",iconSize:[0,0],html:city?"<span>"+esc(cn)+"</span>":"<i></i><span>"+esc(d)+"</span>"});
     L.marker(ll(m.x,m.y),{icon:ic,interactive:false,keyboard:false}).addTo(poiLayer);
   });
 }
@@ -244,7 +248,24 @@ function loadSpawns(cb){
   if(spawns)return cb();
   getJSON("data/spawns.json").then(function(d){if(!d){warn("Sem dados de spawn ainda (rode build_spawns.py). Os filtros por criatura funcionam nas hunts.");d={}}spawns=d;cb()});
 }
+function drawOverview(){
+  ovLayer.clearLayers();if(!map||creatures.length)return;
+  var z=floor;
+  var go=function(d){
+    if(z!==floor||creatures.length)return;
+    var b=map.getZoom()<-1?"128":"32",pts=(d&&d[b])||[],bb=map.getBounds().pad(.25);
+    ovLayer.clearLayers();
+    pts.forEach(function(p){
+      var pos=ll(p[0],p[1]);if(!bb.contains(pos))return;
+      var ic=L.divIcon({className:"m-ov",iconSize:[0,0],html:'<div class="ov"><img alt="" src="'+esc(sprite(p[2]))+'" onerror="this.style.display=\'none\'"></div>'});
+      L.marker(pos,{icon:ic,interactive:true,keyboard:false,title:p[2]}).bindTooltip(esc(p[2]),{direction:"top"}).addTo(ovLayer);
+    });
+  };
+  if(ovCache[z]!==undefined)return go(ovCache[z]);
+  getJSON("data/overview-"+z+".json").then(function(d){ovCache[z]=d||null;go(ovCache[z])});
+}
 function drawCreatures(){
+  drawOverview();
   crLayer.clearLayers();if(!spawns)return;
   creatures.forEach(function(n){
     (spawns[n]||[]).forEach(function(p){
@@ -280,7 +301,7 @@ function addCreature(name){
 function suggest(q){
   q=q.trim().toLowerCase();var out=[];if(!q)return out;
   creatureNames().filter(function(n){return n.toLowerCase().indexOf(q)>=0}).slice(0,6).forEach(function(n){out.push({t:"c",n:n,s:"criatura"})});
-  markers.filter(function(m){return /temple/i.test(m.description||"")&&(m.description||"").toLowerCase().indexOf(q)>=0}).slice(0,4).forEach(function(m){out.push({t:"p",n:m.description.replace(/\s*temple\s*/i,""),m:m,s:"lugar"})});
+  markers.filter(function(m){var c=cityName(m.description);return c&&c.toLowerCase().indexOf(q)>=0}).slice(0,4).forEach(function(m){out.push({t:"p",n:cityName(m.description),m:m,s:"lugar"})});
   hunts.filter(function(h){return h.name.toLowerCase().indexOf(q)>=0}).slice(0,5).forEach(function(h){out.push({t:"h",n:h.name,h:h,s:"hunt · Lv. "+h.minLevel})});
   return out;
 }
@@ -323,10 +344,11 @@ function start(){
     maxBounds:L.latLngBounds([-meta.height-200,-200],[200,meta.width+200]),maxBoundsViscosity:.9});
   var zc=L.control.zoom({position:"topright",zoomInTitle:"Aproximar",zoomOutTitle:"Afastar"}).addTo(map);
   $("zoomhost").appendChild(zc.getContainer());
-  huntLayer.addTo(map);poiLayer.addTo(map);crLayer.addTo(map);
-  map.setView(ll(32369,32241),-2);
+  ovLayer.addTo(map);huntLayer.addTo(map);poiLayer.addTo(map);crLayer.addTo(map);
+  map.setView(ll(meta.originX+meta.width/2,meta.originY+meta.height/2),window.innerWidth>900?-1:-2);
   setFloor((meta.floors||[7]).indexOf(7)>=0?7:meta.floors[0]);zoomClasses();
   map.on("zoomend",zoomClasses);
+  map.on("moveend zoomend",function(){clearTimeout(ovTimer);ovTimer=setTimeout(drawOverview,150)});
   map.on("mousemove",function(e){var p=xy(e.latlng);$("coord").textContent=p.x+", "+p.y+", "+floor});
   map.on("contextmenu",function(e){var p=xy(e.latlng),t=p.x+","+p.y+","+floor;if(navigator.clipboard)navigator.clipboard.writeText(t);$("coord").textContent="copiado: "+t});
   renderCards();
